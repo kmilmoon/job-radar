@@ -1,12 +1,20 @@
 {
- "generatedAt": "2026-11-23T04:53:34+00:00",
+ "generatedAt": "2026-11-30T04:52:56+00:00",
  "counts": {
-  "Vanta": 122,
+  "Vanta": 123,
   "Secureframe": 32,
   "Drata": 0
  },
  "baseline": [],
  "new": [
+  {
+   "vendor": "Vanta",
+   "slug": "cova",
+   "name": "Cova",
+   "url": "https://www.vanta.com/customers/cova",
+   "lastmod": "2026-11-23",
+   "firstSeen": "2026-11-30"
+  },
   {
    "vendor": "Vanta",
    "slug": "assemblyai",
@@ -38,25 +46,44 @@
    "url": "https://www.vanta.com/customers/fin",
    "lastmod": "2026-11-05",
    "firstSeen": "2026-11-09"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "carter-newell-lawyers",
-   "name": "Carter Newell Lawyers",
-   "url": "https://www.vanta.com/customers/carter-newell-lawyers",
-   "lastmod": "2026-10-20",
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "eight-sleep",
-   "name": "Eight Sleep",
-   "url": "https://www.vanta.com/customers/eight-sleep",
-   "lastmod": "2026-10-20",
-   "firstSeen": "2026-10-27"
   }
  ],
  "recentlyUpdated": [
+  {
+   "vendor": "Vanta",
+   "slug": "accumulus-technologies",
+   "name": "Accumulus Technologies",
+   "url": "https://www.vanta.com/customers/accumulus-technologies",
+   "lastmod": "2026-11-25"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "acme-technology",
+   "name": "Acme Technology",
+   "url": "https://www.vanta.com/customers/acme-technology",
+   "lastmod": "2026-11-25"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "clozd",
+   "name": "Clozd",
+   "url": "https://www.vanta.com/customers/clozd",
+   "lastmod": "2026-11-25"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "coachhub",
+   "name": "Coachhub",
+   "url": "https://www.vanta.com/customers/coachhub",
+   "lastmod": "2026-11-25"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "cova",
+   "name": "Cova",
+   "url": "https://www.vanta.com/customers/cova",
+   "lastmod": "2026-11-23"
+  },
   {
    "vendor": "Vanta",
    "slug": "assemblyai",
@@ -112,20 +139,6 @@
    "name": "Dust",
    "url": "https://www.vanta.com/customers/dust",
    "lastmod": "2026-10-20"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "stamprise",
-   "name": "Stamprise",
-   "url": "https://www.vanta.com/customers/stamprise",
-   "lastmod": "2026-10-13"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "upcover",
-   "name": "Upcover",
-   "url": "https://www.vanta.com/customers/upcover",
-   "lastmod": "2026-10-12"
   }
  ],
  "note": "new = case studies that appeared since the previous weekly snapshot (empty on the first run of a vendor: that run is the baseline). recentlyUpdated = pages whose sitemap date is in the last 45 days: may be new or just edited, check the page before scoring.",
@@ -359,14 +372,14 @@
    "slug": "accumulus-technologies",
    "name": "Accumulus Technologies",
    "url": "https://www.vanta.com/customers/accumulus-technologies",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-11-25"
   },
   {
    "vendor": "Vanta",
    "slug": "acme-technology",
    "name": "Acme Technology",
    "url": "https://www.vanta.com/customers/acme-technology",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-11-25"
   },
   {
    "vendor": "Vanta",
@@ -499,14 +512,14 @@
    "slug": "clozd",
    "name": "Clozd",
    "url": "https://www.vanta.com/customers/clozd",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-11-25"
   },
   {
    "vendor": "Vanta",
    "slug": "coachhub",
    "name": "Coachhub",
    "url": "https://www.vanta.com/customers/coachhub",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-11-25"
   },
   {
    "vendor": "Vanta",
@@ -521,6 +534,13 @@
    "name": "Complycube",
    "url": "https://www.vanta.com/customers/complycube",
    "lastmod": "2026-03-17"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "cova",
+   "name": "Cova",
+   "url": "https://www.vanta.com/customers/cova",
+   "lastmod": "2026-11-23"
   },
   {
    "vendor": "Vanta",
