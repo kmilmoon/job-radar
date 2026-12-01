@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T14:35:14+00:00",
+ "checked": "2026-12-01T04:52:33+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -109,6 +109,12 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4488791786/"
   },
+  "jobs/jobgether-a759c0d6": {
+   "status": "open",
+   "reason": "Sigue publicada en Lever",
+   "http": 200,
+   "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
+  },
   "jobs/li-4468870097": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
@@ -169,6 +175,12 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489830301/"
   },
+  "jobs/web-fordespana-headofcyber": {
+   "status": "open",
+   "reason": "La página sigue mostrando la opción de aplicar",
+   "http": 200,
+   "url": "https://www.careers.ford.com/en/job/valencia/head-of-cybersecurity/48560/103778726688"
+  },
   "jobs/li-4489202137": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
@@ -211,17 +223,11 @@
    "http": 403,
    "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-safety-testing-expert-5-years"
   },
-  "jobs/web-fordespana-headofcyber": {
-   "status": "open",
-   "reason": "La página sigue mostrando la opción de aplicar",
+  "alt/mercor-cybersecurity-expert-AAABn9RR": {
+   "status": "closed",
+   "reason": "La página dice que la oferta está cerrada",
    "http": 200,
-   "url": "https://www.careers.ford.com/en/job/valencia/head-of-cybersecurity/48560/103778726688"
-  },
-  "jobs/jobgether-a759c0d6": {
-   "status": "open",
-   "reason": "Sigue publicada en Lever",
-   "http": 200,
-   "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
+   "url": "https://work.mercor.com/jobs/list_AAABn9RRVR62EOpM2ABFNqLe"
   }
  }
 }
