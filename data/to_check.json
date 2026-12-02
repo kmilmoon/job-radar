@@ -10,11 +10,6 @@
   "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
  },
  {
-  "id": "weworkremotely-c68001cc34",
-  "coll": "jobs",
-  "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
- },
- {
   "id": "gofractional-cambridgespark-fciso",
   "coll": "jobs",
   "url": "https://www.gofractional.com/job/cambridge-spark-fractional-ciso-contract-project-based"
@@ -30,19 +25,9 @@
   "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5025155101"
  },
  {
-  "id": "li-4493617814",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4493617814/"
- },
- {
   "id": "li-4489759966",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4489759966/"
- },
- {
-  "id": "li-4483451095",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4483451095/"
  },
  {
   "id": "web-ppro-headgrc",
@@ -95,11 +80,6 @@
   "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
  },
  {
-  "id": "li-4468870097",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4468870097/"
- },
- {
   "id": "li-4473393070",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4473393070/"
@@ -113,11 +93,6 @@
   "id": "li-4493997946",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4493997946/"
- },
- {
-  "id": "upwork-cliente-soc2typei-0221058094",
-  "coll": "jobs",
-  "url": "https://www.upwork.com/freelance-jobs/apply/SOC-Cloud-Security-Consultant-Type-Readiness-Evidence-Audit-Support_~022105809497575776431"
  },
  {
   "id": "lever-myob-8754cf16",
@@ -145,11 +120,6 @@
   "url": "https://www.linkedin.com/jobs/view/4489830301/"
  },
  {
-  "id": "web-fordespana-headofcyber",
-  "coll": "jobs",
-  "url": "https://www.careers.ford.com/en/job/valencia/head-of-cybersecurity/48560/103778726688"
- },
- {
   "id": "li-4489202137",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4489202137/"
@@ -165,16 +135,6 @@
   "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
  },
  {
-  "id": "aitrainer-ethos-grc-expert",
-  "coll": "alt",
-  "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
- },
- {
-  "id": "upwork-cliente-groupintegrator-0220963186",
-  "coll": "alt",
-  "url": "https://www.upwork.com/jobs/~022096318600510727867"
- },
- {
   "id": "shiny-fractional-coo",
   "coll": "alt",
   "url": "https://useshiny.com/job/fractional-coo-for-startups-madrid-wfh-4/"
@@ -185,8 +145,18 @@
   "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-safety-testing-expert-5-years"
  },
  {
-  "id": "mercor-cybersecurity-expert-AAABn9RR",
+  "id": "gh-justmarkets-5032976101",
+  "coll": "jobs",
+  "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5032976101"
+ },
+ {
+  "id": "lever-unlimit-c7edfe25",
+  "coll": "jobs",
+  "url": "https://jobs.lever.co/unlimit/c7edfe25-14ea-408a-9689-b2d3ae8f18e4"
+ },
+ {
+  "id": "jobgether-467a097f",
   "coll": "alt",
-  "url": "https://work.mercor.com/jobs/list_AAABn9RRVR62EOpM2ABFNqLe"
+  "url": "https://jobs.lever.co/jobgether/467a097f-66e3-4646-9816-ccab484b7b6a"
  }
 ]
