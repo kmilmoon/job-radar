@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:05:01+00:00",
+ "generatedAt": "2026-12-02T04:57:51+00:00",
  "companies": [
   {
    "company": "n8n",
@@ -168,7 +168,7 @@
    "company": "Legora",
    "ats": "ashby",
    "slug": "legora",
-   "openPostings": 336,
+   "openPostings": 335,
    "firstHire": [
     {
      "title": "GRC Engineer",
@@ -241,7 +241,7 @@
    "company": "Camunda",
    "ats": "ashby",
    "slug": "camunda",
-   "openPostings": 52,
+   "openPostings": 53,
    "firstHire": [
     {
      "title": "Information Security Engineer - Application Security",
@@ -332,7 +332,7 @@
    "company": "Taxbit",
    "ats": "greenhouse",
    "slug": "taxbit",
-   "openPostings": 6,
+   "openPostings": 7,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -481,7 +481,7 @@
    "company": "Taktile",
    "ats": "ashby",
    "slug": "taktile",
-   "openPostings": 42,
+   "openPostings": 41,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -770,7 +770,7 @@
    "company": "Horizon3.ai",
    "ats": "ashby",
    "slug": "horizon3ai",
-   "openPostings": 204,
+   "openPostings": 203,
    "firstHire": [
     {
      "title": "WebApp Offensive Security Software Engineer",
@@ -1072,7 +1072,7 @@
    "company": "SentiLink",
    "ats": "ashby",
    "slug": "sentilink",
-   "openPostings": 44,
+   "openPostings": 43,
    "firstHire": [
     {
      "title": "Principal Software Engineer, Product Security",
@@ -1187,7 +1187,7 @@
    "company": "ADDI",
    "ats": "ashby",
    "slug": "addi",
-   "openPostings": 31,
+   "openPostings": 32,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -1251,7 +1251,7 @@
    "company": "Kong",
    "ats": "ashby",
    "slug": "kong",
-   "openPostings": 119,
+   "openPostings": 117,
    "firstHire": [
     {
      "title": "Senior Software Engineer (Security Champion), Runtimes",
@@ -1295,7 +1295,7 @@
    "company": "Talkiatry",
    "ats": "ashby",
    "slug": "talkiatry",
-   "openPostings": 182,
+   "openPostings": 185,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -1343,7 +1343,7 @@
    "company": "Thatch",
    "ats": "greenhouse",
    "slug": "thatch",
-   "openPostings": 27,
+   "openPostings": 26,
    "firstHire": [
     {
      "title": "Compliance Analyst",
@@ -1456,7 +1456,7 @@
    "company": "Anchorage Digital",
    "ats": "lever",
    "slug": "anchorage",
-   "openPostings": 19,
+   "openPostings": 18,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -1465,7 +1465,7 @@
    "company": "Phantom",
    "ats": "ashby",
    "slug": "phantom",
-   "openPostings": 17,
+   "openPostings": 19,
    "firstHire": [
     {
      "title": "Staff Product Security Engineer (Security)",
@@ -1485,7 +1485,7 @@
    "company": "ClickUp",
    "ats": "ashby",
    "slug": "clickup",
-   "openPostings": 50,
+   "openPostings": 49,
    "firstHire": [
     {
      "title": "Senior Security Engineer, Infrastructure Security",
@@ -1513,7 +1513,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "slug": "harvey",
-   "openPostings": 378,
+   "openPostings": 379,
    "firstHire": [
     {
      "title": "Senior Product Security Engineer",
@@ -1577,7 +1577,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "slug": "skydio",
-   "openPostings": 188,
+   "openPostings": 187,
    "firstHire": [
     {
      "title": "Senior Software Engineer - Security",
@@ -1615,7 +1615,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "slug": "andurilindustries",
-   "openPostings": 2626,
+   "openPostings": 2623,
    "firstHire": [
     {
      "title": "2027 New Grad Information Security Engineer",
@@ -1664,13 +1664,13 @@
     },
     {
      "title": "People Compliance Specialist",
-     "posted": "2026-11-12",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5294126007?gh_jid=5294126007"
+     "posted": "2026-11-09",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285080007?gh_jid=5285080007"
     },
     {
      "title": "People Compliance Specialist",
-     "posted": "2026-11-09",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285080007?gh_jid=5285080007"
+     "posted": "2026-11-12",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5294126007?gh_jid=5294126007"
     },
     {
      "title": "Personnel Security Specialist",
@@ -1684,11 +1684,6 @@
     },
     {
      "title": "Product Security Engineer, Programs",
-     "posted": "2026-02-04",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007"
-    },
-    {
-     "title": "Product Security Engineer, Programs",
      "posted": "2026-07-09",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007"
     },
@@ -1696,6 +1691,11 @@
      "title": "Product Security Engineer, Programs",
      "posted": "2026-02-04",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007"
+    },
+    {
+     "title": "Product Security Engineer, Programs",
+     "posted": "2026-02-04",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007"
     },
     {
      "title": "Quality Compliance Engineer",
@@ -1710,17 +1710,17 @@
     {
      "title": "Senior Analyst, Government Compliance",
      "posted": "2026-11-04",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5284964007?gh_jid=5284964007"
-    },
-    {
-     "title": "Senior Analyst, Government Compliance",
-     "posted": "2026-11-04",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5284965007?gh_jid=5284965007"
     },
     {
      "title": "Senior Analyst, Government Compliance",
      "posted": "2026-11-04",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283267007?gh_jid=5283267007"
+    },
+    {
+     "title": "Senior Analyst, Government Compliance",
+     "posted": "2026-11-04",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5284964007?gh_jid=5284964007"
     },
     {
      "title": "Senior Cyber Software Engineer",
@@ -1745,12 +1745,12 @@
     {
      "title": "Senior Offensive Security Engineer",
      "posted": "2026-10-08",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243855007?gh_jid=5243855007"
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261480007?gh_jid=5261480007"
     },
     {
      "title": "Senior Offensive Security Engineer",
      "posted": "2026-10-08",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261480007?gh_jid=5261480007"
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243855007?gh_jid=5243855007"
     },
     {
      "title": "Senior Product Security Engineer",
@@ -1789,11 +1789,6 @@
     },
     {
      "title": "Senior Security Engineer, Identity",
-     "posted": "2026-10-06",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259072007?gh_jid=5259072007"
-    },
-    {
-     "title": "Senior Security Engineer, Identity",
      "posted": "2026-06-04",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155253007?gh_jid=5155253007"
     },
@@ -1803,14 +1798,9 @@
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007"
     },
     {
-     "title": "Senior Software Security Engineer",
-     "posted": "2026-11-13",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295095007?gh_jid=5295095007"
-    },
-    {
-     "title": "Senior Software Security Engineer",
-     "posted": "2026-11-13",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295094007?gh_jid=5295094007"
+     "title": "Senior Security Engineer, Identity",
+     "posted": "2026-10-06",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259072007?gh_jid=5259072007"
     },
     {
      "title": "Senior Software Security Engineer",
@@ -1821,6 +1811,16 @@
      "title": "Senior Software Security Engineer",
      "posted": "2026-11-13",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295096007?gh_jid=5295096007"
+    },
+    {
+     "title": "Senior Software Security Engineer",
+     "posted": "2026-11-13",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295095007?gh_jid=5295095007"
+    },
+    {
+     "title": "Senior Software Security Engineer",
+     "posted": "2026-11-13",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295094007?gh_jid=5295094007"
     },
     {
      "title": "Senior Systems Security Engineer",
@@ -1865,17 +1865,17 @@
     {
      "title": "Vulnerability Security Engineer",
      "posted": "2026-11-17",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007"
-    },
-    {
-     "title": "Vulnerability Security Engineer",
-     "posted": "2026-11-17",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298280007?gh_jid=5298280007"
     },
     {
      "title": "Vulnerability Security Engineer",
      "posted": "2026-11-17",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007"
+    },
+    {
+     "title": "Vulnerability Security Engineer",
+     "posted": "2026-11-17",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007"
     }
    ],
    "leaderHiring": [],
@@ -2085,7 +2085,7 @@
    "company": "GitLab",
    "ats": "greenhouse",
    "slug": "gitlab",
-   "openPostings": 243,
+   "openPostings": 242,
    "firstHire": [
     {
      "title": "Intermediate Backend Engineer , Security Factory",
@@ -2209,7 +2209,7 @@
    "company": "Vultr",
    "ats": "ashby",
    "slug": "vultr",
-   "openPostings": 80,
+   "openPostings": 81,
    "firstHire": [
     {
      "title": "Senior Security Engineer",
@@ -2303,13 +2303,8 @@
    "company": "Coinbase",
    "ats": "greenhouse",
    "slug": "coinbase",
-   "openPostings": 257,
+   "openPostings": 260,
    "firstHire": [
-    {
-     "title": "Compliance, International Investigations Associate",
-     "posted": "2026-11-12",
-     "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720"
-    },
     {
      "title": "Compliance, International Investigations Associate",
      "posted": "2026-11-12",
@@ -2319,6 +2314,11 @@
      "title": "Compliance, International Investigations Associate",
      "posted": "2026-09-24",
      "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726"
+    },
+    {
+     "title": "Compliance, International Investigations Associate",
+     "posted": "2026-11-12",
+     "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720"
     },
     {
      "title": "Compliance Investigations Associate",
@@ -2488,7 +2488,7 @@
    "company": "Censys",
    "ats": "greenhouse",
    "slug": "censys",
-   "openPostings": 26,
+   "openPostings": 25,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -2539,7 +2539,7 @@
    "company": "GuidePoint Security",
    "ats": "greenhouse",
    "slug": "guidepointsecurity",
-   "openPostings": 85,
+   "openPostings": 84,
    "firstHire": [
     {
      "title": "AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
@@ -2585,11 +2585,6 @@
      "title": "Cloud Security Engineer - Mid-Atlantic region (Remote)",
      "posted": "2026-11-24",
      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6270593004?gh_jid=6270593004"
-    },
-    {
-     "title": "Cloud Security Engineer (Remote) - Northeast region",
-     "posted": "2026-11-30",
-     "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004"
     },
     {
      "title": "Forescout Cyber Security Engineer - Mid",

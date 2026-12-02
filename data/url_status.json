@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T22:05:14+00:00",
+ "checked": "2026-12-02T04:57:58+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -12,12 +12,6 @@
    "reason": "La página da error 404",
    "http": 404,
    "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
-  },
-  "jobs/weworkremotely-c68001cc34": {
-   "status": "closed",
-   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
-   "http": 200,
-   "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
   },
   "jobs/gofractional-cambridgespark-fciso": {
    "status": "closed",
@@ -37,23 +31,11 @@
    "http": 200,
    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5025155101"
   },
-  "jobs/li-4493617814": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4493617814/"
-  },
   "jobs/li-4489759966": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489759966/"
-  },
-  "jobs/li-4483451095": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4483451095/"
   },
   "jobs/web-ppro-headgrc": {
    "status": "closed",
@@ -115,12 +97,6 @@
    "http": 200,
    "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
   },
-  "jobs/li-4468870097": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4468870097/"
-  },
   "jobs/li-4473393070": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
@@ -138,12 +114,6 @@
    "reason": "LinkedIn no deja comprobarlo automáticamente",
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4493997946/"
-  },
-  "jobs/upwork-cliente-soc2typei-0221058094": {
-   "status": "unknown",
-   "reason": "La página respondió 403",
-   "http": 403,
-   "url": "https://www.upwork.com/freelance-jobs/apply/SOC-Cloud-Security-Consultant-Type-Readiness-Evidence-Audit-Support_~022105809497575776431"
   },
   "jobs/lever-myob-8754cf16": {
    "status": "closed",
@@ -175,12 +145,6 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489830301/"
   },
-  "jobs/web-fordespana-headofcyber": {
-   "status": "open",
-   "reason": "La página sigue mostrando la opción de aplicar",
-   "http": 200,
-   "url": "https://www.careers.ford.com/en/job/valencia/head-of-cybersecurity/48560/103778726688"
-  },
   "jobs/li-4489202137": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
@@ -199,18 +163,6 @@
    "http": 404,
    "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
   },
-  "alt/aitrainer-ethos-grc-expert": {
-   "status": "open",
-   "reason": "La página sigue mostrando la opción de aplicar",
-   "http": 200,
-   "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
-  },
-  "alt/upwork-cliente-groupintegrator-0220963186": {
-   "status": "unknown",
-   "reason": "La página respondió 403",
-   "http": 403,
-   "url": "https://www.upwork.com/jobs/~022096318600510727867"
-  },
   "alt/shiny-fractional-coo": {
    "status": "closed",
    "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
@@ -223,11 +175,23 @@
    "http": 403,
    "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-safety-testing-expert-5-years"
   },
-  "alt/mercor-cybersecurity-expert-AAABn9RR": {
-   "status": "closed",
-   "reason": "La página dice que la oferta está cerrada",
+  "jobs/gh-justmarkets-5032976101": {
+   "status": "open",
+   "reason": "Sigue publicada en Greenhouse",
    "http": 200,
-   "url": "https://work.mercor.com/jobs/list_AAABn9RRVR62EOpM2ABFNqLe"
+   "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5032976101"
+  },
+  "jobs/lever-unlimit-c7edfe25": {
+   "status": "closed",
+   "reason": "Lever ya no la tiene",
+   "http": 404,
+   "url": "https://jobs.lever.co/unlimit/c7edfe25-14ea-408a-9689-b2d3ae8f18e4"
+  },
+  "alt/jobgether-467a097f": {
+   "status": "open",
+   "reason": "Sigue publicada en Lever",
+   "http": 200,
+   "url": "https://jobs.lever.co/jobgether/467a097f-66e3-4646-9816-ccab484b7b6a"
   }
  }
 }
