@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-03T03:14:14+00:00",
+ "ranAt": "2026-12-03T04:53:07+00:00",
  "companies": 186,
  "boardsRead": 106,
  "matchingJobs": 441,
@@ -88,7 +88,7 @@
  "errors": [],
  "aggregators": {
   "jobgether": 18,
-  "himalayas": 0,
+  "himalayas": 2,
   "workingnomads": 1,
   "getonboard": 2,
   "rss": 71,
@@ -106,18 +106,18 @@
    "https://weworkremotely.com/categories/all-other-remote-jobs.rss": "HTTP 200, 2843076 bytes",
    "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss": "HTTP 200, 1717515 bytes",
    "https://weworkremotely.com/categories/remote-customer-support-jobs.rss": "HTTP 200, 1669438 bytes",
-   "https://jobspresso.co/": "HTTP 200, 71229 bytes",
+   "https://jobspresso.co/": "HTTP 200, 70915 bytes",
    "jobspresso_raw": 10,
-   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 11238 bytes",
+   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 10802 bytes",
    "nodesk_raw": 10,
    "https://www.gofractional.com/jobs/fractional-ciso": "HTTP 200, 196444 bytes",
-   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 196503 bytes",
+   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 196504 bytes",
    "https://www.gofractional.com/jobs/operations": "HTTP 200, 306714 bytes",
-   "https://www.gofractional.com/jobs/legal": "HTTP 200, 288896 bytes",
+   "https://www.gofractional.com/jobs/legal": "HTTP 200, 288897 bytes",
    "https://www.gofractional.com/jobs/executive": "HTTP 200, 353674 bytes",
-   "https://www.gofractional.com/jobs/interim": "HTTP 200, 323747 bytes",
+   "https://www.gofractional.com/jobs/interim": "HTTP 200, 323746 bytes",
    "https://www.gofractional.com/jobs/remote": "HTTP 200, 350632 bytes",
-   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 356507 bytes",
+   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 356508 bytes",
    "gofractional_raw": 92,
    "https://www.gofractional.com/job/teamtailor-erp-transformation-procurement-lead-dechra": "HTTP 200, 165757 bytes",
    "https://www.gofractional.com/job/ashbyhq-rev-ops-enablement-manager-12-month-ftc-funding-circle": "HTTP 200, 177421 bytes",
@@ -214,8 +214,8 @@
   }
  },
  "aggregatorJobs": {
-  "core": 42,
-  "alt": 46
+  "core": 43,
+  "alt": 47
  },
  "aggregatorErrors": [],
  "signals": {
@@ -225,7 +225,7 @@
   "leaderHiring": 3
  },
  "triggers": {
-  "ranAt": "2026-12-03T03:14:14+00:00",
+  "ranAt": "2026-12-03T04:53:07+00:00",
   "ran": [],
   "errors": [],
   "webSearchFallback": [

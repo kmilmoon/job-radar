@@ -1,5 +1,45 @@
 [
  {
+  "id": "himalayas-rmation-lead",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "EDC/CDMS Database Programming Strategy & Transformation Lead",
+  "company": "TFS HealthScience",
+  "location": "Germany, Poland, Spain, Sweden, United Kingdom",
+  "employment": "Full Time",
+  "posted": "2026-12-03",
+  "url": "https://himalayas.app/companies/tfs-healthscience/jobs/edc-cdms-database-programming-strategy-transformation-lead?utm_source=api",
+  "compensation": "EUR 70000-70000",
+  "tags": [
+   "Clinical-Database-Programming",
+   "Clinical-Database-Programmer",
+   "EDC-CDMS",
+   "Clinical-Data-Lead",
+   "Clinical-Data-Management-Director"
+  ],
+  "excerpt": "TFS HealthScience is a leading global mid-size Contract Research Organization (CRO) that partners with biotechnology and pharmaceutical companies throughout their entire clinical development journey."
+ },
+ {
+  "id": "himalayas-sting-europe",
+  "source": "himalayas",
+  "track": "core",
+  "title": "Security Engineer, Penetration Testing (Europe)",
+  "company": "Calif",
+  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
+  "employment": "Full Time",
+  "posted": "2026-12-03",
+  "url": "https://himalayas.app/companies/calif/jobs/security-engineer-penetration-testing-europe?utm_source=api",
+  "compensation": "EUR 90000-200000",
+  "tags": [
+   "Security-Engineer",
+   "Security-Testing-Engineer",
+   "Offensive-Security-Engineer",
+   "Red-Team-Engineer",
+   "Security-Research-Engineer"
+  ],
+  "excerpt": "We are looking for engineers at every level, from new graduates to seasoned experts, that have an offensive security mindset and are willing to go above and beyond."
+ },
+ {
   "id": "jobgether-c49c23fe",
   "source": "jobgether",
   "track": "core",
