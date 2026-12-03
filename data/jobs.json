@@ -1,17 +1,32 @@
 [
  {
-  "id": "ashby-vultr-3f8c5dcc",
-  "company": "Vultr",
+  "id": "ashby-keyrock-b2929980",
+  "company": "Keyrock",
   "ats": "ashby",
-  "title": "Senior Trust & Safety Analyst",
-  "location": "Chennai, India",
-  "remote": false,
-  "workplace": "OnSite",
+  "title": "Alternate Compliance Officer (ACO)",
+  "location": "Seychelles",
+  "remote": true,
+  "workplace": "Hybrid",
   "employment": "FullTime",
   "posted": "2026-12-02",
-  "url": "https://jobs.ashbyhq.com/Vultr/3f8c5dcc-73dc-4ccf-998a-b365de454805",
+  "url": "https://jobs.ashbyhq.com/Keyrock/b2929980-a1c0-4ae4-826c-034ae1b36f12",
   "compensation": null,
-  "excerpt": "WHO WE ARE Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares - Medical Insurance stipend paid annually - 9 Company-Paid Holidays - Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year - Professional Development Reimbursement - Internet reimbursement - Fitness membership reimbursement - Company paid Wellable subscription Join Vultr Vultr is seeking a highly skilled and experienced Senior Trust & Safety Analyst to process abuse reports, enforce our TOS/AUP, assist in maintaining IP reputation, and pursue brand and intellectual property protection escalations. The ideal candidate is a critical thinker with a strong technical grasp of internet infrastructure (DNS, IPs, networking), an investigative mindset for uncovering abuse patterns, and impeccable judgment to enforce policies fairly and consistently. This is a highly visible role in a high-growth technology company, which will require the ability to operate independently within a framework, manage high-volume escalations under pressure, and collaborate effectively with Customer Support, Network Engineering, Security Operations, and other cross-functional teams to mitigate complex threats. This is yo",
+  "excerpt": "About Keyrock Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 180+ people across 40+ nationalities, with hubs in Brussels, London, Paris, New York and Chicago. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by our Series C, led by SC Ventures. Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management. We're building toward the agentic investment banking capabilities for the era of digital finance. A proprietary agentic layer runs the mechanics of the market, so our people can focus on the work code cannot do: the deal, the relationship, and the judgement. We're not just envisioning the future of finance - we're building it. Mission statement We are looking for the Alternate Compliance Officer (ACO) who will deputise for and replace the Compliance Officer (CO) in their absence, assuming the full duties, responsibilities and authority of the CO across both the Securities Dealer and Virtual Assets Service Provider (VASP) regulatory frameworks for the entity Keyrock SYC Ltd.. The ACO shall also support the CO in day-to-day compliance activities and ensure continuity of the compliance function. Job description - Monitor compliance with applicable AML/CFT, Securities Dealer and VASP regulatory requirements. - Assist in developing, implementing and reviewing compliance policies, procedures and internal controls. - Oversee and participate in customer due diligence, client risk assessments and ongoing monitoring (sanctions, PEP, adverse media, and blockchain translation monitoring). - Maintain readiness to act as Compliance Officer during ",
+  "track": "core"
+ },
+ {
+  "id": "gh-guidepointsecurity-6278189004",
+  "company": "GuidePoint Security",
+  "ats": "greenhouse",
+  "title": "Information Systems Security Officer - TS/SCI with CI/FSP (NoVA)",
+  "location": "McLean, VA",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-02",
+  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6278189004?gh_jid=6278189004",
+  "compensation": null,
+  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. Information System Security Officer (ISSO) General Description We are looking for an experienced and proactive Information Systems Security Officer to assist in the management our organization's information security efforts. The successful candidate will be responsible for developing, implementing, and maintaining a comprehensive information security program to protect our customer's data, systems, and networks from internal and external threats. About the Federal Region GuidePoint Security is the trusted partner that defense and civilian government agencies rely on to lead their cybersecurity efforts and protect their organizations. We help solve their most complex security challenges, mature security architectures, and proactively reduce risk. Our purpose-built solutions ensure compliance, safeguard critical assets, and align security with organizational objectives. Backed by deep expertise, strong partnerships, and advanced technologies, we deliver scalable, adaptive capabilities that evolve with the threat landscape so Federal agencies can lead with confidence and protect what’s next. Roles and Responsibilities: Prepare and update a Systems Security Plan that encompasses all aspects of all automated information systems utilized to support the program Oversee the implementation of information security policies, procedures",
   "track": "core"
  },
  {
@@ -73,21 +88,6 @@
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Global Material Movement & Flow team is responsible for every movement of material from a supplier's dock to the point of use on Anduril's production lines. The team exists so that production never stops for material. Inventory Control and Quality Assurance tells Anduril whether its inventory is real. Within that team, Inventory Control and Accuracy Assurance Operations is the execution arm: the counters, the daily task plan, and the metrics that show whether the count program is working today, this shift. ABOUT THE JOB We are looking for a Manager, Inventory Control & Accuracy Assurance Operations to join our rapidly growing team in Costa Mesa, CA. In this role, you will run the daily and weekly execution of the cycle count program across our HQ and Orange County sites. You will lead counters and leads, assign work, coach on standard work, and publish the metrics that show how the team is performing against the plan. You will report to the Director of Inventory Control and Quality Assurance and own what the counters do every shift. This wil",
   "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5312984007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Program Manager, Radar Systems",
-  "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-01",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312984007?gh_jid=5312984007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Team The Anduril Battlespace Awareness Radar team develops state-of-the-art radar systems, deployed to tackle the most significant security challenges of America and its allies. The Radar team is responsible for all aspects of radar system development, from the ideation stage through initial production. The Radar team is seeking a technical program manager (TPM) to facilitate execution of its Radar development programs. About The Job The Technical Program Manager is responsible for overseeing the execution and delivery of ground-based radars products and ensuring they meet all technical, functional, and business requirements. This role requires an individual with a strong technical background in electronics and software, particularly within the radar and RF sensing domain, and experience managing complex projects with multiple sub-teams and many stakeholders. The Technical Project Manager will be the linchpin in ensuring that Anduril ground-based radars are developed in line with mission requirements and released on schedule. What You'll Do Project L",
-  "track": "alt"
  },
  {
   "id": "gh-andurilindustries-5312930007",
@@ -165,6 +165,21 @@
   "track": "alt"
  },
  {
+  "id": "gh-guidepointsecurity-6274156004",
+  "company": "GuidePoint Security",
+  "ats": "greenhouse",
+  "title": "Cloud Security Engineer (Remote) - Northeast region",
+  "location": "Remote",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-30",
+  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004",
+  "compensation": null,
+  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description As a CNAPP Cloud Security Engineer , you will be part of a growing team of highly skilled cybersecurity experts providing delivery services for customers in several verticals. Your primary responsibilities revolve around partnering with our customers to advise, develop, implement, and run CNAPP Cloud Security tools. You will constantly learn about and utilize the newest cloud security technologies, such as CNAPP, IaC, CSPM, and CWPP technologies. About the Northeast region’s Exposure Management practice The Northeast Exposure Management practice is responsible for scoping, planning, and delivering on exposure management initiatives to help drive risk reduction for customers. The team handles point in time consulting engagements and long-term managed service engagements to help fulfill customer requests and needs. Our team works with a broad set of technologies and is constantly evaluating the landscape to help customers stay ahead of the curve. Solutions such as Qualys, Tenable, Rapid7, Wiz, Orca, Lacework, Axonius, ServiceNow VR often provide the backbone of customer exposure management infrastructure and are critical to understand and support. Helping customers determine the best technology for them and continually assessing what’s new on the market is crucial to success in this role and on this team. R",
+  "track": "core"
+ },
+ {
   "id": "ashby-elevenlabs-4aaebda4",
   "company": "ElevenLabs",
   "ats": "ashby",
@@ -225,21 +240,6 @@
   "track": "core"
  },
  {
-  "id": "gh-coinbase-8414888",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "EDD Compliance Analyst III",
-  "location": "Dublin, Ireland",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8414888?gh_jid=8414888",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions About the Role The CX Compliance team is essential in ensuring that our global CX Compliance Operations function efficiently, comply with regulatory requirements, and consistently deliver high-quality resolutions across all functions to maintain production and quality of the highest standard. You will analyze customer information in line with defined processes and procedures and summarize the findings/facts/information to recommend appropriate next steps. What You'll Be Doing Supporting compliance policies and programs including investigating automated alerts from our transaction monitoring systems, and referrals sourced from law enforcement requests and other company lines of business Gather and analyze customer due diligence documentation and information Write detailed narratives as necessary Incorporate feedback from Quality Assurance Team Maintain detailed documentation to demonstrate compliance with regulations and internal policies and procedures Remain current with industry standards and regulatory requirements What We Look For In You Demonstrates the ability",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8414893",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -255,18 +255,18 @@
   "track": "core"
  },
  {
-  "id": "gh-coinbase-8418037",
+  "id": "gh-coinbase-8414888",
   "company": "Coinbase",
   "ats": "greenhouse",
-  "title": "Risk & Monitoring Analyst III",
-  "location": "Remote - USA",
+  "title": "EDD Compliance Analyst III",
+  "location": "Dublin, Ireland",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
+  "url": "https://www.coinbase.com/careers/positions/8414888?gh_jid=8414888",
   "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management,",
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions About the Role The CX Compliance team is essential in ensuring that our global CX Compliance Operations function efficiently, comply with regulatory requirements, and consistently deliver high-quality resolutions across all functions to maintain production and quality of the highest standard. You will analyze customer information in line with defined processes and procedures and summarize the findings/facts/information to recommend appropriate next steps. What You'll Be Doing Supporting compliance policies and programs including investigating automated alerts from our transaction monitoring systems, and referrals sourced from law enforcement requests and other company lines of business Gather and analyze customer due diligence documentation and information Write detailed narratives as necessary Incorporate feedback from Quality Assurance Team Maintain detailed documentation to demonstrate compliance with regulations and internal policies and procedures Remain current with industry standards and regulatory requirements What We Look For In You Demonstrates the ability",
   "track": "core"
  },
  {
@@ -280,6 +280,21 @@
   "employment": null,
   "posted": "2026-11-25",
   "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594",
+  "compensation": null,
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management,",
+  "track": "core"
+ },
+ {
+  "id": "gh-coinbase-8418037",
+  "company": "Coinbase",
+  "ats": "greenhouse",
+  "title": "Risk & Monitoring Analyst III",
+  "location": "Remote - USA",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-25",
+  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management,",
   "track": "core"
@@ -463,21 +478,6 @@
   "compensation": "$150K – $225K • Offers Equity",
   "excerpt": "Taktile empowers financial institutions to transform into truly AI-native organizations. We’re growing rapidly with enterprise customers across banks and insurance companies, and we’re looking for a Chief of Staff to our CEO: someone who can take the most important open problems on the CEO's desk and drive them to resolution, so that leadership time goes to the decisions that matter most. You will work directly with our co-founder and CEO and the executive team. The role is a mix of operational and commercial work. On the operational side, you will run the operating rhythm of the company and own cross-functional initiatives that do not sit cleanly with any one team. On the commercial side, you will help us open doors into the enterprise banks and insurers we want to win, work our network of advisors, investors and partners, and support the CEO on key customer and partner relationships. You will see how the whole company runs, and you will be expected to make it run better. This is a senior, high-trust role with broad scope and no fixed playbook. It suits someone who wants an operator's view of a scaling company and is comfortable switching between strategy, deals and execution several times a day. WHAT YOU'LL DO AS CHIEF OF STAFF - Act as a thought partner to the CEO: help set priorities, prepare for key decisions and make sure the CEO's time is spent where it has the most impact - Run our top-down enterprise motion: work our advisors, investors, strategy consultancies and system integrators to open doors into target banks and insurers, and get executive sponsors involved in live deals - Support the CEO on high-stakes external work, including key customer and partner relationships, fundraising and senior hiring processes - Own investor and advisor relations day to day: ",
   "track": "alt"
- },
- {
-  "id": "ashby-knox-systems-99cdc371",
-  "company": "Knox Systems",
-  "ats": "ashby",
-  "title": "Security Operations Analyst - Tier 1 (Overnight)",
-  "location": "United States | Arlington, VA",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-11-23",
-  "url": "https://jobs.ashbyhq.com/knox-systems/99cdc371-16fb-4195-a907-4e1aca891989",
-  "compensation": null,
-  "excerpt": "About Knox Knox runs the largest Federal and DoW managed cloud, building and operating secure cloud and AI environments that support the U.S. government’s most critical missions — from national security and public safety to essential public services. Our customers rely on Knox to deploy production systems that meet the highest standards for security, reliability, and compliance. Work at Knox is high-impact and purpose-driven. The problems we solve are high-stakes, the expectations are high, and the results are visible. Speed, rigor, and trust matter here - because the environments we secure cannot fail. Your contributions are visible, your expertise is relied upon, and the impact of your work is immediate and measurable. We operate at federal scale, securing some of the most sensitive government environments in the country - because the systems we build must perform without fail. HOW WE WORK Most companies run a security team and a network team separately. We don’t. At Knox one team watches everything — performance, availability and security — out of the same queue. You see the whole picture, and a problem never sits with the wrong team while the clock runs. It is a better way to work and a much faster way to learn. Schedule & Location - Shift: Saturday – Tuesday, 12:30 AM – 10:30 AM (four 10-hour overnight/morning days, fixed schedule). HOW WE PRIORITIZE 1. Active intrusion or suspected compromise 2. Service-affecting outage 3. Degradation and early warning signs 4. Customer requests and tickets Higher priorities always come first. You will not be asked to finish a routine ticket while a live alert is open. WHAT YOU'LL DO • Work a fixed, fully remote four-day shift: Saturday – Tuesday, 12:30 AM – 10:30 AM, and hand over with a written log. • Work a full shift on either",
-  "track": "core"
  },
  {
   "id": "ashby-knox-systems-1c597258",
@@ -1080,6 +1080,21 @@
   "track": "core"
  },
  {
+  "id": "gh-andurilindustries-5296309007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Vulnerability Security Engineer",
+  "location": "Costa Mesa, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-17",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
+  "track": "core"
+ },
+ {
   "id": "gh-andurilindustries-5298280007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -1105,21 +1120,6 @@
   "employment": null,
   "posted": "2026-11-17",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5296309007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Vulnerability Security Engineer",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
   "track": "core"
@@ -1740,21 +1740,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-coinbase-8382718",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Compliance, International Investigations Associate",
-  "location": "Remote - Ireland",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-12",
-  "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction dat",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8382720",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -1765,6 +1750,21 @@
   "employment": null,
   "posted": "2026-11-12",
   "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
+  "compensation": null,
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction dat",
+  "track": "core"
+ },
+ {
+  "id": "gh-coinbase-8382718",
+  "company": "Coinbase",
+  "ats": "greenhouse",
+  "title": "Compliance, International Investigations Associate",
+  "location": "Remote - Ireland",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-12",
+  "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction dat",
   "track": "core"
@@ -1815,21 +1815,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5291341007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Head of Operations, Intelligence Systems",
-  "location": "Reston, Virginia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-10",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291341007?gh_jid=5291341007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
-  "track": "alt"
- },
- {
   "id": "gh-andurilindustries-5291343007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -1840,6 +1825,21 @@
   "employment": null,
   "posted": "2026-11-10",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291343007?gh_jid=5291343007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5291341007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Head of Operations, Intelligence Systems",
+  "location": "Reston, Virginia, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-10",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291341007?gh_jid=5291341007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
   "track": "alt"
@@ -2310,21 +2310,6 @@
   "track": "core"
  },
  {
-  "id": "ashby-skydio-aa31bb69",
-  "company": "Skydio",
-  "ats": "ashby",
-  "title": "Solutions Engineer - State, Local, Educational (SLED) Corrections Security",
-  "location": "US CA San Mateo",
-  "remote": null,
-  "workplace": null,
-  "employment": "FullTime",
-  "posted": "2026-11-05",
-  "url": "https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f",
-  "compensation": null,
-  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. ABOUT THE ROLE Skydio is looking for seasoned corrections security professionals to join our team of Solutions Engineers. In this capacity you will be responsible for demonstrating Skydio's end-to-end autonomous dock solutions for site security across state Departments of Corrections (DOCs), county jails, and other correctional facilities. A successful candidate has worked inside security operations at a correctional facility, understands how the facility runs day to day, has a thorough understanding of their pain points, loves to travel, and is detail oriented — able to conduct thorough discovery, run trials inside live secure facilities, capture the customer feedback that guides product development, and work cross-functionally to prepare Customer Success Plans. Priority will be given to candidates who have deployed security technology inside a correctional facility, such as video management, perimeter intrusion detection, contraband detection, or access control. This is a remote role. Travel of 50 to 75% is required to support customer engagements, field activities, deployments, team onsites, and company events.",
-  "track": "core"
- },
- {
   "id": "ashby-skydio-2c431bf5",
   "company": "Skydio",
   "ats": "ashby",
@@ -2473,51 +2458,6 @@
   "compensation": "$136K – $204K • Offers Equity • Offers Bonus",
   "excerpt": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched. Our team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you. At Harvey, the future of professional services is being written today — and we’re just getting started. ROLE OVERVIEW The GTM Strategy & Operations is on Harvey’s Revenue Operations team focused on our overlay organizations: Customer Success, Legal Engineering, and adjacent post‑sale teams. This team serves as a core strategic and operational partner to GTM, helping these overlays scale their impact across the customer lifecycle. In this role, you act as a strategic force multiplier and trusted advisor to overlay leaders, helping them sharpen strategy, tighten execution, and focus on the highest‑leverage work. You will spend your time partnering with these leaders, driving cross‑functiona",
   "track": "alt"
- },
- {
-  "id": "gh-andurilindustries-5284965007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Analyst, Government Compliance",
-  "location": "Ashville, Ohio, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-04",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5284965007?gh_jid=5284965007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril is seeking a Senior Analyst, Government Compliance to join our dynamic, growing finance team located at our headquarters office in Irvine, CA, Washington, D.C and Ashville, OH. ABOUT THE JOB The Senior Analyst, Government Compliance will support the evaluation of Anduril’s compliance with the six Defense Federal Acquisition Regulation Supplement (DFARS) defined contractor business systems (Accounting, Estimating, Government Property, Purchasing, Material Management and Accounting, and Earned Value Management) as well as Cost Accounting Standards (CAS) and the development of process improvements to comply with these requirements. This position will work closely with the operational teams for each business system to evaluate current processes, provide feedback on compliance with regulations, and provide support for improving processes. This position will play a vital role in reviewing current policies and procedures, processes, and documentation to ensure consistency and compliance across the company. We’re looking for someone who has exce",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5283267007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Analyst, Government Compliance",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-04",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283267007?gh_jid=5283267007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril is seeking a Senior Analyst, Government Compliance to join our dynamic, growing finance team located at our headquarters office in Irvine, CA, Washington, D.C and Ashville, OH. ABOUT THE JOB The Senior Analyst, Government Compliance will support the evaluation of Anduril’s compliance with the six Defense Federal Acquisition Regulation Supplement (DFARS) defined contractor business systems (Accounting, Estimating, Government Property, Purchasing, Material Management and Accounting, and Earned Value Management) as well as Cost Accounting Standards (CAS) and the development of process improvements to comply with these requirements. This position will work closely with the operational teams for each business system to evaluate current processes, provide feedback on compliance with regulations, and provide support for improving processes. This position will play a vital role in reviewing current policies and procedures, processes, and documentation to ensure consistency and compliance across the company. We’re looking for someone who has exce",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5284964007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Analyst, Government Compliance",
-  "location": "Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-04",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5284964007?gh_jid=5284964007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril is seeking a Senior Analyst, Government Compliance to join our dynamic, growing finance team located at our headquarters office in Irvine, CA, Washington, D.C and Ashville, OH. ABOUT THE JOB The Senior Analyst, Government Compliance will support the evaluation of Anduril’s compliance with the six Defense Federal Acquisition Regulation Supplement (DFARS) defined contractor business systems (Accounting, Estimating, Government Property, Purchasing, Material Management and Accounting, and Earned Value Management) as well as Cost Accounting Standards (CAS) and the development of process improvements to comply with these requirements. This position will work closely with the operational teams for each business system to evaluate current processes, provide feedback on compliance with regulations, and provide support for improving processes. This position will play a vital role in reviewing current policies and procedures, processes, and documentation to ensure consistency and compliance across the company. We’re looking for someone who has exce",
-  "track": "core"
  },
  {
   "id": "gh-gitlab-8890971002",
@@ -2982,21 +2922,6 @@
   "url": "https://www.coinbase.com/careers/positions/8333165?gh_jid=8333165",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As a Staff Machine Learning Engineer on the Compliance Automation team within the Platform group, you'll build the AI systems that are reimagining how Coinbase executes compliance operations at scale. This team designs and ships Agentic AI solutions that automate compliance processes, from investigation workflows to decision support, replacing manual operations with intelligent, auditable, and measurable automation. You'll own the ML architecture for production compliance agents, driving technical decisions on model selection, grounding, guardrails, and evaluation while partnering with Compliance stakeholders to ensure every automated output meets regulatory standards. What You'll Do: Architect and build production Agentic AI systems for compliance automation, including LLM-powered agents, orchestration pipelines, and decision support workflows that replace manual compliance processes Own the ML technical direction for compliance agents, driving model selection, prompt engineering, grounding strategies, and guardrail design that ensure agent outputs are accurate, au",
-  "track": "core"
- },
- {
-  "id": "gh-alpaca-6238868004",
-  "company": "Alpaca",
-  "ats": "greenhouse",
-  "title": "Crypto Compliance Analyst",
-  "location": "Remote - North America",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-29",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6238868004",
-  "compensation": null,
-  "excerpt": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our institutional-grade APIs. This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts. Our global team is a diverse group of experienced engineers, traders, and brokerage professionals who are working to achieve our mission of opening financial services to everyone on the planet. We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust infrastructure behind it. Alpaca is proudly backed by $400 million in funding from top-tier global investors including Portage Ventures, Spark Capital, Tribe Capital, Social Leverage, Horizons Ventures, Opera Tech Ventures, SBI Group, Derayah Financial, Unbound, Peak XV, Elefund, and Y Combinator. Our Team Members: We're a dynamic team of 400+ globally distributed members who thrive working from our favorite places around the world, with teammates spanning the USA, Canada, Japan, Hungary, Nigeria, Brazil, the UK, and beyond! We're searching for passionate individuals eager to contribute to Alpaca's rapid growth. If you align with our core values—Stay Curious, Have Empathy, and Be Accountable—and are ready to make a significant impact, we encourage you to apply. Your Role: As the Crypto Compliance Analyst, you’ll work directly with the Chief Compliance Officer of Alpaca Crypto LLC to run the day-to-day AML, sanctions and financial crim",
   "track": "core"
  },
  {
@@ -3480,21 +3405,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5262829007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Assistant Contractor Special Security Officer",
-  "location": "Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-14",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262829007?gh_jid=5262829007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Special Access Program Security team is responsible for ensuring the security of classified information for Anduril’s most sensitive programs and contracts. The team has individuals located across the country and works in a collaborative manner to ensure the security of Anduril and government information, and Anduril’s defense products. ABOUT THE JOB We are looking for an Assistant Contractor Special Access Program Security Officer/Assistant Contractor Special Security Officer (ACSSO) to join our growing team in Washington, DC. This is a security position requiring a qualified security professional in support of special access program (SAP) and Sensitive Compartmented Information (SCI) initiatives. As a ACSSO, you will be responsible for assisting the current CSSO on management, direction, administration and development of security programs and procedures for assigned programs that have contractually imposed security requirements beyond 32 CFR Part 117, National Industrial Security Program Operating Manual (NISPOM) Rule requirements to inclu",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5262813007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -3555,21 +3465,6 @@
   "track": "core"
  },
  {
-  "id": "gh-honeycomb-5449331008",
-  "company": "Honeycomb",
-  "ats": "greenhouse",
-  "title": "Staff AI Operations Lead",
-  "location": "Remote - United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-13",
-  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5449331008",
-  "compensation": null,
-  "excerpt": "What We’re Building Honeycomb is a service for the near and present future, defining observability and raising expectations of what developer tools can do! We’re working with well known companies like HelloFresh, Slack, LaunchDarkly, and Vanguard and more across a range of industries. This is an exciting time in our trajectory, we’ve closed Series D funding, scaled past the 200-person mark, and were named to Forbes’ America’s Best Startups of 2022 and 2023! If you want to see what we’ve been up to, please check out these blog posts and Honeycomb.io press releases . Who We Are We come for the impact, and stay for the culture! We’re a talented, opinionated, passionate, fiercely inclusive, and responsible group of bees. We have conviction and we strive to live our values every day. We want our people to do what they truly love amongst a team of highly talented (but humble) peers. How We Work We are a fully distributed company, which means we believe it is not where you sit, but how you deliver that matters most. We invest in our people and care about how you orient to our culture and processes. At the same time we imbue a lot of trust, autonomy, and accountability from Day 1. #LI-Remote About the problem space AI has changed what's possible in go-to-market, support, and business operations. The constraint is no longer \"can we build it\" — it's \"can we deploy it into a real workflow, prove it made things better, and keep it working.\" Most companies are stuck at the demo stage: a lot of clever prompting, very little that runs reliably on Tuesday morning without someone watching it. This role exists to get us past that, everywhere outside of engineering. Little more about the team: You'll sit on the Data team, which is where this work belongs. Our team already operates at the ",
-  "track": "alt"
- },
- {
   "id": "gh-honeycomb-5449333008",
   "company": "Honeycomb",
   "ats": "greenhouse",
@@ -3580,6 +3475,21 @@
   "employment": null,
   "posted": "2026-10-13",
   "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5449333008",
+  "compensation": null,
+  "excerpt": "What We’re Building Honeycomb is a service for the near and present future, defining observability and raising expectations of what developer tools can do! We’re working with well known companies like HelloFresh, Slack, LaunchDarkly, and Vanguard and more across a range of industries. This is an exciting time in our trajectory, we’ve closed Series D funding, scaled past the 200-person mark, and were named to Forbes’ America’s Best Startups of 2022 and 2023! If you want to see what we’ve been up to, please check out these blog posts and Honeycomb.io press releases . Who We Are We come for the impact, and stay for the culture! We’re a talented, opinionated, passionate, fiercely inclusive, and responsible group of bees. We have conviction and we strive to live our values every day. We want our people to do what they truly love amongst a team of highly talented (but humble) peers. How We Work We are a fully distributed company, which means we believe it is not where you sit, but how you deliver that matters most. We invest in our people and care about how you orient to our culture and processes. At the same time we imbue a lot of trust, autonomy, and accountability from Day 1. #LI-Remote About the problem space AI has changed what's possible in go-to-market, support, and business operations. The constraint is no longer \"can we build it\" — it's \"can we deploy it into a real workflow, prove it made things better, and keep it working.\" Most companies are stuck at the demo stage: a lot of clever prompting, very little that runs reliably on Tuesday morning without someone watching it. This role exists to get us past that, everywhere outside of engineering. Little more about the team: You'll sit on the Data team, which is where this work belongs. Our team already operates at the ",
+  "track": "alt"
+ },
+ {
+  "id": "gh-honeycomb-5449331008",
+  "company": "Honeycomb",
+  "ats": "greenhouse",
+  "title": "Staff AI Operations Lead",
+  "location": "Remote - United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-10-13",
+  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5449331008",
   "compensation": null,
   "excerpt": "What We’re Building Honeycomb is a service for the near and present future, defining observability and raising expectations of what developer tools can do! We’re working with well known companies like HelloFresh, Slack, LaunchDarkly, and Vanguard and more across a range of industries. This is an exciting time in our trajectory, we’ve closed Series D funding, scaled past the 200-person mark, and were named to Forbes’ America’s Best Startups of 2022 and 2023! If you want to see what we’ve been up to, please check out these blog posts and Honeycomb.io press releases . Who We Are We come for the impact, and stay for the culture! We’re a talented, opinionated, passionate, fiercely inclusive, and responsible group of bees. We have conviction and we strive to live our values every day. We want our people to do what they truly love amongst a team of highly talented (but humble) peers. How We Work We are a fully distributed company, which means we believe it is not where you sit, but how you deliver that matters most. We invest in our people and care about how you orient to our culture and processes. At the same time we imbue a lot of trust, autonomy, and accountability from Day 1. #LI-Remote About the problem space AI has changed what's possible in go-to-market, support, and business operations. The constraint is no longer \"can we build it\" — it's \"can we deploy it into a real workflow, prove it made things better, and keep it working.\" Most companies are stuck at the demo stage: a lot of clever prompting, very little that runs reliably on Tuesday morning without someone watching it. This role exists to get us past that, everywhere outside of engineering. Little more about the team: You'll sit on the Data team, which is where this work belongs. Our team already operates at the ",
   "track": "alt"
@@ -3960,21 +3870,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5259071007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Security Engineer, Identity",
-  "location": "Seattle, Washington, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-06",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril's Security Engineering team is looking for a Security Engineer to focus on Identity and Access Management and build and maintain world class defensive controls to protect the systems we use to build our advanced defense technology products. WHAT YOU'LL DO Build an identity engine that powers the whole company and supercharges our security program Create applications that enable and enforce our identity framework across the company Develop integrations that unify identities across IdPs, cloud providers, SaaS tools, and internal systems Automate identity lifecycle operations: provisioning, access reviews, offboarding Collaborate with other IAM engineers and partner teams to define architecture and ship iteratively REQUIRED QUALIFICATIONS Strong programming ability in one or more general purpose languages (Go, Rust, etc) Experience with one or more infrastructure as code languages (e.g., Terraform, AWS CDK) in a production capacity Experience with identity protocols (SAML, OIDC, SCIM, OAuth) or identity providers (Okta, Azure AD, etc.) Prov",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5259072007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -3985,6 +3880,21 @@
   "employment": null,
   "posted": "2026-10-06",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259072007?gh_jid=5259072007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril's Security Engineering team is looking for a Security Engineer to focus on Identity and Access Management and build and maintain world class defensive controls to protect the systems we use to build our advanced defense technology products. WHAT YOU'LL DO Build an identity engine that powers the whole company and supercharges our security program Create applications that enable and enforce our identity framework across the company Develop integrations that unify identities across IdPs, cloud providers, SaaS tools, and internal systems Automate identity lifecycle operations: provisioning, access reviews, offboarding Collaborate with other IAM engineers and partner teams to define architecture and ship iteratively REQUIRED QUALIFICATIONS Strong programming ability in one or more general purpose languages (Go, Rust, etc) Experience with one or more infrastructure as code languages (e.g., Terraform, AWS CDK) in a production capacity Experience with identity protocols (SAML, OIDC, SCIM, OAuth) or identity providers (Okta, Azure AD, etc.) Prov",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5259071007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Senior Security Engineer, Identity",
+  "location": "Seattle, Washington, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-10-06",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril's Security Engineering team is looking for a Security Engineer to focus on Identity and Access Management and build and maintain world class defensive controls to protect the systems we use to build our advanced defense technology products. WHAT YOU'LL DO Build an identity engine that powers the whole company and supercharges our security program Create applications that enable and enforce our identity framework across the company Develop integrations that unify identities across IdPs, cloud providers, SaaS tools, and internal systems Automate identity lifecycle operations: provisioning, access reviews, offboarding Collaborate with other IAM engineers and partner teams to define architecture and ship iteratively REQUIRED QUALIFICATIONS Strong programming ability in one or more general purpose languages (Go, Rust, etc) Experience with one or more infrastructure as code languages (e.g., Terraform, AWS CDK) in a production capacity Experience with identity protocols (SAML, OIDC, SCIM, OAuth) or identity providers (Okta, Azure AD, etc.) Prov",
   "track": "core"
@@ -4110,21 +4020,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5256137007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Program Security Manager",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-02",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256137007?gh_jid=5256137007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Security Team at Anduril is the cornerstone of defense, employing unparalleled security measures and state-of-the-art technology to ensure the protection of our people, assets, operations, and innovations. Given the unique nature of this company, our team supports a host of standard and non-standard taskings integrating physical and digital measures to stay ahead of evolving threats. We also uphold stringent industry and government compliance, creating a secure environment that nurtures the development of cutting-edge defense solutions and ensures Anduril's continued growth and innovation in a complex global landscape. ABOUT THE JOB The Program Security Manage r will provide embedded security support to a dynamic and robust program. The Program Security Manager must be able to understand and interpret security requirements outlined in 32 CFR Part 117, DoDM 5205.07, ICD-705 and applicable customer-specific security requirements. Must be able to work within a collaborative team environment and take independent action, analyze problems, and pro",
-  "track": "core"
- },
- {
   "id": "gh-gitlab-8858174002",
   "company": "GitLab",
   "ats": "greenhouse",
@@ -4227,21 +4122,6 @@
   "url": "https://www.coinbase.com/careers/positions/8232451?gh_jid=8232451",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As a Senior Associate on the Compliance team, you'll support the implementation and execution of Coinbase Canada's compliance program, covering AML/ATF, KYC, sanctions, transaction monitoring, and regulatory reporting under FINTRAC guidelines. This team ensures Coinbase Canada meets its regulatory obligations as the business grows and expands across new products and services. You'll partner with the Canada Chief Compliance Officer to strengthen controls, manage compliance cases, and drive reporting and process improvements that keep Coinbase Canada ahead of evolving Canadian regulatory requirements. What you'll do: Own AML/ATF compliance reporting for Coinbase Canada, including drafting reports related to fiat and virtual asset transactions, STR and LVCTR filings, and ensuring all submissions meet FINTRAC guidelines and timelines. Manage and review assigned compliance cases within defined SLAs, providing clear guidance to internal stakeholders on escalations, EDD reviews, and high-risk or complex matters. Drive regulatory monitoring by tracking FINTRAC announcements",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5252471007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Security Engineer (Factory / OT Environments)",
-  "location": "Costa Mesa, California, United States; Remote; Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-09-29",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5252471007?gh_jid=5252471007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril's Security Engineering team is looking for a security engineer to focus on building world class defensive controls to protect the infrastructure around our advanced defense technology products. This is a role with a direct focus on securing Anduril's OT (Operational Technology) and ICS (Industrial Control Systems) environments. In this role, you will design and implement foundational security solutions playing a critical role in Anduril's rollout of cutting edge factory systems. ABOUT THE JOB We're building out a manufacturing security engineering function within our Security Engineering team. This role is dedicated to one of our most critical production programs - you'd be the embedded security partner for the teams building advanced defense hardware. Here's what makes this different from most security roles: You'd sit at the intersection of factory floor systems and cloud infrastructure, not purely in one world or the other. The program has both on-prem manufacturing environments and a dedicated cloud enclave handling sensitive data, a",
   "track": "core"
  },
  {
@@ -4879,7 +4759,7 @@
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Information Systems Security Officer, Space",
-  "location": "Chantilly, Virginia, United States; Costa Mesa, California, United States",
+  "location": "Costa Mesa, California, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
@@ -5173,21 +5053,6 @@
   "compensation": null,
   "excerpt": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions. Our culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 billion valuation, and became one of Europe's fintech unicorns. Join us for what's next. We're hiring an IT Program Manager who will be at the centre of how Moss buys, manages and eventually retires technology. You'll own the vendor and contract landscape, steer the Tech Operations budget, and lead the company-wide platform migrations and consolidations that come a few times a year. You'll report to the CISO and work closely with our Tech Operations engineers and Information Security team, alongside Legal, People Ops and FP&A, across a technology estate spanning 350 people and five offices. Your responsibilities - Own vendor and contract negotiations across Moss's SaaS, tooling, infrastructure and connectivity providers, running competitive evaluations to build commercial leverage and maintaining the renewal calendar and contract repository - Plan and steer the Tech Operations budget, creating cost transparency per team and driving licence right-sizing, optimisation and consolidation across the tool estate - Partner with teams across Moss to understand how tools are actually used, matching licence tiers to real usage and deciding which overlapping tools to keep based on what genuinely serves people, not just cost - Drive down the number of tools Moss runs by finding shadow IT, bringing it into the process or consolidating it, and owning retirement work together with Information Security - Lead company-wide technology migrations and retirements end to end, from business case an",
   "track": "alt"
- },
- {
-  "id": "ashby-knox-systems-5b9685a2",
-  "company": "Knox Systems",
-  "ats": "ashby",
-  "title": "Security Operations Analyst - Tier 1 ",
-  "location": "United States | Arlington, VA",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-08-26",
-  "url": "https://jobs.ashbyhq.com/knox-systems/5b9685a2-9cd5-43aa-b41b-7c64540fa7a1",
-  "compensation": null,
-  "excerpt": "About Knox Knox runs the largest Federal and DoW managed cloud, building and operating secure cloud and AI environments that support the U.S. government’s most critical missions — from national security and public safety to essential public services. Our customers rely on Knox to deploy production systems that meet the highest standards for security, reliability, and compliance. Work at Knox is high-impact and purpose-driven. The problems we solve are high-stakes, the expectations are high, and the results are visible. Speed, rigor, and trust matter here - because the environments we secure cannot fail. Your contributions are visible, your expertise is relied upon, and the impact of your work is immediate and measurable. We operate at federal scale, securing some of the most sensitive government environments in the country - because the systems we build must perform without fail. HOW WE WORK Most companies run a security team and a network team separately. We don’t. At Knox one team watches everything — performance, availability and security — out of the same queue. You see the whole picture, and a problem never sits with the wrong team while the clock runs. It is a better way to work and a much faster way to learn. HOW WE PRIORITIZE 1. Active intrusion or suspected compromise 2. Service-affecting outage 3. Degradation and early warning signs 4. Customer requests and tickets Higher priorities always come first. You will not be asked to finish a routine ticket while a live alert is open. WHAT YOU'LL DO • Work a fixed four-day shift: Saturday – Tuesday, 11:30 AM – 9:30 PM (remote on Saturday and Sunday; in-office in Arlington on Monday and Tuesday), and hand over with a written log. • Review alerts and decide what to do — escalate, contain, or close with your reasoning no",
-  "track": "core"
  },
  {
   "id": "ashby-knox-systems-b8949426",
