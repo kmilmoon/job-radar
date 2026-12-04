@@ -10,6 +10,11 @@
   "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
  },
  {
+  "id": "weworkremotely-c68001cc34",
+  "coll": "jobs",
+  "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
+ },
+ {
   "id": "gofractional-cambridgespark-fciso",
   "coll": "jobs",
   "url": "https://www.gofractional.com/job/cambridge-spark-fractional-ciso-contract-project-based"
@@ -28,6 +33,11 @@
   "id": "li-4489759966",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4489759966/"
+ },
+ {
+  "id": "li-4483451095",
+  "coll": "jobs",
+  "url": "https://www.linkedin.com/jobs/view/4483451095/"
  },
  {
   "id": "web-ppro-headgrc",
@@ -70,19 +80,19 @@
   "url": "https://jobs.ashbyhq.com/airwallex/45b2b27f-8ead-45b5-b286-34e7076a6013"
  },
  {
+  "id": "li-4493030532",
+  "coll": "jobs",
+  "url": "https://www.linkedin.com/jobs/view/4493030532/"
+ },
+ {
   "id": "li-4488791786",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4488791786/"
  },
  {
-  "id": "gh-justmarkets-5032976101",
+  "id": "himalayas-lingokids-infoseclead",
   "coll": "jobs",
-  "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5032976101"
- },
- {
-  "id": "jobgether-a759c0d6",
-  "coll": "jobs",
-  "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
+  "url": "https://himalayas.app/companies/lingokids/jobs/information-security-lead"
  },
  {
   "id": "li-4473393070",
@@ -135,6 +145,11 @@
   "url": "https://www.linkedin.com/jobs/view/4489202137/"
  },
  {
+  "id": "li-4496716187",
+  "coll": "jobs",
+  "url": "https://www.linkedin.com/jobs/view/4496716187/"
+ },
+ {
   "id": "workable-simprints-DFE7D289",
   "coll": "alt",
   "url": "https://apply.workable.com/simprints/j/DFE7D289AA/"
@@ -145,9 +160,9 @@
   "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
  },
  {
-  "id": "jobgether-467a097f",
+  "id": "aitrainer-ethos-grc-expert",
   "coll": "alt",
-  "url": "https://jobs.lever.co/jobgether/467a097f-66e3-4646-9816-ccab484b7b6a"
+  "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
  },
  {
   "id": "shiny-fractional-coo",
@@ -160,23 +175,18 @@
   "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-safety-testing-expert-5-years"
  },
  {
-  "id": "li-4496350780",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4496350780/"
- },
- {
-  "id": "li-4493030532",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4493030532/"
- },
- {
-  "id": "li-4496716187",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4496716187/"
- },
- {
   "id": "mercor-cybersecurity-itgrc-evaluator-636835VR",
   "coll": "alt",
   "url": "https://work.mercor.com/m/636835VR"
+ },
+ {
+  "id": "lever-coinspaid-526ec79c",
+  "coll": "jobs",
+  "url": "https://jobs.eu.lever.co/coinspaid/526ec79c-4ce9-4912-a0fe-94de8bf057ca"
+ },
+ {
+  "id": "builtin-dlocal-7513421",
+  "coll": "alt",
+  "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
  }
 ]
