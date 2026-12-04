@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T04:53:17+00:00",
+ "checked": "2026-12-04T04:59:27+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -12,6 +12,12 @@
    "reason": "La página da error 404",
    "http": 404,
    "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
+  },
+  "jobs/weworkremotely-c68001cc34": {
+   "status": "closed",
+   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
+   "http": 200,
+   "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
   },
   "jobs/gofractional-cambridgespark-fciso": {
    "status": "closed",
@@ -36,6 +42,12 @@
    "reason": "LinkedIn no deja comprobarlo automáticamente",
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489759966/"
+  },
+  "jobs/li-4483451095": {
+   "status": "unknown",
+   "reason": "LinkedIn no deja comprobarlo automáticamente",
+   "http": null,
+   "url": "https://www.linkedin.com/jobs/view/4483451095/"
   },
   "jobs/web-ppro-headgrc": {
    "status": "closed",
@@ -85,23 +97,23 @@
    "http": 200,
    "url": "https://jobs.ashbyhq.com/airwallex/45b2b27f-8ead-45b5-b286-34e7076a6013"
   },
+  "jobs/li-4493030532": {
+   "status": "unknown",
+   "reason": "LinkedIn no deja comprobarlo automáticamente",
+   "http": null,
+   "url": "https://www.linkedin.com/jobs/view/4493030532/"
+  },
   "jobs/li-4488791786": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4488791786/"
   },
-  "jobs/gh-justmarkets-5032976101": {
-   "status": "open",
-   "reason": "Sigue publicada en Greenhouse",
-   "http": 200,
-   "url": "https://job-boards.eu.greenhouse.io/justmarkets/jobs/5032976101"
-  },
-  "jobs/jobgether-a759c0d6": {
-   "status": "open",
-   "reason": "Sigue publicada en Lever",
-   "http": 200,
-   "url": "https://jobs.lever.co/jobgether/a759c0d6-e3ef-437e-8a14-51b2df541a47"
+  "jobs/himalayas-lingokids-infoseclead": {
+   "status": "unknown",
+   "reason": "La página respondió 403",
+   "http": 403,
+   "url": "https://himalayas.app/companies/lingokids/jobs/information-security-lead"
   },
   "jobs/li-4473393070": {
    "status": "unknown",
@@ -163,6 +175,12 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489202137/"
   },
+  "jobs/li-4496716187": {
+   "status": "unknown",
+   "reason": "LinkedIn no deja comprobarlo automáticamente",
+   "http": null,
+   "url": "https://www.linkedin.com/jobs/view/4496716187/"
+  },
   "alt/workable-simprints-DFE7D289": {
    "status": "closed",
    "reason": "Workable ya no la tiene",
@@ -175,11 +193,11 @@
    "http": 404,
    "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
   },
-  "alt/jobgether-467a097f": {
+  "alt/aitrainer-ethos-grc-expert": {
    "status": "open",
-   "reason": "Sigue publicada en Lever",
+   "reason": "La página sigue mostrando la opción de aplicar",
    "http": 200,
-   "url": "https://jobs.lever.co/jobgether/467a097f-66e3-4646-9816-ccab484b7b6a"
+   "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
   },
   "alt/shiny-fractional-coo": {
    "status": "closed",
@@ -193,29 +211,23 @@
    "http": 403,
    "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-safety-testing-expert-5-years"
   },
-  "jobs/li-4496350780": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4496350780/"
-  },
-  "jobs/li-4493030532": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4493030532/"
-  },
-  "jobs/li-4496716187": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4496716187/"
-  },
   "alt/mercor-cybersecurity-itgrc-evaluator-636835VR": {
    "status": "closed",
    "reason": "La página dice que la oferta está cerrada",
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
+  },
+  "jobs/lever-coinspaid-526ec79c": {
+   "status": "closed",
+   "reason": "La página da error 404",
+   "http": 404,
+   "url": "https://jobs.eu.lever.co/coinspaid/526ec79c-4ce9-4912-a0fe-94de8bf057ca"
+  },
+  "alt/builtin-dlocal-7513421": {
+   "status": "open",
+   "reason": "La página sigue mostrando la opción de aplicar",
+   "http": 200,
+   "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
   }
  }
 }
