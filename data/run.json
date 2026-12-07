@@ -1,8 +1,8 @@
 {
- "ranAt": "2026-12-07T04:52:37+00:00",
+ "ranAt": "2026-12-07T14:19:31+00:00",
  "companies": 188,
  "boardsRead": 107,
- "matchingJobs": 447,
+ "matchingJobs": 446,
  "noBoardFound": [
   "MultiSafepay",
   "Tucuvi",
@@ -88,37 +88,36 @@
  ],
  "errors": [],
  "aggregators": {
-  "jobgether": 14,
-  "himalayas": 3,
+  "jobgether": 15,
+  "himalayas": 4,
   "workingnomads": 0,
   "getonboard": 2,
-  "rss": 100,
+  "rss": 102,
   "gofractional": 4,
   "_raw": {
-   "jobgether_raw": 3814,
-   "https://himalayas.app/jobs/api": "HTTP 200, 141378 bytes",
+   "jobgether_raw": 4407,
+   "https://himalayas.app/jobs/api": "HTTP 200, 146630 bytes",
    "himalayas_raw": 500,
    "https://www.workingnomads.com/api/exposed_jobs/": "HTTP 200, 187327 bytes",
    "workingnomads_raw": 37,
    "https://www.getonbrd.com/api/v0/search/jobs": "HTTP 200, 60 bytes",
-   "getonboard_raw": 245,
-   "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss": "HTTP 200, 1786126 bytes",
-   "weworkremotely_raw": 899,
-   "https://weworkremotely.com/categories/all-other-remote-jobs.rss": "HTTP 200, 3518014 bytes",
-   "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss": "HTTP 200, 2330623 bytes",
-   "https://weworkremotely.com/categories/remote-customer-support-jobs.rss": "HTTP 200, 1871631 bytes",
-   "https://jobspresso.co/": "HTTP 200, 82936 bytes",
-   "jobspresso_raw": 10,
-   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 18886 bytes",
+   "getonboard_raw": 244,
+   "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss": "HTTP 200, 1786509 bytes",
+   "weworkremotely_raw": 908,
+   "https://weworkremotely.com/categories/all-other-remote-jobs.rss": "HTTP 200, 3558446 bytes",
+   "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss": "HTTP 200, 2420816 bytes",
+   "https://weworkremotely.com/categories/remote-customer-support-jobs.rss": "HTTP 200, 1845219 bytes",
+   "https://jobspresso.co/": "HTTPError: HTTP Error 403: Forbidden",
+   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 19400 bytes",
    "nodesk_raw": 10,
-   "https://www.gofractional.com/jobs/fractional-ciso": "HTTP 200, 189156 bytes",
-   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 196091 bytes",
-   "https://www.gofractional.com/jobs/operations": "HTTP 200, 306350 bytes",
-   "https://www.gofractional.com/jobs/legal": "HTTP 200, 277550 bytes",
-   "https://www.gofractional.com/jobs/executive": "HTTP 200, 345033 bytes",
-   "https://www.gofractional.com/jobs/interim": "HTTP 200, 320383 bytes",
-   "https://www.gofractional.com/jobs/remote": "HTTP 200, 343595 bytes",
-   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 351084 bytes",
+   "https://www.gofractional.com/jobs/fractional-ciso": "HTTP 200, 189934 bytes",
+   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 196869 bytes",
+   "https://www.gofractional.com/jobs/operations": "HTTP 200, 306726 bytes",
+   "https://www.gofractional.com/jobs/legal": "HTTP 200, 277553 bytes",
+   "https://www.gofractional.com/jobs/executive": "HTTP 200, 344445 bytes",
+   "https://www.gofractional.com/jobs/interim": "HTTP 200, 321028 bytes",
+   "https://www.gofractional.com/jobs/remote": "HTTP 200, 344373 bytes",
+   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 351861 bytes",
    "gofractional_raw": 91,
    "https://www.gofractional.com/job/taina-technology-limited-chief-operating-officer-permanent-or-fractional": "HTTP 200, 163663 bytes",
    "https://www.gofractional.com/job/teamtailor-erp-transformation-procurement-lead-dechra": "HTTP 200, 166350 bytes",
@@ -166,6 +165,8 @@
    "https://www.gofractional.com/job/jobvite-resolver-careers-head-of-people-culture-12-month-contract": "HTTP 200, 224458 bytes",
    "https://www.gofractional.com/job/gusto-hardware-cto-contract-part-time-at-win-reality-llc-gusto": "HTTP 200, 172586 bytes",
    "https://www.gofractional.com/job/ycombinator-vice-president-scientific-partnerships-at-infera-y-combinator": "HTTP 200, 158336 bytes",
+   "https://www.gofractional.com/job/department-for-work-and-pensions-dwp-deputy-director-talent-and-apprenticeships-part-time-2033": "HTTP 200, 173162 bytes",
+   "https://www.gofractional.com/job/magnet-media-inc-fractional-chief-marketing-officer": "HTTP 200, 165237 bytes",
    "https://www.gofractional.com/job/superassembly-fractional-finance-director": "HTTP 200, 171088 bytes",
    "https://www.gofractional.com/job/learntastic-fractional-vp-of-growth-marketing-b2b-demand-gen": "HTTP 200, 182848 bytes",
    "https://www.gofractional.com/job/american-university-interim-executive-director-current": "HTTP 200, 190918 bytes",
@@ -174,8 +175,6 @@
    "https://www.gofractional.com/job/free-the-sheep-head-of-technology-fractional-cto": "HTTP 200, 177697 bytes",
    "https://www.gofractional.com/job/the-global-development-incubator-fractional-cfo-malengo": "HTTP 200, 179508 bytes",
    "https://www.gofractional.com/job/oneskin-interim-head-of-integrated-partnerships-6-month-contract": "HTTP 200, 182837 bytes",
-   "https://www.gofractional.com/job/plexus-chief-financial-officer-part-time-3-days-a-week": "HTTP 200, 162810 bytes",
-   "https://www.gofractional.com/job/backpack-healthcare-fractional-chief-financial-officer-cfo": "HTTP 200, 211662 bytes",
    "https://www.gofractional.com/job/personio-jobs-at-hello-magazine": "HTTP 200, 141379 bytes",
    "https://www.gofractional.com/job/pinpointhq-senior-strategic-communications-manager-12-month-ftc": "HTTP 200, 178023 bytes",
    "https://www.gofractional.com/job/personio-jobs-at-stratifai": "HTTP 200, 144395 bytes",
@@ -214,8 +213,8 @@
   }
  },
  "aggregatorJobs": {
-  "core": 68,
-  "alt": 48
+  "core": 69,
+  "alt": 51
  },
  "aggregatorErrors": [],
  "signals": {
@@ -225,23 +224,9 @@
   "leaderHiring": 3
  },
  "triggers": {
-  "ranAt": "2026-12-07T04:52:37+00:00",
-  "ran": [
-   "vendorCustomers"
-  ],
-  "vendorCustomers": {
-   "counts": {
-    "Vanta": 123,
-    "Secureframe": 33,
-    "Drata": 0
-   },
-   "new": 6,
-   "baseline": []
-  },
-  "errors": [
-   "Drata customers: https://drata.com/sitemap.xml: HTTPError: HTTP Error 403: Forbidden",
-   "Drata customers: nothing readable; covered by the daily web search"
-  ],
+  "ranAt": "2026-12-07T14:19:31+00:00",
+  "ran": [],
+  "errors": [],
   "webSearchFallback": [
    "Drata: clientes, partners y auditores (bloquea la lectura automática)",
    "Secureframe: auditores partner (no publica un listado)"
