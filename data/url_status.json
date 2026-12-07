@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T04:59:27+00:00",
+ "checked": "2026-12-07T04:52:49+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -96,6 +96,12 @@
    "reason": "API de Ashby ilegible",
    "http": 200,
    "url": "https://jobs.ashbyhq.com/airwallex/45b2b27f-8ead-45b5-b286-34e7076a6013"
+  },
+  "jobs/kraken-grc-ma": {
+   "status": "closed",
+   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
+   "http": 200,
+   "url": "https://www.workingnomads.com/job/go/2017873/"
   },
   "jobs/li-4493030532": {
    "status": "unknown",
@@ -199,6 +205,12 @@
    "http": 200,
    "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
   },
+  "alt/builtin-dlocal-7513421": {
+   "status": "open",
+   "reason": "La página sigue mostrando la opción de aplicar",
+   "http": 200,
+   "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
+  },
   "alt/shiny-fractional-coo": {
    "status": "closed",
    "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
@@ -217,17 +229,17 @@
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
   },
-  "jobs/lever-coinspaid-526ec79c": {
+  "jobs/teamtailor-vfxfinancial-7441091": {
    "status": "closed",
-   "reason": "La página da error 404",
-   "http": 404,
-   "url": "https://jobs.eu.lever.co/coinspaid/526ec79c-4ce9-4912-a0fe-94de8bf057ca"
+   "reason": "La página da error 410",
+   "http": 410,
+   "url": "https://vfxfinancial.teamtailor.com/jobs/7441091-information-security-lead"
   },
-  "alt/builtin-dlocal-7513421": {
-   "status": "open",
-   "reason": "La página sigue mostrando la opción de aplicar",
+  "alt/mercor-regulatory-compliance-risk-AAABnk63": {
+   "status": "closed",
+   "reason": "La página dice que la oferta está cerrada",
    "http": 200,
-   "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
+   "url": "https://work.mercor.com/jobs/list_AAABnk63mDz6edw-8CJF07QC/regulatory-compliance-risk-management-expert"
   }
  }
 }
