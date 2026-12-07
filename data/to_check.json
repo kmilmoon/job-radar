@@ -80,6 +80,11 @@
   "url": "https://jobs.ashbyhq.com/airwallex/45b2b27f-8ead-45b5-b286-34e7076a6013"
  },
  {
+  "id": "kraken-grc-ma",
+  "coll": "jobs",
+  "url": "https://www.workingnomads.com/job/go/2017873/"
+ },
+ {
   "id": "li-4493030532",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4493030532/"
@@ -165,6 +170,11 @@
   "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
  },
  {
+  "id": "builtin-dlocal-7513421",
+  "coll": "alt",
+  "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
+ },
+ {
   "id": "shiny-fractional-coo",
   "coll": "alt",
   "url": "https://useshiny.com/job/fractional-coo-for-startups-madrid-wfh-4/"
@@ -180,13 +190,13 @@
   "url": "https://work.mercor.com/m/636835VR"
  },
  {
-  "id": "lever-coinspaid-526ec79c",
+  "id": "teamtailor-vfxfinancial-7441091",
   "coll": "jobs",
-  "url": "https://jobs.eu.lever.co/coinspaid/526ec79c-4ce9-4912-a0fe-94de8bf057ca"
+  "url": "https://vfxfinancial.teamtailor.com/jobs/7441091-information-security-lead"
  },
  {
-  "id": "builtin-dlocal-7513421",
+  "id": "mercor-regulatory-compliance-risk-AAABnk63",
   "coll": "alt",
-  "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
+  "url": "https://work.mercor.com/jobs/list_AAABnk63mDz6edw-8CJF07QC/regulatory-compliance-risk-management-expert"
  }
 ]

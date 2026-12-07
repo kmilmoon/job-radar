@@ -935,5 +935,19 @@
  },
  {
   "name": "Intelligent Legal Solutions"
+ },
+ {
+  "name": "Feedzai",
+  "ats": "greenhouse",
+  "slugs": [
+   "feedzai"
+  ]
+ },
+ {
+  "name": "TRM Labs",
+  "ats": "greenhouse",
+  "slugs": [
+   "trmlabs"
+  ]
  }
 ]
