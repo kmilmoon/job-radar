@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T04:51:47+00:00",
+ "checked": "2026-12-08T15:01:46+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -99,8 +99,8 @@
   },
   "jobs/kraken-grc-ma": {
    "status": "closed",
-   "reason": "La página da error 404",
-   "http": 404,
+   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
+   "http": 200,
    "url": "https://www.workingnomads.com/job/go/2017873/"
   },
   "jobs/li-4493030532": {
@@ -225,7 +225,7 @@
   },
   "alt/mercor-cybersecurity-itgrc-evaluator-636835VR": {
    "status": "closed",
-   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
+   "reason": "La página dice que la oferta está cerrada",
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
   },

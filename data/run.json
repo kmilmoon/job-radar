@@ -1,8 +1,8 @@
 {
- "ranAt": "2026-12-08T04:51:32+00:00",
+ "ranAt": "2026-12-08T15:01:28+00:00",
  "companies": 188,
  "boardsRead": 107,
- "matchingJobs": 449,
+ "matchingJobs": 450,
  "noBoardFound": [
   "MultiSafepay",
   "Tucuvi",
@@ -88,38 +88,37 @@
  ],
  "errors": [],
  "aggregators": {
-  "jobgether": 9,
-  "himalayas": 0,
+  "jobgether": 0,
+  "himalayas": 7,
   "workingnomads": 0,
   "getonboard": 2,
-  "rss": 105,
+  "rss": 107,
   "gofractional": 4,
   "_raw": {
-   "jobgether_raw": 3456,
-   "https://himalayas.app/jobs/api": "HTTP 200, 145177 bytes",
+   "https://himalayas.app/jobs/api": "HTTP 200, 97734 bytes",
    "himalayas_raw": 500,
    "https://www.workingnomads.com/api/exposed_jobs/": "HTTP 200, 187327 bytes",
    "workingnomads_raw": 37,
    "https://www.getonbrd.com/api/v0/search/jobs": "HTTP 200, 60 bytes",
-   "getonboard_raw": 250,
-   "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss": "HTTP 200, 1797657 bytes",
-   "weworkremotely_raw": 931,
-   "https://weworkremotely.com/categories/all-other-remote-jobs.rss": "HTTP 200, 3735294 bytes",
-   "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss": "HTTP 200, 2592895 bytes",
-   "https://weworkremotely.com/categories/remote-customer-support-jobs.rss": "HTTP 200, 1947926 bytes",
-   "https://jobspresso.co/": "HTTP 200, 100330 bytes",
+   "getonboard_raw": 251,
+   "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss": "HTTP 200, 1806958 bytes",
+   "weworkremotely_raw": 932,
+   "https://weworkremotely.com/categories/all-other-remote-jobs.rss": "HTTP 200, 3694985 bytes",
+   "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss": "HTTP 200, 2608846 bytes",
+   "https://weworkremotely.com/categories/remote-customer-support-jobs.rss": "HTTP 200, 1946301 bytes",
+   "https://jobspresso.co/": "HTTP 200, 82272 bytes",
    "jobspresso_raw": 10,
-   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 18483 bytes",
+   "https://nodesk.co/remote-jobs/index.xml": "HTTP 200, 15499 bytes",
    "nodesk_raw": 10,
-   "https://www.gofractional.com/jobs/fractional-ciso": "HTTP 200, 190329 bytes",
-   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 197210 bytes",
-   "https://www.gofractional.com/jobs/operations": "HTTP 200, 304737 bytes",
-   "https://www.gofractional.com/jobs/legal": "HTTP 200, 276059 bytes",
-   "https://www.gofractional.com/jobs/executive": "HTTP 200, 344563 bytes",
-   "https://www.gofractional.com/jobs/interim": "HTTP 200, 319831 bytes",
-   "https://www.gofractional.com/jobs/remote": "HTTP 200, 341488 bytes",
-   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 349760 bytes",
-   "gofractional_raw": 94,
+   "https://www.gofractional.com/jobs/fractional-ciso": "HTTP 200, 190636 bytes",
+   "https://www.gofractional.com/jobs/fractional-coo": "HTTP 200, 197516 bytes",
+   "https://www.gofractional.com/jobs/operations": "HTTP 200, 304738 bytes",
+   "https://www.gofractional.com/jobs/legal": "HTTP 200, 283233 bytes",
+   "https://www.gofractional.com/jobs/executive": "HTTP 200, 344870 bytes",
+   "https://www.gofractional.com/jobs/interim": "HTTP 200, 319833 bytes",
+   "https://www.gofractional.com/jobs/remote": "HTTP 200, 341796 bytes",
+   "https://www.gofractional.com/jobs/contract-to-hire": "HTTP 200, 350320 bytes",
+   "gofractional_raw": 95,
    "https://www.gofractional.com/job/taina-technology-limited-chief-operating-officer-permanent-or-fractional": "HTTP 200, 163449 bytes",
    "https://www.gofractional.com/job/teamtailor-erp-transformation-procurement-lead-dechra": "HTTP 200, 166136 bytes",
    "https://www.gofractional.com/job/ashbyhq-rev-ops-enablement-manager-12-month-ftc-funding-circle": "HTTP 200, 177800 bytes",
@@ -152,6 +151,7 @@
    "https://www.gofractional.com/job/greenhouse-compliance-specialist-12-months-fixed-term-greenhouse": "HTTP 200, 180028 bytes",
    "https://www.gofractional.com/job/ashbyhq-general-counsel-chariot-claims-jobs": "HTTP 200, 157477 bytes",
    "https://www.gofractional.com/job/wellfound-founding-technical-product-engineer-contract-to-hire-wellfound": "HTTP 200, 165432 bytes",
+   "https://www.gofractional.com/job/vertical-iq-part-time-legal-or-cfo-professional": "HTTP 200, 161851 bytes",
    "https://www.gofractional.com/job/bare-head-of-legal-practice-probate-estates-bare-law": "HTTP 200, 174485 bytes",
    "https://www.gofractional.com/job/atomic-invest-fractional-compliance": "HTTP 200, 164605 bytes",
    "https://www.gofractional.com/job/endava-employment-legal-counsel-interim-6-months": "HTTP 200, 178571 bytes",
@@ -213,14 +213,16 @@
    "https://www.gofractional.com/job/greenhouse-job-application-for-senior-event-marketing-manager-at-federato": "HTTP 200, 165038 bytes",
    "https://www.gofractional.com/job/greenhouse-job-application-for-recruiter-contract-at-chaos-industries": "HTTP 200, 174993 bytes",
    "https://www.gofractional.com/job/greenhouse-job-application-for-interim-country-manager-fractional-uk-at-finn": "HTTP 200, 170666 bytes",
-   "https://www.gofractional.com/job/trans-up-front-director-of-development": "HTTP 200, 193390 bytes"
+   "https://www.gofractional.com/job/activtrak-marketing-consultant": "HTTP 200, 160519 bytes"
   }
  },
  "aggregatorJobs": {
-  "core": 71,
-  "alt": 42
+  "core": 66,
+  "alt": 47
  },
- "aggregatorErrors": [],
+ "aggregatorErrors": [
+  "jobgether: TimeoutError: The read operation timed out"
+ ],
  "signals": {
   "companies": 62,
   "firstHire": 45,
@@ -228,7 +230,7 @@
   "leaderHiring": 3
  },
  "triggers": {
-  "ranAt": "2026-12-08T04:51:32+00:00",
+  "ranAt": "2026-12-08T15:01:28+00:00",
   "ran": [],
   "errors": [],
   "webSearchFallback": [
