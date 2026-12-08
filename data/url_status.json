@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T14:19:44+00:00",
+ "checked": "2026-12-08T04:51:47+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -225,21 +225,21 @@
   },
   "alt/mercor-cybersecurity-itgrc-evaluator-636835VR": {
    "status": "closed",
-   "reason": "La página dice que la oferta está cerrada",
+   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
   },
-  "jobs/teamtailor-vfxfinancial-7441091": {
-   "status": "closed",
-   "reason": "La página da error 410",
-   "http": 410,
-   "url": "https://vfxfinancial.teamtailor.com/jobs/7441091-information-security-lead"
+  "jobs/jobgether-121a5f58": {
+   "status": "open",
+   "reason": "Sigue publicada en Lever",
+   "http": 200,
+   "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
   },
-  "alt/mercor-regulatory-compliance-risk-AAABnk63": {
+  "jobs/web-technosylva-infosecmgr-57762519": {
    "status": "closed",
    "reason": "La página dice que la oferta está cerrada",
    "http": 200,
-   "url": "https://work.mercor.com/jobs/list_AAABnk63mDz6edw-8CJF07QC/regulatory-compliance-risk-management-expert"
+   "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
   }
  }
 }

@@ -1,17 +1,45 @@
 [
  {
-  "id": "jobgether-b34c875a",
+  "id": "jobgether-436d5343",
   "source": "jobgether",
-  "track": "alt",
-  "title": "International- Senior Program Manager",
+  "track": "core",
+  "title": "Middle AI Security Engineer",
   "company": "Jobgether (empresa oculta)",
   "location": "Spain; Spain",
   "employment": "Full-time",
-  "posted": "2026-12-07",
-  "url": "https://jobs.lever.co/jobgether/b34c875a-78e3-4bb5-9ef8-39eea68bc993",
+  "posted": "2026-12-08",
+  "url": "https://jobs.lever.co/jobgether/436d5343-abfd-4a51-aa4c-fb0555345282",
   "compensation": null,
   "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Program Manager – HSO International based in Spain. As a Senior Program Manager, you will lead complex, large-scale digital transformation programs, ensuring that multiple projects and workstreams deliver measurable business outcomes. You will oversee the full program lifecycle, from strategic planning and mobilization to execution, governance, and value realization. Working across international teams, you will establish clear roadmaps, manage dependencies, and guide critical decisions involving scope, timelines, costs, and resources. You will collaborate closely with senior stakeholders, customers, architects, and delivery teams to maintain alignment and protect solution quality. This role combines strategic leadership with delivery oversight in Microsoft Dynamics 365, Data, and AI transformation environments. It offers the opportunity to influence global initiatives while developing high-performing teams and strengthening organizational delivery excellence."
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Middle AI Security Engineer based in Spain. We are seeking a skilled AI Security Engineer to strengthen the security of AI-powered products, internal agents, and third-party artificial intelligence tools. In this role, you will help establish secure AI adoption practices while protecting systems throughout the entire machine learning lifecycle. You will combine hands-on security engineering, threat modeling, penetration testing, and Python automation to identify and mitigate emerging AI-related risks. Working closely with Machine Learning, Data Science, Product Engineering, Legal, and Compliance teams, you will develop practical security solutions that support innovation without compromising protection. This opportunity offers the chance to shape AI security standards, build intelligent security automation, and contribute to a fast-paced, international, remote-first technology environment."
+ },
+ {
+  "id": "nodesk-4aec714611",
+  "source": "nodesk",
+  "track": "core",
+  "title": "Offensive Security Engineer - AMER at ClickHouse",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-08",
+  "url": "https://nodesk.co/remote-jobs/clickhouse-offensive-security-engineer-amer/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "About the team The Security Team is responsible for providing key security capabilities covering application, cloud and enterprise security, incident response, detection and GRC. Our team is looking for an experienced, hands-on security practitioner, who will drive the adoption of modern security processes and tooling, with focus on supporting our engineering and product teams in improving the security posture of our platforms and services. What you will do: Identify security gaps and vulnerabilities in all ClickHouse offerings triage a wide range of vulnerabilities reported via our bug bounty program, responsible disclosure, GitHub Issues covering web, API and server - client assets including low level memory issues like heap or buffer overflows"
+ },
+ {
+  "id": "nodesk-2e15899bc3",
+  "source": "nodesk",
+  "track": "core",
+  "title": "GRC Analyst at Tines",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-08",
+  "url": "https://nodesk.co/remote-jobs/tines-grc-analyst/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life."
  },
  {
   "id": "jobgether-ecd164c8",
@@ -28,61 +56,18 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Platform Engineer - AI Resilience & Security Enhancements (Contract) based in Spain. This is an opportunity to join a highly collaborative engineering team as a senior platform engineer, helping evolve the security and resilience of a cloud-native payments platform. You will design, build, and operate capabilities that keep systems secure, trusted, and resilient as the technology landscape changes. The role combines hands-on infrastructure engineering with security-focused platform development, covering API security, cryptographic controls, AI governance, software supply chain security, and automated security tooling. You will work closely with engineers, platform specialists, and security experts to deliver production-ready solutions that are scalable, maintainable, and embedded into the software development lifecycle. This is a 100% remote contract role open to contractors based in select European countries. Note that the original posting lists Europe-based locations (not the UK) and a London office visit on day one, so please confirm location e"
  },
  {
-  "id": "himalayas-te-640471697",
-  "source": "himalayas",
+  "id": "jobgether-b34c875a",
+  "source": "jobgether",
   "track": "alt",
-  "title": "Freelance Norwegian Teacher - Remote",
-  "company": "Busuu",
-  "location": "Australia, Brazil, Canada, India, Mexico, Philippines, Romania, South Korea, Spain",
-  "employment": "Contractor",
+  "title": "Senior Program Manager",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
   "posted": "2026-12-07",
-  "url": "https://himalayas.app/companies/busuu/jobs/freelance-norwegian-teacher-remote-640471697?utm_source=api",
+  "url": "https://jobs.lever.co/jobgether/b34c875a-78e3-4bb5-9ef8-39eea68bc993",
   "compensation": null,
-  "tags": [
-   "Norwegian-Teacher",
-   "Online-Teacher",
-   "Language-Teacher",
-   "Freelance-Tutor"
-  ],
-  "excerpt": "About us Joining Busuu means being part of one of the top EdTech companies in the world, a multiple award-winner recognised for its innovation and impact in language learning."
- },
- {
-  "id": "himalayas-gram-manager",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "HSO International- Senior Program Manager",
-  "company": "HSO Group B.V.",
-  "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Re",
-  "employment": "Full Time",
-  "posted": "2026-12-07",
-  "url": "https://himalayas.app/companies/hso-group-b-v/jobs/hso-international-senior-program-manager?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Program-Manager",
-   "ERP-Program-Manager",
-   "Transformation-Program-Manager",
-   "Project-Manager"
-  ],
-  "excerpt": "Position: Program Manager Department: Program Services Visa Sponsorship: You must have legal working rights in your country of residence within the EMEA region."
- },
- {
-  "id": "himalayas-nt-dedicated",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "FSP Principal Medical Writer (Regulatory) - Client-Dedicated",
-  "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "location": "France, Greece, Italy, Poland, Portugal, Spain, United Kingdom",
-  "employment": "Full Time",
-  "posted": "2026-12-07",
-  "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/fsp-principal-medical-writer-regulatory-client-dedicated?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Regulatory-Medical-Writer",
-   "Medical-Writer",
-   "Clinical-Research-Writer",
-   "Regulatory-Affairs-Writer"
-  ],
-  "excerpt": "Work Schedule Standard (Mon-Fri)Environmental Conditions OfficeJob Description At Thermo Fisher Scientific, you will discover meaningful work that makes a positive impact on a global scale."
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Program Manager based in Spain. As a Senior Program Manager, you will lead complex, large-scale digital transformation programs, ensuring that multiple projects and workstreams deliver measurable business outcomes. You will oversee the full program lifecycle, from strategic planning and mobilization to execution, governance, and value realization. Working across international teams, you will establish clear roadmaps, manage dependencies, and guide critical decisions involving scope, timelines, costs, and resources. You will collaborate closely with senior stakeholders, customers, architects, and delivery teams to maintain alignment and protect solution quality. This role combines strategic leadership with delivery oversight in Microsoft Dynamics 365, Data, and AI transformation environments. It offers the opportunity to influence global initiatives while developing high-performing teams and strengthening organizational delivery excellence."
  },
  {
   "id": "weworkremotely-76fb925d1c",
@@ -99,6 +84,20 @@
   "excerpt": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to th"
  },
  {
+  "id": "weworkremotely-e90eae4d61",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Principal Specialist Sales Engineer, Data Security - Federal / Fed Civ",
+  "company": "Zscaler",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-07",
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-specialist-sales-engineer-data-security-federal-fed-civ?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote - USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. We are looking for a Principal Specialist Sales Engineer for Data Security serving our customers in the Public"
+ },
+ {
   "id": "weworkremotely-2ff708f3b3",
   "source": "weworkremotely",
   "track": "core",
@@ -111,6 +110,20 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - Singapore Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Coinbase Singapore is building a robust, scalable compliance function in support of our Monetary Authority of Singapore (MAS) regulatory obligations. As Compliance Manager, you will partner with the Singapore CCO and cross-functional stakeholders across Compliance, Legal, Risk, Product, and Operations to advance our Capital Markets Services (CMS) licensing program and maintain a compliance framework aligned with MAS expectations. While many rol"
+ },
+ {
+  "id": "weworkremotely-c90b01a097",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Senior Engineer, Security Automation",
+  "company": "Twilio",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-07",
+  "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Senior Security Engineer, Security Automation on Twilio’s Information Security Team. About the job This position is needed to assist Twili"
  },
  {
   "id": "weworkremotely-bd776e9987",
@@ -141,61 +154,18 @@
   "excerpt": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Team The Security Engineering team's mission is to safeguard our AI systems and maintain the trust of our users and society at large. Whether we're developing critical security infrastructure, building secure development practices, or partnering with our research and product teams, we are committed to operating as a world-class security organization and keeping the safety and trust of our users at the forefront of everything we do. What You’ll Do: Conduct red and purple team engagements simulating advanced threat actors across our cloud infrastructure, endpoints and bare metal deployments. Penetration test specific, high value deployments. Contribute to AI-assisted security testing tooling and workflows. Work cross functionally"
  },
  {
-  "id": "nodesk-4c043b474c",
-  "source": "nodesk",
+  "id": "weworkremotely-ba65254b77",
+  "source": "weworkremotely",
   "track": "core",
-  "title": "Senior Privacy Engineer, Compliance Engineering at Reddit",
-  "company": "",
-  "location": "",
-  "employment": null,
+  "title": "GRC Analyst",
+  "company": "Tines",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
   "posted": "2026-12-07",
-  "url": "https://nodesk.co/remote-jobs/reddit-senior-privacy-engineer-compliance-engineering/",
+  "url": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
   "compensation": null,
   "tags": [],
-  "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. Team Description"
- },
- {
-  "id": "nodesk-80681fa8e7",
-  "source": "nodesk",
-  "track": "core",
-  "title": "Senior IT Controls &amp; Compliance Analyst at ŌURA",
-  "company": "",
-  "location": "",
-  "employment": null,
-  "posted": "2026-12-07",
-  "url": "https://nodesk.co/remote-jobs/-ura-senior-it-controls-compliance-analyst/",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work — both in and out of the office."
- },
- {
-  "id": "himalayas-her-for-kids",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Online English teacher for kids",
-  "company": "All Right",
-  "location": "Worldwide",
-  "employment": "Contractor",
-  "posted": "2026-12-06",
-  "url": "https://himalayas.app/companies/all-right/jobs/online-english-teacher-for-kids?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "ESL-Teacher",
-   "Online-English-Teaching",
-   "English-Teacher",
-   "Teaching-English-As-A-Foreign-Language",
-   "Children's-Education",
-   "Online-English-Teacher",
-   "Online-English-Tutor",
-   "English-Tutor",
-   "Online-English-Instructor",
-   "Online-ESL-Teacher",
-   "Online-Language-Teacher",
-   "Teaching-English-Online",
-   "Virtual-English-Teacher",
-   "Education"
-  ],
-  "excerpt": "All Right is a leading Ukrainian IT company that has been helping children worldwide learn English with ease and enjoyment for 8 years!"
+  "excerpt": "Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life. Founded by Eoin Hinchy and Thomas Kinsella and co-headquartered in Dublin and Boston, Tines is truly agnostic and helps organizations bring their entire technology stack – any model, any tool, any system, any infrastructure – together. At Tines, we're driven by our values of Simplicity, Speed, and Soundness. We're committed to delivering exceptional customer experiences while fostering a company culture that nurtures individual curiosity, growth, and integrity. We’re excited about what’s next, and we’re looking for others to join us on our journey. Tines is seeking a detail-oriented Go"
  },
  {
   "id": "weworkremotely-3ce93062db",
@@ -730,20 +700,6 @@
   "excerpt": "We are open to hearing from candidates seeking either a permanent position or a fractional engagement, provided they bring the seniority, availability and hands-on experience required for the role. Working closely with the CEO and Board, the COO will take ownership of the effective running of the business and play a key role in strategic corporate activity, including fundraising, M&A and other corporate finance transactions. This is a hands-on leadership role for someone equally comfortable shaping strategy and getting directly involved in delivery, including transaction preparation, data rooms, due diligence and negotiations. The Role The COO will act as the CEO’s principal internal business partner and operational lead, with responsibility for: Leading company-wide operational performance and execution. Translating strategy into clear plans, priorities, accountabilities and KPIs. Driving alignment and delivery across Product, Technology, Sales, Customer Success and Corporate Functions. Leading and coordinating fundraising, M&A and corporate finance transactions, including hands-on involvement in preparation, data rooms, due diligence, negotiations and transaction execution. Suppo"
  },
  {
-  "id": "jobgether-c49c23fe",
-  "source": "jobgether",
-  "track": "core",
-  "title": "AI & Cybersecurity Conformity Assessment Specialist – Machinery Safety",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-02",
-  "url": "https://jobs.lever.co/jobgether/c49c23fe-9dcb-4bf7-9be5-e32212acfe0e",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an AI & Cybersecurity Conformity Assessment Specialist – Machinery Safety based in Spain. The AI & Cybersecurity Conformity Assessment Specialist will serve as a leading technical authority for machinery safety, with a particular focus on artificial intelligence and cybersecurity requirements under the EU Machinery Regulation. This role will establish harmonised assessment procedures, technical standards, and competence frameworks across an international network of Notified Bodies. Combining deep regulatory expertise with emerging AI and digital technologies, you will help organisations address evolving compliance challenges while maintaining rigorous safety and impartiality standards. You will also contribute to the responsible integration of AI-assisted tools into certification workflows, ensuring that all conformity decisions remain under qualified human control. Working with international affiliates, accreditation bodies, and technical experts, you will strengthen assessment capabilities and promote consistent practices across markets. This is an opp"
- },
- {
   "id": "jobgether-ee729cc4",
   "source": "jobgether",
   "track": "core",
@@ -756,34 +712,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Regional Data Center Security Manager based in Spain. This is a strategic leadership opportunity for an experienced physical security professional to oversee and strengthen data center security operations across Europe. You will drive regional security strategy while supporting the development, construction, and commissioning of new data center facilities. Managing a growing, geographically distributed team, you will ensure consistent security standards across company-operated and colocation environments. Working closely with engineering, construction, facilities, IT, and operations teams, you will identify risks, implement mitigation strategies, and maintain operational resilience. The position combines strategic planning with hands-on operational leadership in a rapidly expanding AI infrastructure environment. You will have significant ownership in scaling regional security capabilities, developing robust operating models, and protecting critical infrastructure across multiple countries."
- },
- {
-  "id": "jobgether-be11cf07",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Senior MarTech Data Domain – End-to-End Data & Governance",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-02",
-  "url": "https://jobs.lever.co/jobgether/be11cf07-6e1c-4850-b55c-cf80abb9e3d8",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior MarTech Data Domain – End-to-End Data & Governance based in Spain. The Senior MarTech Data Domain professional will lead end-to-end data initiatives across a complex, international marketing technology ecosystem. Combining strategic stakeholder leadership with strong technical and architectural expertise, this role will bridge business and technology teams to ensure seamless data flows and effective governance. You will analyse interconnected systems, identify gaps and dependencies, and drive improvements across the entire MarTech landscape. A key focus will be strengthening data quality, ownership, accountability, privacy, and consent practices. Working closely with multidisciplinary teams, you will facilitate strategic discussions and resolve complex operational challenges. This is an opportunity to shape data-driven customer experiences within a collaborative, international environment focused on innovation and continuous development."
- },
- {
-  "id": "jobgether-c56ec33f",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior Network Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-02",
-  "url": "https://jobs.lever.co/jobgether/c56ec33f-ee0f-47d0-ace8-4a2d2d63aa7b",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Network Security Engineer based in Spain. We are seeking an experienced Senior Network Security Engineer to help operate, secure, and continuously improve enterprise remote access and Security Service Edge (SSE) solutions. In this role, you will work across a broad range of technologies, including remote-access VPNs, secure web gateways, proxies, cloud firewalls, and identity-aware access controls. You will take ownership of complex technical incidents, driving effective troubleshooting and long-term solutions to maintain service reliability and performance. Working within a global, agile team, you will collaborate with engineering, architecture, product, and operations stakeholders to strengthen security and improve service delivery. You will also contribute to platform upgrades, automation, and operational best practices. This is an opportunity to make a direct impact on enterprise connectivity and security in a collaborative, international environment."
  },
  {
   "id": "weworkremotely-6bd75b15f6",
@@ -924,62 +852,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote, US Keeper Security is hiring a strategic and detail-oriented Manager, GTM Governance to establish, manage and continuously improve governance processes across the go-to-market organization. This role will help ensure that GTM programs, policies, workflows and operating rhythms are clearly defined, consistently executed and aligned with Keeper’s broader business objectives. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for establishing GTM operational guardrails, enforcing standard operating procedures and Rules of Engagement, and maintaining data integrity to support scalable revenue growth.. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero"
- },
- {
-  "id": "jobgether-0b785adc",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Instructor de Matemática, Física y Química - Modalidad Virtual",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Part-time",
-  "posted": "2026-11-30",
-  "url": "https://jobs.lever.co/jobgether/0b785adc-4b65-4ed2-a5fd-2665b1d0d3fc",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Instructor de Matemática, Física y Química - Modalidad Virtual based in Spain. This is an excellent opportunity for an experienced educator passionate about teaching and making scientific knowledge accessible to students through virtual learning. You will be responsible for delivering theoretical and practical lessons in Mathematics, Physics, and Chemistry, helping students develop strong academic and technical foundations. The role involves designing innovative educational materials and interactive learning activities that encourage active participation and collaborative learning. You will work in a fully remote educational environment, using digital tools and online platforms to create engaging learning experiences. This position is ideal for a motivated teaching professional who enjoys sharing knowledge, managing virtual classrooms, and supporting students' academic development. The role offers part-time working hours, professional development opportunities, and the chance to contribute to high-quality technical education."
- },
- {
-  "id": "jobgether-b63f328e",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Regulatory Specialist - New Product Innovation",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-11-30",
-  "url": "https://jobs.lever.co/jobgether/b63f328e-f0e9-48e3-8540-d84baca08fcd",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Regulatory Specialist – New Product Innovation based in Spain. We are seeking a detail-oriented and proactive Regulatory Specialist to support product innovation and commercialization within the food and beverage industry. In this role, you will research regulatory requirements, assess ingredient and formulation compliance, and help bring innovative products to market. You will work across new product concepts, functional beverages, fortified foods, and products containing vitamins, minerals, and other specialized ingredients. Collaborating with Research & Development, Quality, Legal, Marketing, and Commercialization teams, you will help identify regulatory risks and ensure products meet applicable requirements. You will also contribute to market expansion initiatives, labeling reviews, product claims, and certification activities. This is an exciting opportunity for a curious regulatory professional who enjoys scientific research, cross-functional collaboration, and working in a fast-paced, innovation-driven environment."
- },
- {
-  "id": "jobgether-e22e116e",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Revenue Operations Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-11-30",
-  "url": "https://jobs.lever.co/jobgether/e22e116e-d843-4644-a88c-a34687ffd08d",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Revenue Operations Manager based in Spain. As a Revenue Operations Manager, you will lead the development and optimization of global revenue operations across direct, indirect, channel, alliance, partner, and online sales. You will work closely with senior leadership and cross-functional teams to build scalable processes that improve commercial performance and customer retention. This role combines strategic leadership with hands-on operational oversight, using data, technology, and analytics to drive measurable business outcomes. You will manage and develop a distributed team while strengthening sales enablement, reporting, systems, and compensation processes. By improving visibility and consistency across the revenue lifecycle, you will help commercial teams operate more effectively in a fast-paced, international environment."
- },
- {
-  "id": "jobgether-28e6cdd1",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Salesforce Delivery Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-11-30",
-  "url": "https://jobs.lever.co/jobgether/28e6cdd1-4ec7-4d3e-8e50-8e803bc79ce7",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Salesforce Delivery Manager based in Spain. As a Salesforce Delivery Manager, you will oversee the end-to-end delivery of Salesforce projects, ensuring successful implementation from initial planning to post-launch support. You will act as a key point of contact for clients, building strong relationships and ensuring alignment between business objectives and technical solutions. Working closely with developers, architects, and cross-functional teams, you will drive project execution while maintaining high standards of quality and efficiency. You will manage multiple projects, resources, budgets, and delivery timelines in a dynamic client-facing environment. Your expertise in Salesforce, project management, and software delivery will help shape scalable solutions and optimize delivery performance. This is an opportunity to combine technical understanding, leadership, and strategic thinking while making a tangible impact on client success."
  },
  {
   "id": "weworkremotely-eea42b9716",
