@@ -14,37 +14,114 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Delivery Manager (with pharma/life sciences background) based in Spain. In this role, you will lead the successful delivery of customer personalization initiatives for organizations operating in the pharmaceutical and life sciences sectors. You will oversee project portfolios from initial scoping through execution, ensuring that timelines, budgets, resources and quality expectations are effectively managed. Working closely with clients and internal teams, you will translate business needs into practical technical solutions and coordinated delivery plans. You will also contribute to strategic account development, identify opportunities for process improvement and support commercial initiatives. This is an opportunity to combine project leadership, technical expertise and client engagement in an international, technology-driven environment focused on improving healthcare communications."
  },
  {
-  "id": "himalayas--lead-remoto",
+  "id": "jobgether-a9f03215",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Regional Marketing Program Manager, EMEA",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/jobgether/a9f03215-28a2-4f96-bce3-90456e4fc191",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Regional Marketing Program Manager, EMEA based in Spain. The Regional Marketing Program Manager will lead the planning and execution of B2B marketing programs and events across Western Europe. This role focuses on increasing brand awareness, strengthening strategic partnerships, and generating qualified sales opportunities through impactful regional marketing initiatives. The successful candidate will manage a diverse portfolio of in-person events, partner roadshows, customer summits, and virtual webinars. They will also develop engaging promotional content, coordinate targeted email campaigns, and ensure consistent communication throughout the customer journey. Working closely with regional sales teams, external partners, and global marketing stakeholders, they will connect marketing activities with measurable business outcomes. This remote opportunity is ideal for an organized and proactive marketing professional with strong communication skills and an interest in technology, mapping, and location intelligence."
+ },
+ {
+  "id": "jobgether-490fa587",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Security Operations Engineer",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/jobgether/490fa587-6fc2-42f5-98ee-a7c91d193624",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Security Operations Engineer based in Spain. We are seeking an experienced Security Operations Engineer to strengthen the security of a leading self-custody digital asset platform. In this role, you will identify vulnerabilities, simulate real-world cyberattacks, and proactively protect mobile applications, backend services, APIs, browser extensions, and cloud infrastructure. You will conduct offensive security assessments across traditional technology environments and Web3-specific systems, including wallet security and transaction workflows. Working with engineering and security teams, you will take ownership of vulnerabilities from discovery through remediation and validation. You will also develop security tools, automate testing processes, and translate emerging threat intelligence into practical defenses. This is an opportunity to make a direct impact on protecting digital assets within a fast-growing global Web3 ecosystem."
+ },
+ {
+  "id": "jobgether-01828530",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Supply Chain Operations Manager",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/jobgether/01828530-b702-4bdf-9eca-b9744c1a9c0d",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Supply Chain Operations Manager based in Spain. As a Supply Chain Operations Manager, you will take ownership of end-to-end supply chain operations for a growing international e-commerce business operating across direct-to-consumer and Amazon sales channels. You will oversee demand forecasting, inventory planning, procurement, supplier relationships, quality assurance, and international logistics. Working closely with manufacturers, particularly in China, and fulfillment partners across multiple locations, you will ensure smooth and cost-effective operations. You will play a key role in building scalable operational infrastructure, establishing processes, and implementing standard operating procedures from the ground up. You will also have the opportunity to develop and manage a growing operations support team. This is a hands-on role suited to someone who thrives in a fast-paced environment and enjoys driving operational efficiency and sustainable business growth."
+ },
+ {
+  "id": "jobgether-7765a98f",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Technical Program Manager",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/jobgether/7765a98f-e93a-4a8e-b8cc-3c4011c00a98",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Technical Program Manager based in Spain. We are looking for an experienced Technical Program Manager to bring structure, visibility, and predictability to a growing engineering organization. In this fully remote role, you will oversee a portfolio of approximately 20 engineering projects, turning strategic priorities into clearly scoped and achievable delivery plans. Working closely with the VP of Engineering, five engineering team leads, and stakeholders across Operations, Customer Experience, and Finance, you will coordinate planning, forecasting, releases, and dependencies. You will help teams make reliable commitments, identify risks early, and maintain clear communication with leadership. This role is particularly suited to someone with strong technical understanding, excellent organizational skills, and experience managing projects in regulated or high-stakes environments. You will also contribute to improving delivery practices within an engineering team that actively uses AI coding agents."
+ },
+ {
+  "id": "himalayas-lyst-rev-ops",
   "source": "himalayas",
   "track": "alt",
-  "title": "Governance Lead *** Remoto",
-  "company": "Grupo Digital",
+  "title": "Data Governance and AI Analyst (Rev Ops)",
+  "company": "Sapiens",
   "location": "Spain",
   "employment": "Full Time",
   "posted": "2026-12-09",
-  "url": "https://himalayas.app/companies/grupo-digital/jobs/governance-lead-remoto?utm_source=api",
+  "url": "https://himalayas.app/companies/sapiens/jobs/data-governance-and-ai-analyst-rev-ops?utm_source=api",
   "compensation": null,
   "tags": [
-   "Data-Governance-Lead",
-   "Data-Governance-Manager",
-   "Data-Governance-Consultant",
-   "Data-Stewardship-Manager"
+   "Data-Governance-Analyst",
+   "Data-Quality-Analyst",
+   "Data-Analyst",
+   "Business-Intelligence-Analyst",
+   "Analytics-Engineer"
   ],
-  "excerpt": "Desde Grupo Digital buscamos para uno de nuestros clientes del sector inmobiliario."
+  "excerpt": "Sapiens is a global provider of software solutions for the insurance industry, serving P&C, Life, Reinsurance, Workers' Compensation and Specialty insurers."
  },
  {
-  "id": "nodesk-502769d793",
-  "source": "nodesk",
-  "track": "core",
-  "title": "Senior SOC Analyst at UV Cyber",
-  "company": "",
-  "location": "",
-  "employment": null,
+  "id": "himalayas--upto-200-hr",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "Equity Program Manager - Fully Remote | Upto $200/hr",
+  "company": "Mercor",
+  "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic",
+  "employment": "Contractor",
   "posted": "2026-12-09",
-  "url": "https://nodesk.co/remote-jobs/uv-cyber-senior-soc-analyst/",
+  "url": "https://himalayas.app/companies/mercor/jobs/equity-program-manager-fully-remote-upto-200-hr?utm_source=api",
+  "compensation": "USD 50-200",
+  "tags": [
+   "Compensation-Manager",
+   "Equity-Manager",
+   "Total-Rewards-Manager",
+   "Compensation-Analyst",
+   "Benefits-Manager"
+  ],
+  "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
+ },
+ {
+  "id": "weworkremotely-90794da701",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Security Technology Consultant",
+  "company": "Anthropic",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-09",
+  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-consultant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
   "compensation": null,
   "tags": [],
-  "excerpt": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams. By creating continuously optimized identification, detection, and resilience from today’s dynamic threat landscape, UltraViolet Cyber provides both managed and custom-tailored unified security operations solutions to the Fortune 500, Federal Government, and Commercial clients. UltraViolet Cyber is headquartered in McLean, Virginia, with global offices across the U.S. and in India. UltraViolet Cyber is hiring a Senior Tier 3 SOC analyst for our Dedicated Defense practice. You will be named to one customer account and embedded in that customer’s Incident Response Team, working in their Elastic SIEM and CrowdStrike EDR. Your customer sets your priorities. You bring the investigation depth that sits between routine Tier"
+  "excerpt": "Headquarters: Remote-Friendly (Travel Required), United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role We're looking for a senior security technology consultant to be the trusted technical expert for Global Executive Services (GES). GES protects our executives and their families in their homes, their vehicles, and their travel, and the technology behind that work is growing quickly. You'll bring deep expertise to the people who run it: our Tech Advisor, who supports executives and their households directly, and our 24/7 executive security operations center. This is an individual contributor role. You won't own a program, a team, or a budget. Instead, you'll make the people who do own them better: reviewing designs, pressure-testing vendors, diagnosing hard problems, and giving clear recommendations that others decide on and carry out. Your influence comes from your judgment,"
  },
  {
   "id": "nodesk-4f0d06af79",
@@ -145,61 +222,24 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Security Engineer based in Spain. The Senior Security Engineer will strengthen the security and reliability of internal systems through hands-on engineering, technical investigation, and practical security improvements. This role combines advanced software engineering and security expertise with a research-oriented approach to solving complex technical challenges. You will investigate system behavior, evaluate risks, develop and test improvements, and help engineering teams adopt effective security practices. Working across areas such as application security, infrastructure, distributed systems, cloud platforms, and data protection, you will apply your strengths while continuing to develop new expertise. The position offers a collaborative environment where independent thinking, evidence-based decisions, and continuous learning are essential. You will help teams navigate uncertainty, improve security controls, and build systems that are more resilient and trustworthy."
  },
  {
-  "id": "himalayas-s-2253430190",
+  "id": "himalayas-r-9803810083",
   "source": "himalayas",
   "track": "alt",
-  "title": "Senior Implementation Consultant - RIMS",
-  "company": "Veeva Systems",
-  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
-  "employment": "Full Time",
+  "title": "AI Safety Specialist - Remote | Upto $84/hr",
+  "company": "Mercor",
+  "location": "Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slov",
+  "employment": "Contractor",
   "posted": "2026-12-08",
-  "url": "https://himalayas.app/companies/veeva-systems/jobs/senior-implementation-consultant-rims-2253430190?utm_source=api",
-  "compensation": null,
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083?utm_source=api",
+  "compensation": "USD 70-84",
   "tags": [
-   "Implementation-Consultant",
-   "Consultant",
-   "Enterprise-Implementation-Consultant",
-   "Technical-Consultant",
-   "Professional-Services-Consultant",
-   "LIMS-Implementation-Consultant",
-   "Implementation-Specialist"
+   "AI-Safety-Specialist",
+   "Red-Team",
+   "AI-Safety-Engineer",
+   "Trust-And-Safety-Specialist",
+   "AI-Evaluation-Specialist"
   ],
-  "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster."
- },
- {
-  "id": "himalayas--area-juridi",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Docente acreditados para Facultad de Ciencias Sociales y Jurídicas – Área Jurídi",
-  "company": "Grupo Planeta",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-08",
-  "url": "https://himalayas.app/companies/grupo-planeta/jobs/docente-acreditados-para-facultad-de-ciencias-sociales-y-juridicas-area-juridi?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Lecturer",
-   "Lecturer-In-Law"
-  ],
-  "excerpt": "Universidad Internacional de Valencia (VIU) La Universidad Internacional de Valencia es una de las principales universidades online del mundo hispanohablante, reconocida por el Ministerio de Educación, Cultura y Deporte de España."
- },
- {
-  "id": "himalayas--all-genders",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Chief of Staff (all genders)",
-  "company": "water IT Security GmbH",
-  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
-  "employment": "Full Time",
-  "posted": "2026-12-08",
-  "url": "https://himalayas.app/companies/water-security/jobs/chief-of-staff-all-genders?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Chief-of-Staff",
-   "Executive-Assistant",
-   "Business-Operations-Manager"
-  ],
-  "excerpt": "deine mission • Als rechte Hand unseres CEOs sorgst du dafür, dass er in wichtige Kunden-, Strategie- und Board-Termine nicht nur pünktlich, sondern vor allem bestens vorbereitet geht."
+  "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
  },
  {
   "id": "weworkremotely-1c3c6fbca6",
@@ -298,20 +338,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creati"
- },
- {
-  "id": "jobspresso-7bc7b6c2de",
-  "source": "jobspresso",
-  "track": "core",
-  "title": "Security Engineer",
-  "company": "Chess.com",
-  "location": "Worldwide",
-  "employment": "Engineer, Security",
-  "posted": "2026-12-08",
-  "url": "https://jobspresso.co/job/security-engineer-chess-com/",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "About Us Chess.com is one of the largest gaming sites in the world and the #1 platform for playing, learning, and enjoying chess. We are a team of 600+ fully remote people in 60+ countries working hard to serve the global chess community. We are here to support 250M+ chess players worldwide with the best"
  },
  {
   "id": "gofractional-ounder-business-operations-lead-cmxf4xam",
@@ -456,20 +482,6 @@
   "excerpt": "Headquarters: United States (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life. Founded by Eoin Hinchy and Thomas Kinsella and co-headquartered in Dublin and Boston, Tines is truly agnostic and helps organizations bring their entire technology stack – any model, any tool, any system, any infrastructure – together. At Tines, we're driven by our values of Simplicity, Speed, and Soundness. We're committed to delivering exceptional customer experiences while fostering a company culture that nurtures individual curiosity, growth, and integrity. We’re excited about what’s next, and we’re looking for others to join us on our journey. Tines is seeking a detail-oriented Go"
  },
  {
-  "id": "weworkremotely-3ce93062db",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Recruiter - Compliance",
-  "company": "Mercury",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-06",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-recruiter-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Mercury is revolutionizing finance for startups by building a complete, user-friendly banking* stack. It turns out, this requires a lot of talented people, so we’re looking to add a Senior Recruiter to our team to hire exceptional Infosecurity, Compliance, Risk, and Data Governance professionals who will help shape Mercury’s next stage of growth. As a member of our growing recruiting team, you’ll partner directly with leaders across these functions to own full-cycle recruiting for work that is foundational to Mercury’s ability to operate and scale. You’ll serve as an embedded strategic partner with the teams you support: define specialized profiles, navigate nuanced talent markets, and build teams that protect Mercury, our customers, and the broader financial ecosystem. These searches rarely come with a straightforward playbook. You’ll use creative sourcing, thoughtfully craft interview processes for first of their kind roles, and leverage market insights to find candidates whose experience spans disciplines—and help them understand the impact they can have at Mercury. *Mercury is "
- },
- {
   "id": "weworkremotely-d596db383f",
   "source": "weworkremotely",
   "track": "core",
@@ -594,20 +606,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this principal development role, with 6+ years of experience, the compensation range is $5,000 - $9,500 USD per month, based on experience level and gross amount. This range acknowledges the extensive expert"
- },
- {
-  "id": "weworkremotely-65a4f44bb2",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Marketing Operations Manager, AMER Events",
-  "company": "Stripe",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-05",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-manager-amer-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: US Remote; Canada Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Marketing Operations is a team of marketing execution experts and systems thinkers focused on efficiency. We partner closely with Regional and Demand marketing, Growth, Martech, and creative teams to deliver scalable, high-impact campaigns across channels. While we operate globally, this role is focused on supporting the AMER region. What you’ll do We are seeking a Marketing Operations Manager to serve as the end-to-end marketing operations process owner for in-person and online events. In this role, you will collaborate with Field Marketing, Demand Generation, Marketing Technology, and Marketing Operations teammates to i"
  },
  {
   "id": "weworkremotely-ce051bc328",
@@ -762,20 +760,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States Mercury is building radically different banking and offering a complete finance stack for startups and business owners. We work hard to create the easiest and safest banking* experience possible to simplify entrepreneurs’ and business owners’ financial lives. At Mercury, compliance is a strategic function. We have a modern approach where teams move fast and compliance provides the frameworks, systems, and regulatory expertise that make that speed sustainable while protecting our customers and earning their trust. We're hiring a Senior Manager, Compliance Governance to lead the core programs of Mercury's Compliance Management System: compliance risk assessment, enterprise policy governance, enterprise compliance training, and compliance reporting, along with oversight of compliance issues. This leader will mature these programs to meet the expectations of a regulated bank and lead them through regulatory examinations. Mercury has obtained a provisional national bank charter and is currently building towards final approval. This role is well-suited for someone who knows what regulators expect "
- },
- {
-  "id": "weworkremotely-5c6be86b5e",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Principal AI Security Specialist, UK&I",
-  "company": "Zscaler",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-04",
-  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-ai-security-specialist-uk-i?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - UK Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. About the Role The AI revolution is here, and enterprises are racing to adopt GenAI - but they cannot deploy wh"
  },
  {
   "id": "weworkremotely-0a560d3aa2",
@@ -1210,20 +1194,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Pla"
- },
- {
-  "id": "weworkremotely-c6ba777601",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Fraud Specialist, Supplier Operations & Governance",
-  "company": "Twilio",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-28",
-  "url": "https://weworkremotely.com/remote-jobs/twilio-fraud-specialist-supplier-operations-governance?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - Canada Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Fraud Specialist, Supplier Operations & Governance (P4). About the job We are actively recruiting for this role to fill an existing va"
  },
  {
   "id": "weworkremotely-f96842f592",
@@ -1812,43 +1782,5 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Japan URL: https://nativecamp.net/tutors/?cc=gb-wwr About us: Native Camp is Japan’s No.1 Online English Service counting the highest number of both teachers and students who are learning the English language through our platform. Since 2017, we have started hiring teachers from all around the world, and we have created an environment that makes it easy for them to work and earn while having full flexibility. We are continuously expanding, introducing new features and teaching materials, and as a result of these efforts, more than 1.3 million members are using our service. Lessons are provided via a unique language platform developed by our company. We have simplified our application process and made it as quick as possible, so joining our team of teachers has never been easier. Join us today to experience the benefits that we provide. ONLINE ENGLISH TEACHER (Home-Based job position) What we offer: ・Complete flexibility (24/7) ・100% remote ・Easy-to-follow teaching materials provided ・No minimum hours per week required ・Frequent incentives offered ・No CV or experience required ・Online support available Requirements: ・English Proficiency ・Laptop or PC with a webcam ・Hea"
- },
- {
-  "id": "getonboard--stucco-champions-remote",
-  "source": "getonboard",
-  "track": "alt",
-  "title": "Part Time Operations Lead",
-  "company": "Stucco Champions",
-  "location": "Remote anywhere",
-  "employment": {
-   "data": {
-    "id": 2,
-    "type": "modality"
-   }
-  },
-  "posted": "2026-09-22",
-  "url": "https://www.getonbrd.com/jobs/operations-manager-stucco-champions-remote",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Strong organization and follow-through. Experience with scheduling, customer service, operations, or project coordination. Clear written and phone communication. C1-level English is required for written and phone communication. Comfort with CRM, spreadsheets, and task tracking. Able to work independently and handle multiple priorities. Keep the daily job pipeline organized from scheduling to closeout. Follow up on open jobs, missing photos, and invoices. Coordinate with office staff, sales, and crews on schedules and client updates. Flag delays or issues quickly and keep simple status reports for leadership."
- },
- {
-  "id": "getonboard-path-partners-llc-remote",
-  "source": "getonboard",
-  "track": "alt",
-  "title": "Director of Operations",
-  "company": "ExitPath Partners, LLC",
-  "location": "Remote anywhere",
-  "employment": {
-   "data": {
-    "id": 1,
-    "type": "modality"
-   }
-  },
-  "posted": "2026-09-08",
-  "url": "https://www.getonbrd.com/jobs/director-of-operations-exitpath-partners-llc-remote",
-  "compensation": "USD 3000-3500 /mes",
-  "tags": [],
-  "excerpt": "Must have: 5+ years running operations in a professional services, advisory, private equity, or law firm environment Chief of staff, director of operations, practice manager, or business manager Direct experience running an operating cadence (EOS/Traction, 4DX, OKRs, or a homegrown equivalent). Documentation and process discipline Working command of a deal or relationship CRM and comfort administering data standards U.S. Eastern time or a good portion of your hours aligned with our working time zone. Helpful, not required: Law firm or legal services operations background Exposure to M&A transaction process, deal desk, or contract administration Experience inside a partner-led business WHO THIS ROLE ISN’T FOR If you want to redesign the operating system rather than run it week after week, you will be bored here. If you disengage when people don’t comply and let the system do the confronting for you, this role will fail. If the appeal is a path into origination or deal execution, that is not on offer. If a job whose central function is enforcing consistency sounds tedious to you, trust that instinct. The operating cadence. - Leadership and department meetings ran, held, and recorded."
  }
 ]
