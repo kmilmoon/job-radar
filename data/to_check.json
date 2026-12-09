@@ -10,11 +10,6 @@
   "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
  },
  {
-  "id": "weworkremotely-c68001cc34",
-  "coll": "jobs",
-  "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
- },
- {
   "id": "gofractional-cambridgespark-fciso",
   "coll": "jobs",
   "url": "https://www.gofractional.com/job/cambridge-spark-fractional-ciso-contract-project-based"
@@ -35,11 +30,6 @@
   "url": "https://www.linkedin.com/jobs/view/4489759966/"
  },
  {
-  "id": "li-4483451095",
-  "coll": "jobs",
-  "url": "https://www.linkedin.com/jobs/view/4483451095/"
- },
- {
   "id": "web-ppro-headgrc",
   "coll": "jobs",
   "url": "https://remotefirstjobs.com/companies/ppro/jobs/head-of-security-governance-risk-compliance-636650"
@@ -48,6 +38,11 @@
   "id": "li-4491568872",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4491568872/"
+ },
+ {
+  "id": "web-technosylva-infosecmgr-57762519",
+  "coll": "jobs",
+  "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
  },
  {
   "id": "li-4483987204",
@@ -95,11 +90,6 @@
   "url": "https://www.linkedin.com/jobs/view/4488791786/"
  },
  {
-  "id": "himalayas-lingokids-infoseclead",
-  "coll": "jobs",
-  "url": "https://himalayas.app/companies/lingokids/jobs/information-security-lead"
- },
- {
   "id": "li-4473393070",
   "coll": "jobs",
   "url": "https://www.linkedin.com/jobs/view/4473393070/"
@@ -113,6 +103,11 @@
   "id": "lever-unlimit-c7edfe25",
   "coll": "jobs",
   "url": "https://jobs.lever.co/unlimit/c7edfe25-14ea-408a-9689-b2d3ae8f18e4"
+ },
+ {
+  "id": "jobgether-121a5f58",
+  "coll": "jobs",
+  "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
  },
  {
   "id": "li-4493997946",
@@ -165,11 +160,6 @@
   "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
  },
  {
-  "id": "aitrainer-ethos-grc-expert",
-  "coll": "alt",
-  "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
- },
- {
   "id": "builtin-dlocal-7513421",
   "coll": "alt",
   "url": "https://builtin.com/job/automation-intelligent-operations-lead/7513421"
@@ -190,13 +180,8 @@
   "url": "https://work.mercor.com/m/636835VR"
  },
  {
-  "id": "jobgether-121a5f58",
+  "id": "join-wallee-17019147",
   "coll": "jobs",
-  "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
- },
- {
-  "id": "web-technosylva-infosecmgr-57762519",
-  "coll": "jobs",
-  "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
+  "url": "https://join.com/companies/wallee/17019147-ict-grc-team-lead"
  }
 ]
