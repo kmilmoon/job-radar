@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T15:01:46+00:00",
+ "checked": "2026-12-09T04:53:09+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -12,12 +12,6 @@
    "reason": "La página da error 404",
    "http": 404,
    "url": "https://www.careers-page.com/cross-border-talents-86/job/4R6X7XYV"
-  },
-  "jobs/weworkremotely-c68001cc34": {
-   "status": "closed",
-   "reason": "La página redirige fuera de la oferta (suele indicar que está cerrada)",
-   "http": 200,
-   "url": "https://weworkremotely.com/remote-jobs/carrot-director-information-security"
   },
   "jobs/gofractional-cambridgespark-fciso": {
    "status": "closed",
@@ -43,12 +37,6 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4489759966/"
   },
-  "jobs/li-4483451095": {
-   "status": "unknown",
-   "reason": "LinkedIn no deja comprobarlo automáticamente",
-   "http": null,
-   "url": "https://www.linkedin.com/jobs/view/4483451095/"
-  },
   "jobs/web-ppro-headgrc": {
    "status": "closed",
    "reason": "La página da error 404",
@@ -60,6 +48,12 @@
    "reason": "LinkedIn no deja comprobarlo automáticamente",
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4491568872/"
+  },
+  "jobs/web-technosylva-infosecmgr-57762519": {
+   "status": "closed",
+   "reason": "La página dice que la oferta está cerrada",
+   "http": 200,
+   "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
   },
   "jobs/li-4483987204": {
    "status": "unknown",
@@ -115,12 +109,6 @@
    "http": null,
    "url": "https://www.linkedin.com/jobs/view/4488791786/"
   },
-  "jobs/himalayas-lingokids-infoseclead": {
-   "status": "unknown",
-   "reason": "La página respondió 403",
-   "http": 403,
-   "url": "https://himalayas.app/companies/lingokids/jobs/information-security-lead"
-  },
   "jobs/li-4473393070": {
    "status": "unknown",
    "reason": "LinkedIn no deja comprobarlo automáticamente",
@@ -138,6 +126,12 @@
    "reason": "Lever ya no la tiene",
    "http": 404,
    "url": "https://jobs.lever.co/unlimit/c7edfe25-14ea-408a-9689-b2d3ae8f18e4"
+  },
+  "jobs/jobgether-121a5f58": {
+   "status": "open",
+   "reason": "Sigue publicada en Lever",
+   "http": 200,
+   "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
   },
   "jobs/li-4493997946": {
    "status": "unknown",
@@ -199,12 +193,6 @@
    "http": 404,
    "url": "https://apply.workable.com/town-web/j/6D95F0CE3C/"
   },
-  "alt/aitrainer-ethos-grc-expert": {
-   "status": "open",
-   "reason": "La página sigue mostrando la opción de aplicar",
-   "http": 200,
-   "url": "https://aitrainer.work/jobs/ethos/cybersecurity-it-grc-specialist-expert"
-  },
   "alt/builtin-dlocal-7513421": {
    "status": "open",
    "reason": "La página sigue mostrando la opción de aplicar",
@@ -229,17 +217,11 @@
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
   },
-  "jobs/jobgether-121a5f58": {
-   "status": "open",
-   "reason": "Sigue publicada en Lever",
-   "http": 200,
-   "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
-  },
-  "jobs/web-technosylva-infosecmgr-57762519": {
+  "jobs/join-wallee-17019147": {
    "status": "closed",
    "reason": "La página dice que la oferta está cerrada",
    "http": 200,
-   "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
+   "url": "https://join.com/companies/wallee/17019147-ict-grc-team-lead"
   }
  }
 }

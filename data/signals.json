@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T15:01:28+00:00",
+ "generatedAt": "2026-12-09T04:52:56+00:00",
  "companies": [
   {
    "company": "n8n",
    "ats": "ashby",
    "slug": "n8n",
-   "openPostings": 83,
+   "openPostings": 80,
    "firstHire": [
     {
      "title": "Sr Security Engineer | Remote | Europe",
@@ -168,7 +168,7 @@
    "company": "Legora",
    "ats": "ashby",
    "slug": "legora",
-   "openPostings": 329,
+   "openPostings": 330,
    "firstHire": [
     {
      "title": "GRC Engineer",
@@ -241,7 +241,7 @@
    "company": "Camunda",
    "ats": "ashby",
    "slug": "camunda",
-   "openPostings": 54,
+   "openPostings": 55,
    "firstHire": [
     {
      "title": "Information Security Engineer - Application Security",
@@ -319,7 +319,7 @@
    "company": "Contentsquare",
    "ats": "lever",
    "slug": "contentsquare",
-   "openPostings": 26,
+   "openPostings": 25,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -328,7 +328,7 @@
    "company": "Modulr",
    "ats": "greenhouse",
    "slug": "modulrfinance",
-   "openPostings": 22,
+   "openPostings": 23,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -397,7 +397,7 @@
    "company": "Outpost",
    "ats": "ashby",
    "slug": "outpost",
-   "openPostings": 13,
+   "openPostings": 14,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -406,7 +406,7 @@
    "company": "Parallel",
    "ats": "ashby",
    "slug": "parallel",
-   "openPostings": 46,
+   "openPostings": 47,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -526,29 +526,10 @@
    "company": "Moss",
    "ats": "ashby",
    "slug": "moss",
-   "openPostings": 32,
+   "openPostings": 31,
    "firstHire": [],
    "leaderHiring": [],
-   "frameworks": [
-    {
-     "framework": "SOC 2",
-     "title": "IT Program Manager (f/m/d)",
-     "posted": "2026-08-26",
-     "url": "https://jobs.ashbyhq.com/moss/9a6c3c3f-fbbd-41c8-b107-482a680d7ea9"
-    },
-    {
-     "framework": "ISO 27001",
-     "title": "IT Program Manager (f/m/d)",
-     "posted": "2026-08-26",
-     "url": "https://jobs.ashbyhq.com/moss/9a6c3c3f-fbbd-41c8-b107-482a680d7ea9"
-    },
-    {
-     "framework": "DORA",
-     "title": "IT Program Manager (f/m/d)",
-     "posted": "2026-08-26",
-     "url": "https://jobs.ashbyhq.com/moss/9a6c3c3f-fbbd-41c8-b107-482a680d7ea9"
-    }
-   ]
+   "frameworks": []
   },
   {
    "company": "LI.FI",
@@ -773,7 +754,7 @@
    "company": "Horizon3.ai",
    "ats": "ashby",
    "slug": "horizon3ai",
-   "openPostings": 200,
+   "openPostings": 196,
    "firstHire": [
     {
      "title": "Senior Application Security Engineer",
@@ -842,7 +823,7 @@
    "company": "Obsidian Security",
    "ats": "greenhouse",
    "slug": "obsidiansecurity",
-   "openPostings": 17,
+   "openPostings": 16,
    "firstHire": [
     {
      "title": "AI Security Engineer – Taiwan",
@@ -994,7 +975,7 @@
    "company": "Tandem Health",
    "ats": "ashby",
    "slug": "tandem-health",
-   "openPostings": 76,
+   "openPostings": 74,
    "firstHire": [
     {
      "title": "Senior Security Operations Engineer",
@@ -1122,7 +1103,7 @@
    "company": "Jeeves",
    "ats": "lever",
    "slug": "tryjeeves",
-   "openPostings": 93,
+   "openPostings": 91,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -1150,7 +1131,7 @@
    "company": "Sardine",
    "ats": "ashby",
    "slug": "sardine",
-   "openPostings": 35,
+   "openPostings": 33,
    "firstHire": [
     {
      "title": "Senior Application Security Engineer",
@@ -1194,7 +1175,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "openPostings": 92,
+   "openPostings": 86,
    "firstHire": [
     {
      "title": "Infrastructure Security Engineer",
@@ -1211,15 +1192,15 @@
    "frameworks": [
     {
      "framework": "SOC 2",
-     "title": "IT Engineer",
-     "posted": "2026-10-21",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1"
+     "title": "Privacy Counsel",
+     "posted": "2026-10-08",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/f591a101-0ffe-44ba-8ff3-a913c86442b6"
     },
     {
      "framework": "ISO 27001",
-     "title": "IT Engineer",
-     "posted": "2026-10-21",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1"
+     "title": "Privacy Counsel",
+     "posted": "2026-10-08",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/f591a101-0ffe-44ba-8ff3-a913c86442b6"
     },
     {
      "framework": "HIPAA",
@@ -1233,7 +1214,7 @@
    "company": "Cresta",
    "ats": "greenhouse",
    "slug": "cresta",
-   "openPostings": 68,
+   "openPostings": 67,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -1264,7 +1245,7 @@
    "company": "OpenRouter",
    "ats": "ashby",
    "slug": "openrouter",
-   "openPostings": 27,
+   "openPostings": 28,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -1295,7 +1276,7 @@
    "company": "Headway",
    "ats": "ashby",
    "slug": "headway",
-   "openPostings": 79,
+   "openPostings": 76,
    "firstHire": [
     {
      "title": "Senior Security Engineer (Infrastructure)",
@@ -1383,7 +1364,7 @@
    "company": "Flock Safety",
    "ats": "ashby",
    "slug": "flock",
-   "openPostings": 10,
+   "openPostings": 11,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -1497,7 +1478,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "slug": "harvey",
-   "openPostings": 356,
+   "openPostings": 349,
    "firstHire": [
     {
      "title": "Senior Product Security Engineer",
@@ -1564,7 +1545,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "slug": "skydio",
-   "openPostings": 184,
+   "openPostings": 186,
    "firstHire": [
     {
      "title": "Senior Software Engineer - Security",
@@ -1602,7 +1583,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "slug": "andurilindustries",
-   "openPostings": 2606,
+   "openPostings": 2627,
    "firstHire": [
     {
      "title": "2027 New Grad Information Security Engineer",
@@ -1672,17 +1653,17 @@
     {
      "title": "Product Security Engineer, Programs",
      "posted": "2026-02-04",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007"
+    },
+    {
+     "title": "Product Security Engineer, Programs",
+     "posted": "2026-02-04",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007"
     },
     {
      "title": "Product Security Engineer, Programs",
      "posted": "2026-07-09",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007"
-    },
-    {
-     "title": "Product Security Engineer, Programs",
-     "posted": "2026-02-04",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007"
     },
     {
      "title": "Quality Compliance Engineer",
@@ -1757,11 +1738,6 @@
     {
      "title": "Senior Security Engineer, Identity",
      "posted": "2026-10-06",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007"
-    },
-    {
-     "title": "Senior Security Engineer, Identity",
-     "posted": "2026-10-06",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259072007?gh_jid=5259072007"
     },
     {
@@ -1770,9 +1746,9 @@
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155253007?gh_jid=5155253007"
     },
     {
-     "title": "Senior Software Security Engineer",
-     "posted": "2026-11-13",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295096007?gh_jid=5295096007"
+     "title": "Senior Security Engineer, Identity",
+     "posted": "2026-10-06",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259071007?gh_jid=5259071007"
     },
     {
      "title": "Senior Software Security Engineer",
@@ -1788,6 +1764,11 @@
      "title": "Senior Software Security Engineer",
      "posted": "2026-11-13",
      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283017007?gh_jid=5283017007"
+    },
+    {
+     "title": "Senior Software Security Engineer",
+     "posted": "2026-11-13",
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295096007?gh_jid=5295096007"
     },
     {
      "title": "Senior Systems Security Engineer",
@@ -1837,12 +1818,12 @@
     {
      "title": "Vulnerability Security Engineer",
      "posted": "2026-11-17",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007"
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007"
     },
     {
      "title": "Vulnerability Security Engineer",
      "posted": "2026-11-17",
-     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007"
+     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007"
     },
     {
      "title": "Vulnerability Security Engineer",
@@ -1882,7 +1863,7 @@
    "company": "Wrapbook",
    "ats": "ashby",
    "slug": "wrapbook",
-   "openPostings": 14,
+   "openPostings": 15,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -2020,7 +2001,7 @@
    "company": "Clutch",
    "ats": "greenhouse",
    "slug": "clutch",
-   "openPostings": 77,
+   "openPostings": 79,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": []
@@ -2051,7 +2032,7 @@
    "company": "GitLab",
    "ats": "greenhouse",
    "slug": "gitlab",
-   "openPostings": 229,
+   "openPostings": 232,
    "firstHire": [
     {
      "title": "Intermediate Backend Engineer , Security Factory",
@@ -2141,7 +2122,7 @@
    "company": "Supabase",
    "ats": "ashby",
    "slug": "supabase",
-   "openPostings": 81,
+   "openPostings": 79,
    "firstHire": [
     {
      "title": "Product Security Engineer",
@@ -2257,12 +2238,12 @@
    "company": "Coinbase",
    "ats": "greenhouse",
    "slug": "coinbase",
-   "openPostings": 253,
+   "openPostings": 255,
    "firstHire": [
     {
      "title": "Compliance, International Investigations Associate",
      "posted": "2026-11-12",
-     "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718"
+     "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720"
     },
     {
      "title": "Compliance, International Investigations Associate",
@@ -2272,7 +2253,7 @@
     {
      "title": "Compliance, International Investigations Associate",
      "posted": "2026-11-12",
-     "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720"
+     "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718"
     },
     {
      "title": "Compliance Investigations Associate",
@@ -2288,11 +2269,6 @@
      "title": "Cyber Defense & Response Engineer",
      "posted": "2026-12-03",
      "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388"
-    },
-    {
-     "title": "Financial Crimes Compliance, Internal Audit Associate Manager Internal",
-     "posted": "2026-08-24",
-     "url": "https://www.coinbase.com/careers/positions/8154987?gh_jid=8154987"
     },
     {
      "title": "Internal Audit Senior Associate, Operations & Compliance",
@@ -2346,13 +2322,13 @@
     },
     {
      "title": "Staff Software Engineer, Security Platform",
-     "posted": "2026-08-31",
-     "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
+     "posted": "2026-12-03",
+     "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
     },
     {
      "title": "Staff Software Engineer, Security Platform",
-     "posted": "2026-12-03",
-     "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
+     "posted": "2026-08-31",
+     "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
     }
    ],
    "leaderHiring": [],
@@ -2369,7 +2345,7 @@
    "company": "Alpaca",
    "ats": "greenhouse",
    "slug": "alpaca",
-   "openPostings": 72,
+   "openPostings": 74,
    "firstHire": [
     {
      "title": "AI Security Engineer",
@@ -2436,7 +2412,7 @@
    "company": "Censys",
    "ats": "greenhouse",
    "slug": "censys",
-   "openPostings": 20,
+   "openPostings": 19,
    "firstHire": [],
    "leaderHiring": [],
    "frameworks": [
@@ -2506,7 +2482,7 @@
    "company": "GuidePoint Security",
    "ats": "greenhouse",
    "slug": "guidepointsecurity",
-   "openPostings": 87,
+   "openPostings": 89,
    "firstHire": [
     {
      "title": "AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
@@ -2713,10 +2689,23 @@
    "company": "Nevis",
    "ats": "ashby",
    "slug": "nevis",
-   "openPostings": 22,
+   "openPostings": 23,
    "firstHire": [],
    "leaderHiring": [],
-   "frameworks": []
+   "frameworks": [
+    {
+     "framework": "SOC 2",
+     "title": "IT Engineer",
+     "posted": "2026-12-08",
+     "url": "https://jobs.ashbyhq.com/nevis/dead3109-6ff4-4771-9c72-cb97f4f53b6b"
+    },
+    {
+     "framework": "ISO 27001",
+     "title": "IT Engineer",
+     "posted": "2026-12-08",
+     "url": "https://jobs.ashbyhq.com/nevis/dead3109-6ff4-4771-9c72-cb97f4f53b6b"
+    }
+   ]
   },
   {
    "company": "PPRO",
