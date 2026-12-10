@@ -1,5 +1,35 @@
 [
  {
+  "id": "ashby-tandem-health-b6b433f0",
+  "company": "Tandem Health",
+  "ats": "ashby",
+  "title": "Senior Security Operations Engineer",
+  "location": "Stockholm",
+  "remote": false,
+  "workplace": "OnSite",
+  "employment": "FullTime",
+  "posted": "2026-12-10",
+  "url": "https://jobs.ashbyhq.com/tandem-health/b6b433f0-95e1-4086-8e7a-40ae3403207b",
+  "compensation": null,
+  "excerpt": "BUILD SOMETHING MONUMENTAL FOR HEALTHCARE! At Tandem Health we’re reimagining healthcare by putting clinicians first. Our platform - designed by clinicians, for clinicians - is built on deep insight into real-world pain points, with intuitive medical notes and workflows that truly support patient care. We’re a fast-scaling health-tech company backed by top investors and expanding globally. We move fast, stay curious, and believe building something that matters starts with an extraordinary team. If you're passionate about impact and innovation, we'd love to meet you! ABOUT THE ROLE You will proactively hunt for intrusions and build the detections that help us find threats that matter to Tandem. Your core work will combine threat hunting with detection engineering in CrowdStrike Next-Gen SIEM. You will investigate suspicious activity and gaps in our visibility, then turn what you learn into tested, maintainable detections. You will join the security team, reporting to the Head of Security and working closely with engineers and our managed detection and response (MDR) provider. You will learn how our products and internal systems work so you can distinguish expected behaviour from malicious activity and assess what an incident could mean for the business. When incidents arise, you will investigate and help lead our response. You will work with technical responders and system owners to establish scope, guide containment and drive recovery. You will also develop your ability to coordinate incidents across teams. This is a senior individual contributor role with substantial hands-on ownership. You will have room to shape how we hunt, build detections and respond as the company grows. WHAT YOU WILL DO - Plan and carry out threat hunts based on plausible attack scenarios, intel",
+  "track": "core"
+ },
+ {
+  "id": "gh-feedzai-8469608",
+  "company": "Feedzai",
+  "ats": "greenhouse",
+  "title": "Advanced Security Engineer",
+  "location": "Portugal",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-10",
+  "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+  "compensation": null,
+  "excerpt": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and prevent financial crime, fraud, and money laundering at scale: the world's top banks, payment networks, and acquirers trust our technology to safeguard more than one billion consumers and $9 trillion in payment volume every year. Feedzai is a Series D company and has raised $282M to date. With a valuation of $2 billion, our technology protects 1 billion consumers and 90 billion transactions each year. The Security Team keeps Feedzai products and systems secure. We work on risk reduction and security issue mitigation as we continue to move forward and grow. We maintain compliance and security best practices aligned with industry standards, as we work in a very regulated environment and do develop our own software and services. The Security Team is involved from the beginning of production to meet and exceed our client expectations and be the top SME in the industry. We run our own Security Operations Center services and incident response with state of the art tools. We are dynamic, tenacious, and driven by our passion for fighting financial fraud and crime with our socially responsible products. Join Us! You You’ll be joining a team responsible for ensuring security across Feedzai’s initiatives, products, processes, and applications. We’re looking for an experienced professional who can work effectively across teams, bring a broad security perspective, and share their knowledge by guiding and mentoring more junior team members. Your day–to–day Design and architect robust security controls with 'secure by default' prin",
+  "track": "core"
+ },
+ {
   "id": "ashby-horizon3ai-ab21d220",
   "company": "Horizon3.ai",
   "ats": "ashby",
@@ -12,6 +42,66 @@
   "url": "https://jobs.ashbyhq.com/horizon3ai/ab21d220-e830-4309-9839-4a0aa361a9eb",
   "compensation": null,
   "excerpt": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments. NodeZero has been adopted by organizations of all sizes, from small educational institutions to government agencies and Global 100 enterprises. It is used by ITOps/SecOps teams, consulting pentesters, and MSSPs and MSPs. We are a fusion of former U.S. Special Operations cyber operators, startup engineers, and formerly frustrated cybersecurity practitioners. We're committed to helping solve our common security problems: ineffective security tools, false positives resulting in alert fatigue, blind spots, \"checkbox” security culture, cybersecurity skills shortage, and the long lead time and expense of hiring outside consultants. Collectively, we are a team of learn it alls, committed to a culture of respect, collaboration, ownership, and results. WHAT YOU'LL DO We are looking for an engineering leader to lead Horizon3’s Cyber Range infrastructure team. The Cyber Range team exists to serve our internal teams building attack content that is core to the NodeZero product. The Range provides a purpose-built environment so our attack engineers can focus on tradecraft and product rather than infrastructure. We replicate the multi-cloud, multi-service environments found in real customer deployments so attack engineers have accurate data on how NodeZero performs in the wild. In this role, you will: Enable Attack Engineering Teams - Treat developer workfl",
+  "track": "core"
+ },
+ {
+  "id": "lever-tryjeeves-11eba329",
+  "company": "Jeeves",
+  "ats": "lever",
+  "title": "Application Security Engineer",
+  "location": "Mexico; Mexico",
+  "remote": true,
+  "workplace": "remote",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/tryjeeves/11eba329-44f4-4a50-8cb5-76ca49134998",
+  "compensation": null,
+  "excerpt": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products. We chose hard problems on purpose. We hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career. Jeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others. If you want to rebuild how money moves across borders, come build it with us. Jeeves moves real money across borders. We're hiring an Application Security Engineer to help build and mature our security program, with real ownership over what “good” looks like as we grow. This is a hands-on, builder role: you will find real vulnerabilities, fix them with engineers, and build guardrails so they don't come back. Location: This is a full-time remote position in LATAM. #LI-REMOTE",
+  "track": "core"
+ },
+ {
+  "id": "lever-tryjeeves-18f1b7a2",
+  "company": "Jeeves",
+  "ats": "lever",
+  "title": "Application Security Engineer",
+  "location": "Argentina; Argentina",
+  "remote": true,
+  "workplace": "remote",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/tryjeeves/18f1b7a2-6ebb-43a0-a734-2a509e127376",
+  "compensation": null,
+  "excerpt": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products. We chose hard problems on purpose. We hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career. Jeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others. If you want to rebuild how money moves across borders, come build it with us. Jeeves moves real money across borders. We're hiring an Application Security Engineer to help build and mature our security program, with real ownership over what “good” looks like as we grow. This is a hands-on, builder role: you will find real vulnerabilities, fix them with engineers, and build guardrails so they don't come back. Location: This is a full-time remote position in LATAM. #LI-REMOTE",
+  "track": "core"
+ },
+ {
+  "id": "lever-tryjeeves-650736f8",
+  "company": "Jeeves",
+  "ats": "lever",
+  "title": "Application Security Engineer",
+  "location": "Brazil; Brazil",
+  "remote": true,
+  "workplace": "remote",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300",
+  "compensation": null,
+  "excerpt": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products. We chose hard problems on purpose. We hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career. Jeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others. If you want to rebuild how money moves across borders, come build it with us. Jeeves moves real money across borders. We're hiring an Application Security Engineer to help build and mature our security program, with real ownership over what “good” looks like as we grow. This is a hands-on, builder role: you will find real vulnerabilities, fix them with engineers, and build guardrails so they don't come back. Location: This is a full-time remote position in LATAM. #LI-REMOTE",
+  "track": "core"
+ },
+ {
+  "id": "lever-tryjeeves-f8ac1b50",
+  "company": "Jeeves",
+  "ats": "lever",
+  "title": "Application Security Engineer",
+  "location": "Colombia; Colombia",
+  "remote": true,
+  "workplace": "remote",
+  "employment": "Full-time",
+  "posted": "2026-12-09",
+  "url": "https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0",
+  "compensation": null,
+  "excerpt": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products. We chose hard problems on purpose. We hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career. Jeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others. If you want to rebuild how money moves across borders, come build it with us. Jeeves moves real money across borders. We're hiring an Application Security Engineer to help build and mature our security program, with real ownership over what “good” looks like as we grow. This is a hands-on, builder role: you will find real vulnerabilities, fix them with engineers, and build guardrails so they don't come back. Location: This is a full-time remote position in LATAM. #LI-REMOTE",
   "track": "core"
  },
  {
@@ -30,21 +120,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5300593007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Mission Assurance Lead",
-  "location": "Waltham, Massachusetts, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-09",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300593007?gh_jid=5300593007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Advanced Infrared Solutions (AIRS), formerly American Infrared Solutions, was acquired by Anduril Industries in 2025 and now operates as part of the Imaging Business Line. For more than 10 years, AIRS has designed and built world-class, high-performance cooled infrared cameras and subsystems, including critical components such as Integrated Dewar Cooler Assemblies (IDCAs). From its site in Hudson, NH, AIRS is expanding to supply these critical components both internally, to Anduril's Imaging products, and externally, to serve as a merchant supplier to the broader defense, space, and commercial industrial base. Growing the external merchant supplier business alongside internal production is a core strategic priority for the Business Line. ABOUT THE JOB As the Mission Assurance Lead you are the independent mission-assurance authority for MDA work at Hudson, NH. You are accountable for technical integrity, PMP control, and the quality evidence that proves the hardware meets its requirements. You will be the primary point of contact for prime contra",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5320930007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -55,6 +130,21 @@
   "employment": null,
   "posted": "2026-12-09",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320930007?gh_jid=5320930007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Advanced Infrared Solutions (AIRS), formerly American Infrared Solutions, was acquired by Anduril Industries in 2025 and now operates as part of the Imaging Business Line. For more than 10 years, AIRS has designed and built world-class, high-performance cooled infrared cameras and subsystems, including critical components such as Integrated Dewar Cooler Assemblies (IDCAs). From its site in Hudson, NH, AIRS is expanding to supply these critical components both internally, to Anduril's Imaging products, and externally, to serve as a merchant supplier to the broader defense, space, and commercial industrial base. Growing the external merchant supplier business alongside internal production is a core strategic priority for the Business Line. ABOUT THE JOB As the Mission Assurance Lead you are the independent mission-assurance authority for MDA work at Hudson, NH. You are accountable for technical integrity, PMP control, and the quality evidence that proves the hardware meets its requirements. You will be the primary point of contact for prime contra",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5300593007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Mission Assurance Lead",
+  "location": "Waltham, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-09",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300593007?gh_jid=5300593007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Advanced Infrared Solutions (AIRS), formerly American Infrared Solutions, was acquired by Anduril Industries in 2025 and now operates as part of the Imaging Business Line. For more than 10 years, AIRS has designed and built world-class, high-performance cooled infrared cameras and subsystems, including critical components such as Integrated Dewar Cooler Assemblies (IDCAs). From its site in Hudson, NH, AIRS is expanding to supply these critical components both internally, to Anduril's Imaging products, and externally, to serve as a merchant supplier to the broader defense, space, and commercial industrial base. Growing the external merchant supplier business alongside internal production is a core strategic priority for the Business Line. ABOUT THE JOB As the Mission Assurance Lead you are the independent mission-assurance authority for MDA work at Hudson, NH. You are accountable for technical integrity, PMP control, and the quality evidence that proves the hardware meets its requirements. You will be the primary point of contact for prime contra",
   "track": "core"
@@ -117,21 +207,6 @@
   "url": "https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Compliance Associate, Broker-Dealer on the Institutional Compliance team, you'll provide compliance oversight for Coinbase Capital Markets (CCM), a FINRA member broker-dealer, ensuring CCM meets its regulatory obligations as the Product team develops and scales Coinbase's equities product offering. The Institutional Compliance team supports the Institutional Product Group in building effective compliance programs across the business. You'll own day-to-day compliance operations across trading, reporting, marketing review, and regulatory filings, partnering closely with cross-functional teams to maintain a best-in-class control framework. What you'll do: Own compliance oversight across all aspects of CCM, including trading, reporting, marketing communications, policies and procedures, and compliance training. Support the design, implementation, and ongoing enhancement of compliance controls for new and expanding business lines, coordinating with Legal, Operations, Product, Risk, Finance, and Audit. Review and approve marketing communications for retail customers",
-  "track": "core"
- },
- {
-  "id": "gh-guidepointsecurity-6285197004",
-  "company": "GuidePoint Security",
-  "ats": "greenhouse",
-  "title": "Strategic Security Advisor - Heartland region (Remote in Denver, CO)",
-  "location": "Denver, CO",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-09",
-  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6285197004?gh_jid=6285197004",
-  "compensation": null,
-  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. GuidePoint Security is growing and expanding and looking for a Strategic Security Advisor to help Account Executives drive new business within the Heartland region by providing architectural guidance and product recommendations. The Security Advisor will be instrumental in helping the engineering team design offerings for the various prospects and customers throughout the region. This position will be 100% focused on cyber-security solutions and provide the ability to look at and recommend interesting and new technologies within the space. Note: This is a remote position but you MUST live in Denver, CO to be considered. Roles and Responsibilities : Focus on driving new business by working with the Account Executives within territory. Be part of a team that helps provide direction for engineering cyber-security solutions that will be offered to customers. Make design and configuration recommendations for prospects/customers' environment. A good listener to work with clients to understand issues/gaps in their security programs and works alongside them to provide solutions. Excellent soft skills with the ability to articulate complex technical content to both technical and non-technical audiences. Experience working with teams to create new service offerings and supporting collateral. Proactively work to help mature the busines",
   "track": "core"
  },
  {
@@ -372,21 +447,6 @@
   "url": "https://job-boards.greenhouse.io/censys/jobs/8966012002",
   "compensation": null,
   "excerpt": "Join the team turning internet intelligence into real-world security outcomes. Built on the world’s most comprehensive and accurate map of the Internet , the Censys Platform delivers real-time visibility and actionable intelligence needed to accelerate triage, investigate threats, hunt adversaries, and manage Internet exposure. We're trusted by half of the Fortune 500 and government agencies all around the world, and looking for people as passionate about the problems we're solving as we are. About the Role Everything Censys knows about the Internet starts on infrastructure this team runs: scanning platforms across three colocation data centers, a global network presence, a large Elasticsearch footprint, and significant workloads on Google Cloud Platform. The team also owns the tooling and infrastructure that enable AI and agentic workflows across software development and production operations. As Director of Engineering for Infrastructure & Reliability , you will lead our DevSecOps organization, building on an existing team of Senior, Staff, and Sr Staff engineers and establishing clear ownership across these areas: Datacenter & Network Operations Cloud & Site Reliability Engineering Application Security FinOps across infrastructure and AI spend You will set a roadmap that balances reliability, security, cost, and the pace of product delivery, and you will own infrastructure and AI spend across cloud, data centers, development tools and product AI usage. You will be as comfortable in a capacity review as in a vendor negotiation or a postmortem. The work matters because Censys's mission, mapping the Internet to make the digital world safer, depends on this platform running reliably, securely, and at a cost that scales. You will lead how DevSecOps evolves as AI changes t",
-  "track": "core"
- },
- {
-  "id": "gh-guidepointsecurity-6282580004",
-  "company": "GuidePoint Security",
-  "ats": "greenhouse",
-  "title": "Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
-  "location": "Remote",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-07",
-  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004",
-  "compensation": null,
-  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description We are looking for a skilled Associate Application Security Engineer to support GuidePoint’s Application Security practice in the Mid-Atlantic region. This role will engage in the development of CI/CD-integrated security tooling, vulnerability triage and validation skills, and secure coding practices for clients while providing “Wow Them” service to clients and/or internal customers or co-workers. The Associate Application Security Engineer will be required to demonstrate strong foundational technical, scripting and automation, and communication skills, lead by influence, and strong business/ financial acumen to drive the use of progressive application security programs that will align delivery with business objectives and priorities. About the Mid-Atlantic Application Security Practice The Mid-Atlantic Application Security practice is responsible for helping clients build, scale, and mature application security programs. We assess, implement, and operationalize application security tooling and practices across the software development lifecycle for organizations ranging from Fortune 500 companies to U.S. government agencies. Our team of application security engineers, DevSecOps practitioners, and software engineers focuses on SAST, SCA, DAST, IAST, and API security, CI/CD integration, and threat modeling",
   "track": "core"
  },
  {
@@ -960,7 +1020,7 @@
   "track": "core"
  },
  {
-  "id": "gh-coinbase-8415594",
+  "id": "gh-coinbase-8418037",
   "company": "Coinbase",
   "ats": "greenhouse",
   "title": "Risk & Monitoring Analyst III",
@@ -969,7 +1029,7 @@
   "workplace": null,
   "employment": null,
   "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594",
+  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
   "track": "core"
@@ -990,7 +1050,7 @@
   "track": "core"
  },
  {
-  "id": "gh-coinbase-8418037",
+  "id": "gh-coinbase-8415594",
   "company": "Coinbase",
   "ats": "greenhouse",
   "title": "Risk & Monitoring Analyst III",
@@ -999,7 +1059,7 @@
   "workplace": null,
   "employment": null,
   "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
+  "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
   "track": "core"
@@ -1695,21 +1755,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5298290007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Technical Program Manager, Security Outcomes",
-  "location": "Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298290007?gh_jid=5298290007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Technical Program Manager, Security Outcomes to join Anduril’s security outcomes team. You will champion the connective layer between the offensive security engineers who find security issues and the teams responsible for resolving them. ABOUT THE JOB You will own the post engagement outcomes for findings from internal and external offensive security engagements. You will identify or communicate with the affected teams, contribute to vulnerability policy, establish accountable owners, surface blockers, coordinate retesting, and maintain reliable status through verified closure. You will also partner with Offensive Security leadership on testing intake, active assessments, dependencies, and improvements. Offensive Security owns test strategy, technical findings, and validation verdicts; Product Security and affected engineering teams own remediation. You contribute to the pipeline connecting them. This is an individual contributor role with no direct reports. It requires technical fluency, operating judgment, and persistent influ",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5298294007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -1735,6 +1780,21 @@
   "employment": null,
   "posted": "2026-11-17",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296341007?gh_jid=5296341007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Technical Program Manager, Security Outcomes to join Anduril’s security outcomes team. You will champion the connective layer between the offensive security engineers who find security issues and the teams responsible for resolving them. ABOUT THE JOB You will own the post engagement outcomes for findings from internal and external offensive security engagements. You will identify or communicate with the affected teams, contribute to vulnerability policy, establish accountable owners, surface blockers, coordinate retesting, and maintain reliable status through verified closure. You will also partner with Offensive Security leadership on testing intake, active assessments, dependencies, and improvements. Offensive Security owns test strategy, technical findings, and validation verdicts; Product Security and affected engineering teams own remediation. You contribute to the pipeline connecting them. This is an individual contributor role with no direct reports. It requires technical fluency, operating judgment, and persistent influ",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5298290007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Technical Program Manager, Security Outcomes",
+  "location": "Washington, District of Columbia, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-17",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298290007?gh_jid=5298290007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Technical Program Manager, Security Outcomes to join Anduril’s security outcomes team. You will champion the connective layer between the offensive security engineers who find security issues and the teams responsible for resolving them. ABOUT THE JOB You will own the post engagement outcomes for findings from internal and external offensive security engagements. You will identify or communicate with the affected teams, contribute to vulnerability policy, establish accountable owners, surface blockers, coordinate retesting, and maintain reliable status through verified closure. You will also partner with Offensive Security leadership on testing intake, active assessments, dependencies, and improvements. Offensive Security owns test strategy, technical findings, and validation verdicts; Product Security and affected engineering teams own remediation. You contribute to the pipeline connecting them. This is an individual contributor role with no direct reports. It requires technical fluency, operating judgment, and persistent influ",
   "track": "core"
@@ -2205,21 +2265,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5295096007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Software Security Engineer",
-  "location": "Boston, Massachusetts, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295096007?gh_jid=5295096007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5295094007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -2230,6 +2275,21 @@
   "employment": null,
   "posted": "2026-11-13",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295094007?gh_jid=5295094007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5295096007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Senior Software Security Engineer",
+  "location": "Boston, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-13",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295096007?gh_jid=5295096007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
   "track": "core"
@@ -2445,21 +2505,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5291343007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Head of Operations, Intelligence Systems",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-10",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291343007?gh_jid=5291343007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
-  "track": "alt"
- },
- {
   "id": "gh-andurilindustries-5291341007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -2470,6 +2515,21 @@
   "employment": null,
   "posted": "2026-11-10",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291341007?gh_jid=5291341007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5291343007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Head of Operations, Intelligence Systems",
+  "location": "Costa Mesa, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-10",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291343007?gh_jid=5291343007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril Intelligence Systems (AIS) is focused on positioning Anduril as a lead provider of specialized engineering and products for Intelligence Community (IC) customers. We work within the IC to understand their requirements, shape their concepts of operation, and deliver exquisite capability across their problem set. We aim to develop and deploy critically needed capabilities that address our customers’ most pressing national security requirements. ABOUT THE JOB We are looking for a Head of Operations to join our rapidly growing Intelligence Systems team. In this role you will be responsible for all business operations for the business line you support. Your work will vary from quick-turn operational fire-fighting, to building and redesigning processes, to leading high-impact strategic projects. This role requires you to be a trusted partner to each part of the business, and to work with and support the Division leadership teams to achieve our strategic objectives. WHAT YOU'LL DO Partner to the GM — Serve as the right hand to the General Manag",
   "track": "alt"
@@ -2533,21 +2593,6 @@
   "compensation": null,
   "excerpt": "Built to set the gold standard for integrated AI infrastructure Crux AI is a newly formed, U.S.-based integrated AI infrastructure company created to remove the physical and operational constraints on consequential AI ambitions. Crux brings together power, high-density data centers, TPU silicon, networking, orchestration software, and ongoing operations as one integrated system. Crux is being capitalized to plan every layer together, develop each one to demanding standards, and operate the whole system with efficiency and reliability. That gives hyperscalers, frontier AI labs, sovereign customers, enterprises, and AI-native companies greater freedom to pursue the AI they are here to create. WHAT YOU'LL DO You will run the day-to-day operating rhythm of Crux's technology organization and keep the programs that cut across it on track. Reporting to our CTPO, you will build and maintain the integrated plan for how Compute, Networking, Security, AI Ops, and ServerOps deliver our first production TPU clusters, and you will be the person who knows what is on track, what is at risk, and who needs to make a decision to fix it. You will run the working-level program cadence with Google, connect engineering milestones to the capacity plan of record and to customer commitments, and keep the CTPO's priorities moving while the organization is still being built. This is a builder's seat: you build the plans, the dashboards, and the tools yourself. In this role, you will: - Build and maintain the integrated technology plan for the first builds: milestones, dependencies, and readiness gates across Compute, Networking, Security, AI Ops, and ServerOps, from cluster design through customer handoff. - Run the technical program cadence with Google on TPU hardware, software, and services deli",
   "track": "alt"
- },
- {
-  "id": "gh-gitlab-8929723002",
-  "company": "GitLab",
-  "ats": "greenhouse",
-  "title": "Engineering Manager, Security Platform: Authentication",
-  "location": "Bangalore, India",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-10",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929723002",
-  "compensation": null,
-  "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Engineering Manager on GitLab's Authentication team, you'll build and lead a team of engineers in Bangalore who own how users, applications, tokens, and artificial intelligence (AI) agents sign in to GitLab. At GitLab, we see our team as our product. You'll need to be technically credible in authentication protocols such as OAuth 2.0, OpenID Connect (OIDC), and Security Assertion Markup Language (SAML). Your",
-  "track": "core"
  },
  {
   "id": "gh-gitlab-8928325002",
@@ -2850,36 +2895,6 @@
   "track": "alt"
  },
  {
-  "id": "ashby-vultr-5380037a",
-  "company": "Vultr",
-  "ats": "ashby",
-  "title": "Data Center Physical Security Lead",
-  "location": "Chennai, India",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-11-06",
-  "url": "https://jobs.ashbyhq.com/Vultr/5380037a-715e-4f3e-8806-2d6b6c4fa0b1",
-  "compensation": null,
-  "excerpt": "WHO WE ARE Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares - Medical Insurance stipend paid annually - 9 Company-Paid Holidays - Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year - Professional Development Reimbursement - Internet reimbursement - Fitness membership reimbursement - Company paid Wellable subscription Join Vultr Vultr is seeking an experienced Data Center Physical Security Lead person who will play a key role in protecting our data centers and critical infrastructure. As a Security Lead, you will oversee site-level physical security operations, lead security personnel and vendors, manage access control and surveillance systems, drive risk assessments and incident response, and ensure compliance with security standards. You will collaborate with cross-functional teams to strengthen our security posture, support critical infrastructure projects, and maintain a safe, secure, and operationally ready environment. If you are passionate about security leadership, risk management, and protecting mission-critical infrastructure, we’d love to hear from you. Role Overview The Data Center Physical Security Lead is responsible for the overall ",
-  "track": "core"
- },
- {
-  "id": "ashby-vultr-44fc9c85",
-  "company": "Vultr",
-  "ats": "ashby",
-  "title": "Data Center Physical Security Evaluator",
-  "location": "Chennai, India",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-11-06",
-  "url": "https://jobs.ashbyhq.com/Vultr/44fc9c85-6a1d-492d-9cc4-781c7a4b5982",
-  "compensation": null,
-  "excerpt": "WHO WE ARE Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares - Medical Insurance stipend paid annually - 9 Company-Paid Holidays - Generous Leave Policy + 1 month paid sabbatical every 5 years + Anniversary Bonus each year - Professional Development Reimbursement - Internet reimbursement - Fitness membership reimbursement - Company paid Wellable subscription Join Vultr Vultr is expanding its India presence and is building its first Global Integrated Operations Command Center (GIOC) in Chennai — the 24x7 nerve center for monitoring, triage, and first response across Vultr’s global cloud, systems, network, and security operations. We are seeking Systems Engineers to serve as the first line of response for Vultr’s systems estate — compute, storage, operating systems, and virtualization. This is a frontline operations role for engineers who thrive in a fast-paced, alert-driven environment and want to grow into deeper SRE, systems, and platform engineering careers. You must be comfortable working on a rotational shift model (24x7) — including nights, weekends, and holidays, to ensure we have full coverage. Role Overview Vultr is seeking an experienced and detail-oriented Physical Security Eva",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8360386",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -3058,21 +3073,6 @@
   "compensation": "$136K – $204K • Offers Equity • Offers Bonus",
   "excerpt": "WHY HARVEY At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched. Our team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you. At Harvey, the future of professional services is being written today — and we’re just getting started. ROLE OVERVIEW The GTM Strategy & Operations is on Harvey’s Revenue Operations team focused on our overlay organizations: Customer Success, Legal Engineering, and adjacent post‑sale teams. This team serves as a core strategic and operational partner to GTM, helping these overlays scale their impact across the customer lifecycle. In this role, you act as a strategic force multiplier and trusted advisor to overlay leaders, helping them sharpen strategy, tighten execution, and focus on the highest‑leverage work. You will spend your time partnering with these leaders, driving cross‑functiona",
   "track": "alt"
- },
- {
-  "id": "gh-gitlab-8890971002",
-  "company": "GitLab",
-  "ats": "greenhouse",
-  "title": "Intermediate Backend Engineer , Security Factory",
-  "location": "Bangalore, India",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-04",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8890971002",
-  "compensation": null,
-  "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Intermediate Backend Engineer on GitLab's Security Factory: Code Scanning team, you'll help developers find and fix security issues in their code by contributing to the static analysis engine that finds them. Your work spans both the engine and the tools we use to evaluate it. You'll extend how the engine models programs, from parsing source code and resolving symbols to building call graphs and tracking tai",
-  "track": "core"
  },
  {
   "id": "gh-censys-8931463002",
@@ -3394,7 +3394,7 @@
   "company": "TrueLayer",
   "ats": "ashby",
   "title": "Senior Risk Analyst",
-  "location": "United Kingdom",
+  "location": "Ireland",
   "remote": null,
   "workplace": null,
   "employment": "FullTime",
@@ -3690,21 +3690,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-andurilindustries-5269746007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Program Manager, Maritime",
-  "location": "Quincy, Massachusetts, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-21",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269746007?gh_jid=5269746007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
-  "track": "alt"
- },
- {
   "id": "gh-andurilindustries-5270947007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -3715,6 +3700,21 @@
   "employment": null,
   "posted": "2026-10-21",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270947007?gh_jid=5270947007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5269746007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Program Manager, Maritime",
+  "location": "Quincy, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-10-21",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269746007?gh_jid=5269746007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
   "track": "alt"
@@ -5142,21 +5142,6 @@
   "url": "https://jobs.ashbyhq.com/primer.io/9add7b39-5fb5-47d2-a87f-8fb256c5b663",
   "compensation": null,
   "excerpt": "An Introduction to Primer Primer is the unified infrastructure for global payments. We give finance and payments teams the visibility and control to reduce complexity, improve performance, and capture more revenue - all from a single platform. Backed by Sofina, Peak XV Partners, ICONIQ, Tencent, Accel, and Balderton, we're building the payments layer the world's best companies rely on. Watch our showcase > https://primer.io/the-primer-showcase Read up on our $100m Series C https://www.primer.io/blog/series-c Learn more about our culture > https://primer.io/careers What team will you be joining? Primer processes payments for some of the world's best companies, which makes us an attractive target and means getting detection and response right really matters. We're looking for a Security Engineer to join our Detection & Response function and own a meaningful slice of how we detect, investigate and respond to threats across our cloud infrastructure and SaaS estate. You'll write and tune the detections in our SIEM, build the automation that speeds up how we react, and be a first responder when something looks wrong. You'll have real ownership of the areas you work on, and the freedom to shape how we detect and respond to threats across them. You'll also work closely with our Application Security/Product Security engineers: what we learn from detections and incidents shapes how we build, and what they know about our products shapes what we look for. What you'll be doing: Detection - Build, tune and maintain detections in our SIEM (Elastic), and identify opportunities to onboard new log sources (e.g. AWS, Google Workspace, Kubernetes) and build new detections on top of them. - Find what our current detections miss, and keep the rule set lean by removing what no longer adds val",
-  "track": "core"
- },
- {
-  "id": "ashby-tandem-health-a765d1aa",
-  "company": "Tandem Health",
-  "ats": "ashby",
-  "title": "Senior Security Operations Engineer",
-  "location": "Stockholm",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-09-03",
-  "url": "https://jobs.ashbyhq.com/tandem-health/a765d1aa-08f6-42ff-8eef-531168454517",
-  "compensation": null,
-  "excerpt": "BUILD SOMETHING MONUMENTAL FOR HEALTHCARE! At Tandem Health we’re reimagining healthcare by putting clinicians first. Our platform - designed by clinicians, for clinicians - is built on deep insight into real-world pain points, with intuitive medical notes and workflows that truly support patient care. We’re a fast-scaling health-tech company backed by top investors and expanding globally. We move fast, stay curious, and believe building something that matters starts with an extraordinary team. If you're passionate about impact and innovation, we'd love to meet you! ABOUT THE ROLE You will lead the engineering of our security operations programme in Stockholm. The role is hands-on and spans telemetry, detection engineering, incident response and the way we work with our managed detection and response (MDR) provider. The work is varied. You might trace an identity alert across cloud logs or guide a containment decision during an incident. On another day, you might test whether an AI-assisted investigation workflow is safe enough to use. You will have a real say in the tools we choose, the processes we build and the skills we add as the team grows. The decisions you make will shape how Tandem handles security incidents for years to come. This is a senior individual contributor role today. You do not need to want a management role to grow here. If people management interests you later, we can explore that path as the team grows. WHAT YOU WILL DO - Own a risk-prioritised plan for bringing data sources into our security information and event management (SIEM) platform. - Make telemetry dependable. Build checks that show when important data is missing, delayed or incomplete. - Develop a repeatable detection lifecycle that covers creation, testing, tuning, ownership and retire",
   "track": "core"
  },
  {
