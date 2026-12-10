@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T17:28:44+00:00",
+ "checked": "2026-12-10T04:56:06+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -24,6 +24,12 @@
    "reason": "La página carga, pero no está claro si admite candidaturas",
    "http": 200,
    "url": "https://www.welcometothejungle.com/en/companies/ebury-1/jobs/information-security-manager_leon_cw5ed7ua"
+  },
+  "jobs/join-wallee-17019147": {
+   "status": "closed",
+   "reason": "La página dice que la oferta está cerrada",
+   "http": 200,
+   "url": "https://join.com/companies/wallee/17019147-ict-grc-team-lead"
   },
   "jobs/gh-bitpanda-5025155101": {
    "status": "open",
@@ -128,9 +134,9 @@
    "url": "https://jobs.lever.co/unlimit/c7edfe25-14ea-408a-9689-b2d3ae8f18e4"
   },
   "jobs/jobgether-121a5f58": {
-   "status": "open",
-   "reason": "Sigue publicada en Lever",
-   "http": 200,
+   "status": "closed",
+   "reason": "Lever ya no la tiene",
+   "http": 404,
    "url": "https://jobs.lever.co/jobgether/121a5f58-6d1d-44a3-a9b1-92d6ebd57a1d"
   },
   "jobs/li-4493997946": {
@@ -216,12 +222,6 @@
    "reason": "La página dice que la oferta está cerrada",
    "http": 200,
    "url": "https://work.mercor.com/m/636835VR"
-  },
-  "jobs/join-wallee-17019147": {
-   "status": "closed",
-   "reason": "La página dice que la oferta está cerrada",
-   "http": 200,
-   "url": "https://join.com/companies/wallee/17019147-ict-grc-team-lead"
   }
  }
 }
