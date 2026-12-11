@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T19:02:23+00:00",
+ "checked": "2026-12-11T20:13:20+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -86,9 +86,9 @@
    "url": "https://www.linkedin.com/jobs/view/4488138855/"
   },
   "jobs/lever-vivenu-17ab4ccd": {
-   "status": "open",
-   "reason": "Sigue publicada en Lever",
-   "http": 200,
+   "status": "closed",
+   "reason": "Lever ya no la tiene",
+   "http": 404,
    "url": "https://jobs.lever.co/vivenu/17ab4ccd-7b1f-486e-b82f-da87626aa462"
   },
   "jobs/ashby-airwallex-45b2b27f": {

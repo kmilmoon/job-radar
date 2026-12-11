@@ -1,5 +1,83 @@
 [
  {
+  "id": "jobgether-5ff3ecbb",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Trust & Safety Manager",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-11",
+  "url": "https://jobs.lever.co/jobgether/5ff3ecbb-adb3-4e04-bf59-d5f6adf9ae32",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Trust & Safety Manager based in Spain. We are seeking an experienced Trust & Safety Manager to lead global safety operations and ensure a secure, fair, and trustworthy user experience. In this strategic operational role, you will oversee the prevention and management of user harm, abuse, fraud, misconduct, and privacy-related incidents. You will lead and develop a dedicated Trust & Safety team while establishing clear enforcement standards, safety policies, and incident response procedures. Working closely with Customer Experience, Product, Engineering, and external privacy specialists, you will strengthen operational processes and ensure regulatory requirements are effectively implemented. You will also use data and safety insights to identify emerging risks, improve platform protection, and support informed business decisions. This is an opportunity to shape scalable safety practices within a dynamic, international, and fast-growing environment."
+ },
+ {
+  "id": "himalayas-y-researcher",
+  "source": "himalayas",
+  "track": "core",
+  "title": "Blockchain Security Researcher",
+  "company": "OpenZeppelin",
+  "location": "Worldwide",
+  "employment": "Full Time",
+  "posted": "2026-12-11",
+  "url": "https://himalayas.app/companies/openzeppelin/jobs/blockchain-security-researcher?utm_source=api",
+  "compensation": null,
+  "tags": [
+   "Security-Researcher",
+   "Smart-Contract-Auditor",
+   "Blockchain-Security-Engineer",
+   "Web-Security-Specialist",
+   "Cryptography-Researcher",
+   "Blockchain-Security-Engineering",
+   "Cybersecurity-Researcher"
+  ],
+  "excerpt": "About us OpenZeppelin is the security standard onchain finance is built on."
+ },
+ {
+  "id": "weworkremotely-d0c2a7d106",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "AI Staff Application Security Engineer | UK | Remote",
+  "company": "Grafana Labs",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-11",
+  "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, an"
+ },
+ {
+  "id": "weworkremotely-cb1de6ab0d",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Senior Product Security Engineer",
+  "company": "Reddit",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-11",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit is hiring a Senior Product Security Engineer to make the secure path the easiest path for engineers and coding agents. You’ll design, build, and roll out secure libraries, frameworks, and workflow controls that prevent recurring vulnerabilities. You’ll partner with engineering teams to review designs, prioritize launch risks, and measure whether the controls you ship are adopted and effective. What You'll Do Build and evolve secure frameworks, guardrails, and library-level controls that make common vulnerability classes harder to introduce. Design security controls for AI-assisted development — including reusable skills that shape how engineers and coding agents generate, review, and ship cod"
+ },
+ {
+  "id": "weworkremotely-cc24661afc",
+  "source": "weworkremotely",
+  "track": "alt",
+  "title": "Critical Accounts Program Manager",
+  "company": "Zscaler",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-11",
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-critical-accounts-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote - USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a CAP Manager to join our team. This is a Remote US based role [EST Preferred], report"
+ },
+ {
   "id": "jobgether-f8d1af54",
   "source": "jobgether",
   "track": "alt",
@@ -40,74 +118,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Platform and Security Engineer based in Spain. The Senior Platform and Security Engineer will lead platform engineering initiatives, taking ownership of infrastructure, deployment pipelines, system reliability, security, and regulatory compliance. This role offers the opportunity to shape and strengthen the technical foundations of a technology platform supporting multiple telehealth brands. You will establish secure engineering practices, improve production release processes, and ensure the resilience and availability of critical systems. Working closely with engineering leadership and security specialists, you will drive infrastructure improvements and implement essential regulatory controls. The position combines hands-on technical expertise with team leadership and strategic responsibility in a fast-paced, AI-driven engineering environment."
- },
- {
-  "id": "himalayas--emea-remote",
-  "source": "himalayas",
-  "track": "core",
-  "title": "HQ - CISO - EMEA Remote",
-  "company": "Job&Talent",
-  "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Re",
-  "employment": "Full Time",
-  "posted": "2026-12-10",
-  "url": "https://himalayas.app/companies/job-talent/jobs/hq-ciso-emea-remote?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Chief-Information-Security-Officer",
-   "CISO",
-   "Information-Security-Officer",
-   "Security-Director",
-   "VP-Security",
-   "C-Suite-Executive"
-  ],
-  "excerpt": "Join us to shape the future of work: your next adventure awaits!"
- },
- {
-  "id": "himalayas-e-6140749015",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "English Teacher for Children – Remote",
-  "company": "Tusclasesparticulares",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-10",
-  "url": "https://himalayas.app/companies/tusclasesparticulares/jobs/english-teacher-for-children-remote-6140749015?utm_source=api",
-  "compensation": "EUR 15-30",
-  "tags": [
-   "English-Teacher",
-   "Children's-Education",
-   "Online-Teaching",
-   "Tutor",
-   "Language-Teaching",
-   "English-Tutor",
-   "English-Language-Educator",
-   "ESL-Teacher",
-   "English-Teaching",
-   "Online-English-Teacher",
-   "Language-Educator",
-   "Language-Tutor"
-  ],
-  "excerpt": "At Tusclasesparticulares, we are looking for English teachers specialized in children to join our team immediately and give private lessons online or in person."
- },
- {
-  "id": "himalayas-ct-devsecops",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Security & DataOps Architect (DevSecOps)",
-  "company": "Experience IT",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-10",
-  "url": "https://himalayas.app/companies/experience-it/jobs/security-dataops-architect-devsecops?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Security-and-DataOps-Architect",
-   "DevSecOps-Architect",
-   "Cloud-Security-Architect",
-   "DataOps-Architect",
-   "Security-Architect"
-  ],
-  "excerpt": "En eXperience IT Solutions seguimos ampliando nuestro equipo y buscamos incorporar un/a Security & DataOps Architect (DevSecOps) para liderar el diseño, la estandarización y la implantación de prácticas seguras en plataformas de datos empresariales."
  },
  {
   "id": "workingnomads-go/2086726",
@@ -218,6 +228,20 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust f"
+ },
+ {
+  "id": "gofractional-perations-and-administration-lead-tabiya",
+  "source": "gofractional",
+  "track": "alt",
+  "title": "Fractional Operations and Administration Lead",
+  "company": "Tabiya",
+  "location": "Remote; Remote, United Kingdom, GB; GB",
+  "employment": null,
+  "posted": "2026-12-10",
+  "url": "https://www.gofractional.com/job/the-global-development-incubator-fractional-operations-and-administration-lead-tabiya",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "About the Role Tabiya is looking for a fractional Operations and Administration Lead to take day-to-day accounting, finance, operations, and administration off the leadership team’s plate as the organization grows. This is a hands-on, generalist role for someone comfortable owning the back office of a small, fast-moving nonprofit organization: building clean systems and keeping the organization compliant and well run. The role starts at a few hours per week and can grow with the organization’s needs. Tabiya’s nonprofit entity is registered in the US, so the person in this role needs a working understanding of US nonprofit compliance, even though the team itself is global. What You’ll Do The mix will flex with the organization’s needs and your level, but the role covers: Finance and accounting Day-to-day bookkeeping and transaction tracking, in coordination with Tabiya’s external accountant or bookkeeper Managing invoices, payments, and expense processing Supporting budgeting, cash-flow tracking, and routine financial reporting Helping prepare for the annual audit and US filings (e.g., Form 990) Operations and systems Maintaining and improving the organization’s tools and shared fil"
  },
  {
   "id": "jobgether-0983df25",
@@ -880,34 +904,6 @@
   "excerpt": "Headquarters: Remote - Costa Rica Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for an Information Security Engineer to join our team. This is a remote role in Cos"
  },
  {
-  "id": "jobgether-3c44d4c8",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Offensive Security Lead",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-04",
-  "url": "https://jobs.lever.co/jobgether/3c44d4c8-8775-4a2a-b4da-05d6cd92443c",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an Offensive Security Lead based in Spain. We are looking for an experienced offensive security professional to build and lead a dedicated red team function within a rapidly growing AI infrastructure environment. In this hands-on leadership role, you will design and execute sophisticated adversarial simulations to identify vulnerabilities across a large-scale cloud platform. You will oversee penetration testing initiatives, challenge existing security assumptions, and investigate emerging attack vectors targeting cloud-native systems, GPU infrastructure, and AI-powered services. Working closely with security, engineering, and detection teams, you will translate technical discoveries into actionable improvements that strengthen platform resilience. You will also recruit and develop offensive security talent while establishing scalable methodologies and security practices. This is a unique opportunity to shape offensive security capabilities and protect next-generation AI infrastructure within an innovative, international, and remote-first organization."
- },
- {
-  "id": "jobgether-b6b7dd96",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Security Engineer, Penetration Testing",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-04",
-  "url": "https://jobs.lever.co/jobgether/b6b7dd96-4764-45d6-aa9d-b8ab29a7046f",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Security Engineer, Penetration Testing based in Spain. As a Security Engineer specializing in penetration testing, you will help protect organizations by identifying and exploiting security weaknesses before malicious actors can take advantage of them. You will conduct red team exercises that simulate real-world attacks against client systems, applications, and infrastructure. Working in a technically ambitious environment, you will use creative offensive security techniques to uncover vulnerabilities that conventional testing approaches may miss. You will also contribute to automated tools and systems that help detect known security exposures at scale. The role welcomes candidates at different career stages, from emerging talent to experienced security professionals, who demonstrate strong technical curiosity and an offensive security mindset. Your research and discoveries will directly support the security and resilience of organizations across different sectors."
- },
- {
   "id": "weworkremotely-65a1025d2d",
   "source": "weworkremotely",
   "track": "alt",
@@ -1116,20 +1112,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creati"
- },
- {
-  "id": "weworkremotely-5019326b48",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Customer Success Business Operations Manager",
-  "company": "Dropbox",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-03",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - Canada: Select locations Role Description As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into reliable workflows, dashboards, reporting, and governance that help teams understand customer health, prepare for renewals, identify risk, and plan customer engagement. You will partner with Customer Success, Systems, Data, and vendor teams to prioritize improvements, resolve operational issues, and strengthen how information moves across applications. Your work will help Customer Success teams spend less time managing tools and more time delivering customer outcomes. You will define and execute the AI vision for Customer Success operations, identifying where AI assistants, agents, and automation can improve customer insight, team productivity, and workflow execution. You will translate that vision into a prioritized roadmap, pilot practical use cases, and scale approaches that deliver measurable value. This includes redesigning workflows around AI capabilities, establishing evaluation and human review pract"
  },
  {
   "id": "gofractional-perating-officer-permanent-or-fractional",
