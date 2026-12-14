@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-16T12:10:19+00:00",
- "count": 39,
- "emea": 10,
+ "generatedAt": "2026-12-14T20:08:23+00:00",
+ "count": 41,
+ "emea": 12,
  "note": "Drata: its partner and auditor directories block automated reads (HTTP 403); the daily web search covers them.",
  "auditors": [
   {
@@ -25,6 +25,29 @@
    "careers": "",
    "ats": "",
    "description": "Advantage Partners provides seamless, efficient SOC2 attestations to small and start-up technology companies. We deliver a frictionless, end-to-end customer experience so businesses receive their SOC2 certification as quickly and easily as possible.",
+   "source": "https://www.vanta.com/partners/find-a-partner",
+   "emea": true,
+   "maybeEmea": true
+  },
+  {
+   "name": "BD Emerson CPA",
+   "web": "https://www.bdemerson.cpa",
+   "region": "EMEA",
+   "regionHints": [
+    "eu",
+    "european",
+    "uk"
+   ],
+   "partnerOf": [
+    "Vanta"
+   ],
+   "tags": [
+    "Audit Partner"
+   ],
+   "vciso": false,
+   "careers": "https://www.bdemerson.cpa/careers",
+   "ats": "",
+   "description": "BD Emerson CPA is built to audit Vanta Customers.",
    "source": "https://www.vanta.com/partners/find-a-partner",
    "emea": true,
    "maybeEmea": true
@@ -75,6 +98,30 @@
    "careers": "https://www.frazierdeeter.com/careers/",
    "ats": "",
    "description": "Founded in 1981, Frazier & Deeter Advisory, LLC (FD) is a Top 50 accounting & advisory firm.",
+   "source": "https://www.vanta.com/partners/find-a-partner",
+   "emea": true,
+   "maybeEmea": true
+  },
+  {
+   "name": "Geels Norton",
+   "web": "https://geelsnorton.com/",
+   "region": "EMEA",
+   "regionHints": [
+    "european",
+    "global",
+    "international",
+    "uk"
+   ],
+   "partnerOf": [
+    "Vanta"
+   ],
+   "tags": [
+    "Audit Partner"
+   ],
+   "vciso": false,
+   "careers": "https://www.smith-howard.com/careers/",
+   "ats": "",
+   "description": "At Geels Norton, we exist to help emerging and high-growth cloud technology companies focus their efforts on building amazing products while concurrently demonstrating sound, scalable data security practices. Our unique approach helps you drive the most value possible from your compliance initiatives – an opportunity to take your company to the next level. Our high-touch, high-quality SOC 2 experience delivers value far beyond compliance.",
    "source": "https://www.vanta.com/partners/find-a-partner",
    "emea": true,
    "maybeEmea": true
@@ -412,29 +459,6 @@
    "maybeEmea": true
   },
   {
-   "name": "BD Emerson CPA",
-   "web": "https://www.bdemerson.cpa",
-   "region": "Global (sin confirmar EMEA)",
-   "regionHints": [
-    "eu",
-    "global",
-    "worldwide"
-   ],
-   "partnerOf": [
-    "Vanta"
-   ],
-   "tags": [
-    "Audit Partner"
-   ],
-   "vciso": true,
-   "careers": "https://www.bdemerson.cpa/careers",
-   "ats": "",
-   "description": "BD Emerson CPA is built to audit Vanta Customers.",
-   "source": "https://www.vanta.com/partners/find-a-partner",
-   "emea": false,
-   "maybeEmea": true
-  },
-  {
    "name": "Boulay",
    "web": "https://boulaygroup.com/services/risk-advisory/",
    "region": "",
@@ -456,8 +480,9 @@
   {
    "name": "CBIZ",
    "web": "https://www.cbiz.com/about",
-   "region": "Global (sin confirmar EMEA)",
+   "region": "Posible EMEA (england)",
    "regionHints": [
+    "england",
     "global",
     "international",
     "worldwide"
@@ -608,30 +633,13 @@
    "maybeEmea": true
   },
   {
-   "name": "Geels Norton",
-   "web": "https://geelsnorton.com/",
-   "region": "",
-   "regionHints": [],
-   "partnerOf": [
-    "Vanta"
-   ],
-   "tags": [
-    "Audit Partner"
-   ],
-   "vciso": false,
-   "careers": "",
-   "ats": "",
-   "description": "At Geels Norton, we exist to help emerging and high-growth cloud technology companies focus their efforts on building amazing products while concurrently demonstrating sound, scalable data security practices. Our unique approach helps you drive the most value possible from your compliance initiatives – an opportunity to take your company to the next level. Our high-touch, high-quality SOC 2 experience delivers value far beyond compliance.",
-   "source": "https://www.vanta.com/partners/find-a-partner",
-   "emea": false,
-   "maybeEmea": false
-  },
-  {
    "name": "Insight Assurance",
    "web": "https://insightassurance.com/",
-   "region": "Global (sin confirmar EMEA)",
+   "region": "Posible EMEA (london)",
    "regionHints": [
-    "international"
+    "eu",
+    "international",
+    "london"
    ],
    "partnerOf": [
     "Vanta"
@@ -776,6 +784,25 @@
    "maybeEmea": false
   },
   {
+   "name": "Proks Certification GmbH",
+   "web": "",
+   "region": "",
+   "regionHints": [],
+   "partnerOf": [
+    "Vanta"
+   ],
+   "tags": [
+    "Audit Partner"
+   ],
+   "vciso": false,
+   "careers": "",
+   "ats": "",
+   "description": "ProksCert (Proks Certification GmbH) is a DAkkS-accredited certification body based in Germany, specialising in ISO/IEC 27001 and ISO 9001 certifications.",
+   "source": "https://www.vanta.com/partners/find-a-partner",
+   "emea": false,
+   "maybeEmea": false
+  },
+  {
    "name": "RS Assurance & Advisory (RSAA)",
    "web": "https://rsassure.com/",
    "region": "",
@@ -902,6 +929,28 @@
    "careers": "",
    "ats": "",
    "description": "Tempo is a UKAS-accredited audit body simplifying the ISO27001 and SOC-2 audit process for tech companies across Europe.",
+   "source": "https://www.vanta.com/partners/find-a-partner",
+   "emea": false,
+   "maybeEmea": true
+  },
+  {
+   "name": "Thoropass",
+   "web": "https://www.thoropass.com/",
+   "region": "Global (sin confirmar EMEA)",
+   "regionHints": [
+    "international"
+   ],
+   "partnerOf": [
+    "Vanta"
+   ],
+   "tags": [
+    "Audit Partner",
+    "Penetration Testing"
+   ],
+   "vciso": false,
+   "careers": "https://www.thoropass.com/company/careers",
+   "ats": "",
+   "description": "Thoropass is the only end-to-end cybersecurity auditor, combining AI-powered evidence collection, a suite of AI agents, and our expert auditors, to deliver comprehensive security audits.",
    "source": "https://www.vanta.com/partners/find-a-partner",
    "emea": false,
    "maybeEmea": true

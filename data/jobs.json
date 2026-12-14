@@ -1,5 +1,65 @@
 [
  {
+  "id": "ashby-legora-429011d1",
+  "company": "Legora",
+  "ats": "ashby",
+  "title": "Senior Business Operations Manager",
+  "location": "New York City",
+  "remote": false,
+  "workplace": "OnSite",
+  "employment": "FullTime",
+  "posted": "2026-12-14",
+  "url": "https://jobs.ashbyhq.com/legora/429011d1-ae17-46a4-8b6a-dff2e2eb383f",
+  "compensation": "$216,750 – $255,000 • Offers Equity",
+  "excerpt": "ABOUT US Legora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar. Our AI-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision. By analysing thousands of documents in minutes and powering end-to-end workflows, we cut through complexity, teams can focus on what matters: judgment, strategy, and outcomes. 2,100+ customers across 80+ countries trust us, including Cleary Gottlieb, Goodwin, Linklaters, White & Case, Dentons, and Barclays. We’ve scaled to $200M+ in ARR, with teams across Europe, North America and APAC, and continue to expand through acquisitions including Qura, Walter AI, Graceview, Cadastral, and Wexler. We partner with world-class performers: including Aaron Judge and the New York Yankees, Ludvig Åberg (and his caddie), and campaigns featuring Jude Law. Joining Legora means three things. - We lean in: ownership over titles, outcomes over intentions. - We fight for excellence: high standards, direct, ego-free feedback. - We grow together: as a team and with our customers. Mission before ego. Everyone contributes. No one coasts. If you’re driven by impact, pace, and raising the bar. This is the place. THE ROLE Legora's Business Operations team owns how we run as a company: planning, Goals & Bets, OKRs, the business review cadence and the business cases behind big decisions. It's a small central team with company-wide scope, working with FP&A, Analytics, Revenue Operations and other cross-functional teams. You'll help found this team. As our first Business Operations hire in New York, you'll anchor it in the Americas and shape what it owns and how",
+  "track": "alt"
+ },
+ {
+  "id": "ashby-socket-15eca727",
+  "company": "Socket",
+  "ats": "ashby",
+  "title": "Staff Security Engineer",
+  "location": "United States",
+  "remote": true,
+  "workplace": "Remote",
+  "employment": "FullTime",
+  "posted": "2026-12-14",
+  "url": "https://jobs.ashbyhq.com/socket/15eca727-9e2e-482d-9f5c-ecc5c82ca619",
+  "compensation": null,
+  "excerpt": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets https://socket.dev/love to see for yourself!) Founded by Feross Aboukhadijeh https://www.linkedin.com/in/feross/, a long-time open source maintainer with software downloaded over a billion times a month, Socket has raised $ https://socket.dev/blog/series-b125M in funding https://socket.dev/blog/series-c from top angels, operators, and security leaders. ABOUT THE ROLE: Our customers connect their repositories to Socket and trust us with private code. As a Staff Security Engineer, you’ll spend your first six months as the Security Lead for one Sockets products. When several features need the same protection, you’ll work with their owners to agree on the rule and build it once. You’ll ship the first use yourself and work with another engineer until they can apply it to their feature and verify it independently. Socket helps developers catch supply chain attacks before a malicious dependency reaches production. You’ll spend roughly a third of your time writing code. As engineers use coding agents to ship more changes, you’ll build automated checks and use AI to focus review on decisions that depend on knowing the feature. You’ll report to the CISO and work with four security engineers, two colleagues in governance, risk and compliance, and two in IT. You’ll work directly with the engineers who build and run the product. In a typical week you’ll work with TypeScript and npm, Postgres and ClickHouse, and services running in GCP and AWS. WHAT YOU’LL DO: - Review high-risk designs before implementation. Say ",
+  "track": "core"
+ },
+ {
+  "id": "ashby-skydio-c87e65cb",
+  "company": "Skydio",
+  "ats": "ashby",
+  "title": "Senior Manager, Growth Marketing (National Security)",
+  "location": "US Remote",
+  "remote": true,
+  "workplace": "Remote",
+  "employment": "FullTime",
+  "posted": "2026-12-14",
+  "url": "https://jobs.ashbyhq.com/skydio/c87e65cb-144a-4a12-b911-352c772fba5f",
+  "compensation": null,
+  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. About the role: Skydio is seeking a Growth Marketing leader to help make Skydio known, trusted, and chosen in national security, strengthening our position as the class-leading ISR platform and growing demand for dock-based operations across security and infrastructure missions in the U.S. and allied nations. You will own the national security growth plan, from audience strategy to pipeline, in partnership with our National Security Industry Marketing lead and with Sales, Communications, and Government Affairs. This is an individual contributor role, but it is highly influential in setting and executing Skydio’s go-to-market strategy in national security. How you’ll make an impact: - Own the national security growth marketing plan and program budget, built with Industry Marketing, with quarterly pipeline goals you measure and exceed - Map the buying teams and journey across the Department of War (DoW), the military services, the Department of Homeland Security (DHS), and allied ministries of defense, and with Industry Marketing, tailor the message and channel for each stakeholder at every stage, from Congress and ",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5321165007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Technical Trainer, Manufacturing Operations",
+  "location": "Ashville, Ohio, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-14",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5321165007?gh_jid=5321165007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Manufacturing Production team is responsible for a wide range of activities that are crucial to the manufacturing process including operating equipment, assembling products, performing quality control checks, and maintaining a safe and efficient work environment. The Manufacturing Training and Development team plays a critical role in equipping employees with the skills, knowledge, and resources needed to excel in their roles. They design, develop, and deliver training programs that enhance technical proficiency, ensure compliance, and support career growth within the organization. This position offers an opportunity to contribute to a growing training function while enhancing our employee’s training experiences. ABOUT THE JOB We are seeking a Technician Trainer to join the team to develop and deliver training programs for our Manufacturing teams supporting our Cutting Edge Production Lines at Arsenal (Ohio). This role is essential to building a skilled workforce that adheres to safety protocols, quality standards, and operational efficiency",
+  "track": "alt"
+ },
+ {
   "id": "ashby-addi-17fedb87",
   "company": "ADDI",
   "ats": "ashby",
@@ -30,6 +90,36 @@
   "track": "core"
  },
  {
+  "id": "gh-coinbase-8464961",
+  "company": "Coinbase",
+  "ats": "greenhouse",
+  "title": "Security Engineer, Infrastructure",
+  "location": "Remote - USA",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-11",
+  "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+  "compensation": null,
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Security Engineer, Cloud Security Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mission to increase economic freedom in the world. What you’ll do Develop threat models for standard cloud and compute architectures to identify security risks. Apply Google Cloud (GCP) security best practices to recommend fixes and help prioritize new security controls. Review configuration changes and write automated policies that flag deviations from security requirements. Build guardrails that make cloud and compute platforms secure by default. Develop automation for threat detection, incident containment, and network access management. Partner with engineering teams to review proposed cloud and compute architecture c",
+  "track": "core"
+ },
+ {
+  "id": "gh-guidepointsecurity-6290538004",
+  "company": "GuidePoint Security",
+  "ats": "greenhouse",
+  "title": "Senior Security Engineer (SSE/SASE) - Northeast region (Remote)",
+  "location": "Remote",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-11",
+  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6290538004?gh_jid=6290538004",
+  "compensation": null,
+  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description We are looking for a skilled Senior Security Engineer – SSE/SASE to deliver enterprise Security Service Edge (SSE) and Secure Access Service Edge (SASE) solutions within the Network Security practice, focusing on Netskope and Zscaler. This role leads hands-on professional services engagements while providing “Wow Them” service to clients and internal teams. The engineer will demonstrate strong technical, consulting, communication, and troubleshooting skills, lead by influence, and apply sound business and financial acumen to align delivery with customer objectives and project scope. About the Network Security Practice The Network Security practice helps clients modernize and secure access to applications and data. Our team of security engineers partners with customers, account teams, project managers, and technology partners to design, implement, migrate, and optimize enterprise network security solutions. Roles and Responsibilities: Lead customer discovery, requirements gathering, architecture, and technical design for enterprise SSE/SASE engagements. Configure and deploy Netskope and Zscaler solutions, including secure web gateway (SWG), Zscaler Internet Access (ZIA), private access (ZTNA), and traffic steering. Implement Netskope Client, Zscaler Client Connector, GRE/IPsec tunnels, proxy methods, ident",
+  "track": "core"
+ },
+ {
   "id": "ashby-tandem-health-b6b433f0",
   "company": "Tandem Health",
   "ats": "ashby",
@@ -43,21 +133,6 @@
   "compensation": null,
   "excerpt": "BUILD SOMETHING MONUMENTAL FOR HEALTHCARE! At Tandem Health we’re reimagining healthcare by putting clinicians first. Our platform - designed by clinicians, for clinicians - is built on deep insight into real-world pain points, with intuitive medical notes and workflows that truly support patient care. We’re a fast-scaling health-tech company backed by top investors and expanding globally. We move fast, stay curious, and believe building something that matters starts with an extraordinary team. If you're passionate about impact and innovation, we'd love to meet you! ABOUT THE ROLE You will proactively hunt for intrusions and build the detections that help us find threats that matter to Tandem. Your core work will combine threat hunting with detection engineering in CrowdStrike Next-Gen SIEM. You will investigate suspicious activity and gaps in our visibility, then turn what you learn into tested, maintainable detections. You will join the security team, reporting to the Head of Security and working closely with engineers and our managed detection and response (MDR) provider. You will learn how our products and internal systems work so you can distinguish expected behaviour from malicious activity and assess what an incident could mean for the business. When incidents arise, you will investigate and help lead our response. You will work with technical responders and system owners to establish scope, guide containment and drive recovery. You will also develop your ability to coordinate incidents across teams. This is a senior individual contributor role with substantial hands-on ownership. You will have room to shape how we hunt, build detections and respond as the company grows. WHAT YOU WILL DO - Plan and carry out threat hunts based on plausible attack scenarios, intel",
   "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5323239007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Technology Release & Foreign Disclosure Program Manager",
-  "location": "Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-10",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323239007?gh_jid=5323239007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Job Summary The Technology Release & Foreign Disclosure (TSFD) Program Manager develops and executes export authorization strategies for Anduril's international pursuits. This role owns the authorization pathway for assigned product lines and regions — determining what can be released, to whom, under what conditions, and on what timeline. The TSFD PM independently engages U.S. Government export review authorities to advance authorization decisions, leads Critical Program Information (CPI) assessments and adjudication strategy, and manages the classified pipe actions required to enable export. This role requires deep technical understanding of assigned product lines — sufficient to independently represent system capabilities, configurations, and performance to foreign customers and partners when business line leads are unavailable. The TSFD PM works at the intersection of USG policy, product engineering, and business development to ensure Anduril can compete internationally with compliant, timely, and strategically positioned export offerings. Responsibilities ",
-  "track": "alt"
  },
  {
   "id": "gh-coinbase-8448640",
@@ -448,21 +523,6 @@
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. As a Staff Software Engineer - Security , you will take ownership of and enhance the security roadmap for TRS products and software services, working closely with engineering teams to create solutions that not only meet but exceed industry-standard security goals. You will engage with various teams to identify and remediate vulnerabilities in designs, implementations, integrations, and processes, while also designing and developing security software for embedded systems. The ideal candidate will possess a strong background in software engineering with a focus on platform security, enabling them to conduct complex security architecture reviews, research and mitigate exploits targeting hardware and software, and implement critical features in collaboration with engineering teams to build resilient products. *This position will be located in our Costa Mesa CA, Seattle WA. We offer full relocation benefits if necessary. WHAT YOU’LL DO Own the development and maturation of TRS products and software services security roadmap. Collaborate and build solutions with eng",
   "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5313802007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Technical Trainer, Manufacturing",
-  "location": "Ashville, Ohio, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-07",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313802007?gh_jid=5313802007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Manufacturing Production team is responsible for a wide range of activities that are crucial to the manufacturing process including operating equipment, assembling products, performing quality control checks, and maintaining a safe and efficient work environment. The Manufacturing Training and Development team plays a critical role in equipping employees with the skills, knowledge, and resources needed to excel in their roles. They design, develop, and deliver training programs that enhance technical proficiency, ensure compliance, and support career growth within the organization. This position offers an opportunity to contribute to a growing training function while enhancing our employee’s training experiences. ABOUT THE JOB We are seeking a Technician Trainer to join the team to develop and deliver training programs for our Manufacturing teams supporting our Cutting Edge Production Lines at Arsenal (Ohio). This role is essential to building a skilled workforce that adheres to safety protocols, quality standards, and operational efficiency",
-  "track": "alt"
  },
  {
   "id": "gh-gitlab-8974092002",
@@ -1050,36 +1110,6 @@
   "track": "core"
  },
  {
-  "id": "gh-coinbase-8418037",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Risk & Monitoring Analyst III",
-  "location": "Remote - USA",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
-  "track": "core"
- },
- {
-  "id": "gh-coinbase-8415597",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Risk & Monitoring Analyst III",
-  "location": "Remote - USA",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-25",
-  "url": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8415594",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -1090,6 +1120,21 @@
   "employment": null,
   "posted": "2026-11-25",
   "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594",
+  "compensation": null,
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
+  "track": "core"
+ },
+ {
+  "id": "gh-coinbase-8418037",
+  "company": "Coinbase",
+  "ats": "greenhouse",
+  "title": "Risk & Monitoring Analyst III",
+  "location": "Remote - USA",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-25",
+  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Risk & Monitoring Analyst III As a Risk & Monitoring Analyst III, you'll join the Risk & Controls team, which is responsible for conducting QA audits on Transaction Monitoring alerts across Coinbase's CX and Compliance production teams. You'll audit TMS and KYC-related activity to identify opportunities that improve programmatic execution, from procedural updates and analyst training to metrics creation and check-and-challenge reviews. Your insights will flow directly into feedback loops that strengthen how Coinbase detects and responds to financial crime. What you'll do: Execute weekly QA audit allocations on complex TMS and KYC cases, performing detailed error analysis and documenting findings with clear, actionable recommendations for production teams. Conduct root cause analysis on audit findings, identifying procedural gaps, recurring themes, and knowledge gaps across CX and Financial Crime Compliance teams to drive targeted upskilling and process improvements. Build and deliver QA metrics, insights, and data-driven recommendations to Client Service Management",
   "track": "core"
@@ -1545,21 +1590,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5302185007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Program Manager, Test & Evaluation, FCC Compliance",
-  "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-19",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302185007?gh_jid=5302185007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. We are seeking a highly skilled FCC Compliance Program Manager to join our Test & Evaluation (T&E) Team. This role will be responsible for ensuring that test programs, equipment, and operations comply with Federal Communications Commission (FCC) regulations, as well as other applicable Department of War and Government regulatory frameworks. The ideal candidate will have a strong background in regulatory compliance, spectrum management, RF testing, and program management, with the ability to collaborate across teams to support product development, testing, and certification efforts. You will work closely with the program leadership, legal and a wide spectrum of cross-departments you will lead and support efforts focused on enabling the team to move fast and changing the industry forever. The role will be responsible for executing, and managing FCC compliance efforts for the Test & Evaluation team. The Test and Evaluation team at Anduril works across the entire spectrum of products and business lines, as well as all sub-surface, surface, airborne operation and t",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8360760",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -1631,7 +1661,7 @@
   "posted": "2026-11-18",
   "url": "https://job-boards.greenhouse.io/tanium/jobs/8335066",
   "compensation": null,
-  "excerpt": "The Basics Tanium is looking for a Security Engineer to join the Customer Transparency team within the R&D Security organization, which protects the software and cloud services our customers depend on. Tanium's customers secure some of the most consequential networks in the world and they extend us a great deal of trust. The Customer Transparency team is responsible for making Tanium's security posture something our customers can understand and act on, rather than something they have to blindly trust. In this role, you will represent Tanium’s R&D Security organization to our external stakeholders. You will be responsible for our vulnerability disclosure program, developing a deep understanding of customers’ security needs, and taking action to drive these to resolution. What you’ll do Build and maintain security tooling, leveraging AI where possible to streamline security processes Identify what customers can't see about their own Tanium deployment and partner with Engineering and Product stakeholders to close those gaps Oversee the SBOM and vulnerability management program and provide appropriate visibility to internal and external stakeholders Collaborate with Customers, Partners, and Tanium's Customer organization to learn what customers actually need, treat recurring questions as engineering problems, and build the systems that solve them Act as a security technical resource for customer-facing teams: answer inbound security inquiries and escalations, maintain a library of reusable answers, interface directly with customers when needed Administer Tanium's bug bounty program: triage inbound reports against SLA, assess the exploitability and severity of reported issues, adjudicate duplicates and out-of-scope submissions, recommend awards, and foster productive relatio",
+  "excerpt": "The Basics Tanium is looking for a Senior Security Engineer to join the R&D Security organization, which protects the software and cloud services our customers depend on. Tanium’s customers secure some of the most consequential networks in the world, and they extend us a great deal of trust. Earning that trust means ensuring that the software we build and ship, as well as the systems and processes used to produce it, are secure from the first commit to the final release. In this role, you will build software and automation that integrate security throughout the software development lifecycle. You will help identify vulnerabilities in our products, secure our development and build environments, and manage risks from third-party components. Working closely with R&D Security and Engineering, you will combine automated controls with hands-on reviews to find and address risks early, prevent unacceptable risk from reaching customers, and continuously monitor for emerging threats. What you’ll do Build and maintain security tooling and services as production software, leveraging AI and agentic workflows where possible to automate security processes. Integrate security checks into development and release workflows, providing actionable feedback early and enforcing appropriate security requirements before software reaches customers. Expand and measure security coverage across production code, dependencies, repositories, build pipelines, and development infrastructure. Select and tune security checks to balance coverage and accuracy, reduce false positives, and identify gaps in detection. Run checks at appropriate points and frequencies, combining change-triggered reviews, release checks, and continuous monitoring. Implement risk-based release gates and reliable alerting so that b",
   "track": "core"
  },
  {
@@ -1800,6 +1830,21 @@
   "track": "core"
  },
  {
+  "id": "gh-andurilindustries-5298294007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Technical Program Manager, Security Outcomes",
+  "location": "Remote",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-17",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298294007?gh_jid=5298294007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Technical Program Manager, Security Outcomes to join Anduril’s security outcomes team. You will champion the connective layer between the offensive security engineers who find security issues and the teams responsible for resolving them. ABOUT THE JOB You will own the post engagement outcomes for findings from internal and external offensive security engagements. You will identify or communicate with the affected teams, contribute to vulnerability policy, establish accountable owners, surface blockers, coordinate retesting, and maintain reliable status through verified closure. You will also partner with Offensive Security leadership on testing intake, active assessments, dependencies, and improvements. Offensive Security owns test strategy, technical findings, and validation verdicts; Product Security and affected engineering teams own remediation. You contribute to the pipeline connecting them. This is an individual contributor role with no direct reports. It requires technical fluency, operating judgment, and persistent influ",
+  "track": "core"
+ },
+ {
   "id": "gh-andurilindustries-5296341007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -1830,33 +1875,18 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5298294007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Technical Program Manager, Security Outcomes",
-  "location": "Remote",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298294007?gh_jid=5298294007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Technical Program Manager, Security Outcomes to join Anduril’s security outcomes team. You will champion the connective layer between the offensive security engineers who find security issues and the teams responsible for resolving them. ABOUT THE JOB You will own the post engagement outcomes for findings from internal and external offensive security engagements. You will identify or communicate with the affected teams, contribute to vulnerability policy, establish accountable owners, surface blockers, coordinate retesting, and maintain reliable status through verified closure. You will also partner with Offensive Security leadership on testing intake, active assessments, dependencies, and improvements. Offensive Security owns test strategy, technical findings, and validation verdicts; Product Security and affected engineering teams own remediation. You contribute to the pipeline connecting them. This is an individual contributor role with no direct reports. It requires technical fluency, operating judgment, and persistent influ",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5298282007",
+  "id": "gh-andurilindustries-5298280007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Vulnerability Security Engineer",
-  "location": "Remote",
+  "location": "Washington, District of Columbia, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298280007?gh_jid=5298280007",
   "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Vulnerability Security Engineer to join Anduril’s vulnerability management team. There are two primary responsibilities to this role: To be the technical front door for bug bounty and vulnerability disclosure reports and to contribute to offensive security engagements across all of Anduril. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development ",
   "track": "core"
  },
  {
@@ -1875,18 +1905,18 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5298280007",
+  "id": "gh-andurilindustries-5298282007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Vulnerability Security Engineer",
-  "location": "Washington, District of Columbia, United States",
+  "location": "Remote",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298280007?gh_jid=5298280007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007",
   "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We are seeking a Vulnerability Security Engineer to join Anduril’s vulnerability management team. There are two primary responsibilities to this role: To be the technical front door for bug bounty and vulnerability disclosure reports and to contribute to offensive security engagements across all of Anduril. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development ",
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
   "track": "core"
  },
  {
@@ -2006,7 +2036,7 @@
   "posted": "2026-11-16",
   "url": "https://jobs.ashbyhq.com/Vultr/1c245fa3-840d-445b-aed7-f54d070d307d",
   "compensation": null,
-  "excerpt": "WHO WE ARE Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares - 100% company-paid insurance premiums for employee medical, dental and vision plans. - 401(k) plan that matches 100% up to 4%, with immediate vesting - Professional Development Reimbursement of $2,500 each year - 11 Holidays + Paid Time Off Accrual + Rollover Plan - Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year - $500 stipend for remote office setup in first year + $400 each following year - Internet reimbursement up to $75 per month - Gym membership reimbursement up to $50 per month - Company paid Wellable subscription Join Vultr The Security Lead is responsible for the overall physical security program and day-to-day security operations at assigned Vultr data center and critical infrastructure facilities. This role serves as the primary on-site security point of contact, protecting people, facilities, technology infrastructure, proprietary equipment, and other critical assets. The Security Lead combines hands-on security operations with program leadership, ensuring that security standards, policies, processes, technology, com",
+  "excerpt": "WHO WE ARE Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares - 100% company-paid insurance premiums for employee medical, dental and vision plans. - 401(k) plan that matches 100% up to 4%, with immediate vesting - Professional Development Reimbursement of $2,500 each year - 11 Holidays + Paid Time Off Accrual + Rollover Plan - Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year - Gym membership reimbursement up to $50 per month - Company paid Wellable subscription Join Vultr The Security Lead is responsible for the overall physical security program and day-to-day security operations at assigned Vultr data center and critical infrastructure facilities. This role serves as the primary on-site security point of contact, protecting people, facilities, technology infrastructure, proprietary equipment, and other critical assets. The Security Lead combines hands-on security operations with program leadership, ensuring that security standards, policies, processes, technology, compliance requirements, and vendor performance are effectively implemented and maintained at the site. This position will work ",
   "track": "core"
  },
  {
@@ -2280,16 +2310,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5283017007",
+  "id": "gh-andurilindustries-5295094007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Senior Software Security Engineer",
-  "location": "Costa Mesa, California, United States",
+  "location": "Seattle, Washington, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283017007?gh_jid=5283017007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295094007?gh_jid=5295094007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
   "track": "core"
@@ -2325,16 +2355,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5295094007",
+  "id": "gh-andurilindustries-5283017007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Senior Software Security Engineer",
-  "location": "Seattle, Washington, United States",
+  "location": "Costa Mesa, California, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295094007?gh_jid=5295094007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283017007?gh_jid=5283017007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
   "track": "core"
@@ -2445,21 +2475,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-coinbase-8382720",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Compliance, International Investigations Associate",
-  "location": "Remote - Luxembourg",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-11-12",
-  "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction da",
-  "track": "core"
- },
- {
   "id": "gh-coinbase-8382718",
   "company": "Coinbase",
   "ats": "greenhouse",
@@ -2470,6 +2485,21 @@
   "employment": null,
   "posted": "2026-11-12",
   "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
+  "compensation": null,
+  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction da",
+  "track": "core"
+ },
+ {
+  "id": "gh-coinbase-8382720",
+  "company": "Coinbase",
+  "ats": "greenhouse",
+  "title": "Compliance, International Investigations Associate",
+  "location": "Remote - Luxembourg",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-12",
+  "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Senior Investigator in Coinbase’s Financial Intelligence Unit within Compliance (2LoD), you’ll help drive Coinbase’s financial crime investigations capability across multiple jurisdictions. This team leads complex reactive and proactive investigations, develops intelligence on emerging typologies and risk patterns, and translates investigative insights into high-quality SAR/STR decisions, escalations and programme improvements. You’ll work on high-impact matters across Coinbase’s global platform, partnering closely with MLROs, local compliance teams, operations teams and cross functional stakeholders to protect Coinbase and its customers from financial crime. What you’ll do: Own end-to-end investigations into complex AML/CFT matters, from alert review or referral, through case development, disposition and SAR/STR submission to relevant FIUs. Conduct delegated MLRO reviews of Suspicious Transaction Reports and Suspicious Activity Reports prior to filing, ensuring accuracy, quality and regulatory defensibility. Lead proactive investigations, using transaction da",
   "track": "core"
@@ -2592,21 +2622,6 @@
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271601007?gh_jid=5271601007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Test Program Manager, Air Dominance & Strike, Autonomous Airpower Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Air Dominance and Strike Division is one of Anduril’s fastest growing, most technically complex divisions. We develop and build collaborative combat aircraft , missiles, and the software that powers these autonomous weapons. We are looking for a Test Program Manager ",
-  "track": "alt"
- },
- {
-  "id": "ashby-crux-0fe3c966",
-  "company": "Crux",
-  "ats": "ashby",
-  "title": "Senior Program Manager",
-  "location": "Palo Alto",
-  "remote": false,
-  "workplace": "OnSite",
-  "employment": "FullTime",
-  "posted": "2026-11-10",
-  "url": "https://jobs.ashbyhq.com/crux/0fe3c966-42ff-4039-a575-663fff50762a",
-  "compensation": null,
-  "excerpt": "Built to set the gold standard for integrated AI infrastructure Crux AI is a newly formed, U.S.-based integrated AI infrastructure company created to remove the physical and operational constraints on consequential AI ambitions. Crux brings together power, high-density data centers, TPU silicon, networking, orchestration software, and ongoing operations as one integrated system. Crux is being capitalized to plan every layer together, develop each one to demanding standards, and operate the whole system with efficiency and reliability. That gives hyperscalers, frontier AI labs, sovereign customers, enterprises, and AI-native companies greater freedom to pursue the AI they are here to create. WHAT YOU'LL DO You will run the day-to-day operating rhythm of Crux's technology organization and keep the programs that cut across it on track. Reporting to our CTPO, you will build and maintain the integrated plan for how Compute, Networking, Security, AI Ops, and ServerOps deliver our first production TPU clusters, and you will be the person who knows what is on track, what is at risk, and who needs to make a decision to fix it. You will run the working-level program cadence with Google, connect engineering milestones to the capacity plan of record and to customer commitments, and keep the CTPO's priorities moving while the organization is still being built. This is a builder's seat: you build the plans, the dashboards, and the tools yourself. In this role, you will: - Build and maintain the integrated technology plan for the first builds: milestones, dependencies, and readiness gates across Compute, Networking, Security, AI Ops, and ServerOps, from cluster design through customer handoff. - Run the technical program cadence with Google on TPU hardware, software, and services deli",
   "track": "alt"
  },
  {
@@ -3420,21 +3435,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-coinbase-8333165",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Staff Machine Learning Engineer, Compliance Automation (Platform)",
-  "location": "Remote - USA",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-29",
-  "url": "https://www.coinbase.com/careers/positions/8333165?gh_jid=8333165",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Staff Machine Learning Engineer on the Compliance Automation team within the Platform group, you'll build the AI systems that are reimagining how Coinbase executes compliance operations at scale. This team designs and ships Agentic AI solutions that automate compliance processes, from investigation workflows to decision support, replacing manual operations with intelligent, auditable, and measurable automation. You'll own the ML architecture for production compliance agents, driving technical decisions on model selection, grounding, guardrails, and evaluation while partnering with Compliance stakeholders to ensure every automated output meets regulatory standards. What You'll Do: Architect and build production Agentic AI systems for compliance automation, including LLM-powered agents, orchestration pipelines, and decision support workflows that replace manual compliance processes Own the ML technical direction for compliance agents, driving model selection, prompt engineering, grounding strategies, and guardrail design that ensure agent outputs are accurate, a",
-  "track": "core"
- },
- {
   "id": "gh-guidepointsecurity-6238251004",
   "company": "GuidePoint Security",
   "ats": "greenhouse",
@@ -3687,21 +3687,6 @@
   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004",
   "compensation": null,
   "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description We are looking for a skilled Fortinet Network Security Engineer to support our Network Security & PKI Practice in designing, implementing, and managing Fortinet based security solutions for our managed service and consulting clients. This role will engage in the development of resilient firewall, VPN, and SD-WAN architectures while providing “Wow Them” service to clients and/or internal customers or co-workers. The Fortinet Network Security Engineer will be required to demonstrate strong troubleshooting, communication, and documentation skills, lead by influence, and strong business/financial acumen to drive the use of progressive network security programs that will align the delivery with business objectives and priorities. About the Network Security & PKI Practice - North Central region The Network Security & PKI Practice is responsible for designing, deploying, and operating the network security and encryption technologies that protect our clients’ environments. We deliver firewall, secure connectivity, segmentation, and public key infrastructure solutions across the organization and for our managed service and consulting clients. Our team of network security engineers, consultants, and architects focuses on next generation firewalls, SD-WAN, secure remote access, and zero trust architecture across lea",
-  "track": "core"
- },
- {
-  "id": "gh-coinbase-8302189",
-  "company": "Coinbase",
-  "ats": "greenhouse",
-  "title": "Staff Software Engineer, Backend - FinHub (Financial & Compliance Control)",
-  "location": "Remote - USA",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-19",
-  "url": "https://www.coinbase.com/careers/positions/8302189?gh_jid=8302189",
-  "compensation": null,
-  "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As a Staff Software Engineer on the Financial and Compliance Control team within the Platform group, you'll own the technical direction of the controls layer that governs every crypto and fiat fund movement at Coinbase. Transfers moves money across Retail, Institutional, Exchange, International, and Payments at global scale, and this team makes the controls bound to each movement consistent, dependable, and provable. You'll define how control requirements are modeled and enforced before funds move, and how every decision is evidenced for auditors, regulators, and incident review. What You'll Do: Own the architecture of Coinbase's financial and compliance control platform, from how requirements are modeled to how they apply across products and customer journeys. Build enforcement that is deterministic and fails closed, so a movement proceeds only when every applicable control has passed, regardless of which team owns it. Shape the evidence and audit trail: durable records of decisions, approvals, and changes that support audits, regulator reviews, and incident retro",
   "track": "core"
  },
  {
@@ -3960,21 +3945,6 @@
   "track": "core"
  },
  {
-  "id": "gh-gitlab-8693563002",
-  "company": "GitLab",
-  "ats": "greenhouse",
-  "title": "Staff Software Engineer, Security Factory: Static Analysis",
-  "location": "Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-09",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8693563002",
-  "compensation": null,
-  "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Staff Backend Engineer on GitLab's Security Factory: Code Scanning team, you help developers find and fix security issues. Those issues live in the code they write, and you set the technical direction for the static analysis engine that finds them. Your work spans two complementary parts of a complete security analysis. On the engine side, you shape how the static analysis toolkit models a program: parsing so",
-  "track": "core"
- },
- {
   "id": "gh-island-4436784009",
   "company": "Island",
   "ats": "greenhouse",
@@ -4166,7 +4136,7 @@
   "posted": "2026-10-07",
   "url": "https://thatch.com/jobs/5442483008?gh_jid=5442483008",
   "compensation": null,
-  "excerpt": "About Thatch For most people, health insurance is something that happens to them: a plan chosen by someone else, with little room to fit their life. Thatch is changing that. We help companies give every employee a real healthcare budget instead of a one-size-fits-all plan, so people can choose the coverage and care that works for them, and employers get predictable costs they can control. It’s a simple idea, but making it real means solving hard problems across healthcare, payments, and technology, and we’re just getting started. We look for people who like solving complex problems, use good judgment, and are comfortable working through ambiguity. People here care deeply about our customers, take real responsibility for what gets built, and are driven by doing work that matters. About the role Thatch is rethinking how health insurance is provided and used in the US, and compliance is core to what we do. Our compliance obligations span insurance regulation, financial services, employee benefits, and IRS requirements–often at the same time. You'll be part of the team that keeps that program running: reviewing marketing and advertising against state insurance rules and federal advertising requirements, executing our monitoring and testing procedures and documenting the results, and working second-line review of customer accounts and transaction monitoring escalations. You'll do this alongside experienced compliance and legal colleagues and, regardless of your level, will learn so much as you help build this function out. We're looking for someone with a few years of compliance or regulatory experience who is precise, organized, and genuinely interested in why a rule exists, not just whether a box got checked. What you'll do Review marketing copy and customer-facing materia",
+  "excerpt": "About Thatch For most people, health insurance is something that happens to them: a plan chosen by someone else, with little room to fit their life. Thatch is changing that. We help companies give every employee a real healthcare budget instead of a one-size-fits-all plan, so people can choose the coverage and care that works for them, and employers get predictable costs they can control. It’s a simple idea, but making it real means solving hard problems across healthcare, payments, and technology, and we’re just getting started. We look for people who like solving complex problems, use good judgment, and are comfortable working through ambiguity. People here care deeply about our customers, take real responsibility for what gets built, and are driven by doing work that matters. The underlying laws and regulations that enable Thatch to drive this change are interpreted and put into practice within the Legal and Compliance teams. Thatch sits at the intersection of a variety of different domains–financial services, health insurance, and tax to name a few–so you’ll never run out of things to learn. We’re not advisors but operators who move the business forward, support innovation, drive revenue, and help earn the trust of customers. And we work daily to demonstrate our value. Success on our teams requires us to push ourselves to provide practical guidance and solutions to our partners throughout the company with healthy doses of rigor, empathy, curiosity, and humor. About the role Thatch is rethinking how health insurance is provided and used in the US, and compliance is core to what we do. Our compliance obligations span insurance regulation, financial services, employee benefits, and IRS requirements–often at the same time. You'll be part of the team that keeps that prog",
   "track": "core"
  },
  {
@@ -4948,21 +4918,6 @@
   "compensation": null,
   "excerpt": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. PRODUCT MARKETING MANAGER, AI GOVERNANCE (EMEA) Location: EMEA ABOUT THE ROLE: Kong is building the connectivity layer for the AI era — securing, governing, and monetizing every LLM, MCP, agent, and API request in production. As the Product Marketing Manager for our AI portfolio, you'll be the commercial engine behind the fastest-moving part of our business. Working alongside a team of deeply technical product marketers who own positioning for AI traffic management, agent identity, and AI observability, you'll plan the launches, campaigns, and content that drive pipeline. This is a high-leverage execution role. You'll own launches, content, and campaign execution across the entire AI portfolio, serving as the single interface between AI R&D and the demand generation, field marketing, and sales teams that bring our story to market. WHAT YOU'LL DO: - Own launch execution across the AI portfolio — Manage the launch calendar, tiering framework, and cross-functional launch process for all AI product releases, coordinating inputs from technical PMM specialists into cohesive go-to-market moments. - Drive campaign strategy and content — Partner with demand generation and field marketing to build campaign briefs, messaging frameworks, and content assets (web copy, ebooks, webinars, videos) that translate technical differentiation into buyer-relevant na",
   "track": "core"
- },
- {
-  "id": "ashby-crux-6aee203c",
-  "company": "Crux",
-  "ats": "ashby",
-  "title": "Data Center Operations Program Manager",
-  "location": "Palo Alto",
-  "remote": true,
-  "workplace": "Hybrid",
-  "employment": "FullTime",
-  "posted": "2026-09-15",
-  "url": "https://jobs.ashbyhq.com/crux/6aee203c-603e-40ce-b17b-13ae61e191c3",
-  "compensation": null,
-  "excerpt": "Built to set the gold standard for integrated AI infrastructure Crux AI is a newly formed, U.S.-based integrated AI infrastructure company created to remove the physical and operational constraints on consequential AI ambitions. Crux brings together power, high-density data centers, TPU silicon, networking, orchestration software, and ongoing operations as one integrated system. Crux is being capitalized to plan every layer together, develop each one to demanding standards, and operate the whole system with efficiency and reliability. That gives hyperscalers, frontier AI labs, sovereign customers, enterprises, and AI-native companies greater freedom to pursue the AI they are here to create. WHAT YOU'LL DO You will own the technical and commercial vetting that turns a raw deal into a fundable project — the work that separates a defensible capacity commitment from an inflated one. When a partner asks Crux to guarantee an eight- or nine-figure sum, you're the one who tests that number against schedule, equipment composition, and real construction cost before it goes to leadership. Reporting into the Chief Program Manager's organization, you will sit at the interface between Data Center Construction, Energy, MEP, and Finance, making sure every project in the active portfolio is executed against the numbers it was approved on — and flagging it immediately when it isn't. In this role, you will: - Vet the technical and commercial terms of new capacity deals — schedule, equipment cost, equipment composition — before they're recommended to leadership, right-sizing commitments rather than defaulting to the number a partner asks for. - Track every live data center project in the portfolio against its approved cost and schedule baseline, and own the process for flagging and escalat",
-  "track": "alt"
  },
  {
   "id": "gh-guidepointsecurity-6193107004",
@@ -5868,7 +5823,7 @@
   "id": "gh-guidepointsecurity-6030474004",
   "company": "GuidePoint Security",
   "ats": "greenhouse",
-  "title": "AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
+  "title": "Senior AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
   "location": "Remote",
   "remote": null,
   "workplace": null,
@@ -5876,7 +5831,7 @@
   "posted": "2026-06-15",
   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004",
   "compensation": null,
-  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description GuidePoint Security is seeking a skilled AI Security Engineer to join our growing AI Security Services team. You will be assisting customers in the design, implementation, security, and operational management of generative AI security solutions. You will work closely with peers across multiple domains including AppSec, Cloud Security, and Vulnerability Management to deliver holistic and secure solutions adhering to industry best practices. This role offers the exciting opportunity to contribute to our growing AI security practice. Roles and Responsibilities AI Security Architecture & Assessment: Advise on and assess the security posture of AI/ML systems, including LLMs, GenAI pipelines, and model serving infrastructure — identifying vulnerabilities, attack surfaces, and gaps against industry frameworks (e.g., OWASP LLM Top 10, MITRE ATLAS). Threat Modeling for AI Systems: Lead threat modeling exercises specific to AI workloads, covering adversarial inputs, prompt injection, model inversion, data poisoning, and supply chain risks across SaaS, self-hosted, and local AI deployments. Secure AI Integration Guidance: Advise internal teams on securely integrating SaaS AI services and APIs (e.g., OpenAI, Azure OpenAI, Bedrock) into enterprise applications, including safe handling of credentials, outputs, and user",
+  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description GuidePoint Security is seeking a skilled Senior AI Security Engineer to join our growing AI Security Services team. You will be assisting customers in the design, implementation, security, and operational management of generative AI security solutions. You will work closely with peers across multiple domains including AppSec, Cloud Security, and Vulnerability Management to deliver holistic and secure solutions adhering to industry best practices. This role offers the exciting opportunity to contribute to our growing AI security practice. Roles and Responsibilities AI Security Architecture & Assessment: Advise on and assess the security posture of AI/ML systems, including LLMs, GenAI pipelines, and model serving infrastructure — identifying vulnerabilities, attack surfaces, and gaps against industry frameworks (e.g., OWASP LLM Top 10, MITRE ATLAS). Threat Modeling for AI Systems: Lead threat modeling exercises specific to AI workloads, covering adversarial inputs, prompt injection, model inversion, data poisoning, and supply chain risks across SaaS, self-hosted, and local AI deployments. Secure AI Integration Guidance: Advise internal teams on securely integrating SaaS AI services and APIs (e.g., OpenAI, Azure OpenAI, Bedrock) into enterprise applications, including safe handling of credentials, outputs, a",
   "track": "core"
  },
  {
@@ -6012,36 +5967,6 @@
   "url": "https://jobs.ashbyhq.com/skydio/417e884e-6760-41c6-ada4-db09dd7fd1c2",
   "compensation": null,
   "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. About the Role: As a Staff Software Engineer - Security at Skydio, you will partner closely with security engineers and cross-functional teams to design, review, and build systems that secure our multi-tenant cloud and corporate environments. You will split your time roughly evenly between architecture and hands-on engineering. On one side, you will review RFCs, shape system design, and advise on initiatives with meaningful security implications. On the other, you will build and harden internal security tooling end to end. You will play a key role in maturing the systems that protect Skydio’s commercial, government, and DoD customers. How you’ll make an impact: - Review RFCs and partner with engineering teams on architectural decisions that have security implications - Design and build internal security systems end to end, including roadmap areas such as web application firewalls and vulnerability risk management tooling - Harden and improve security-related production software components as opportunities for better resilience and protection are identified - Partner with Compliance to translate FedRAMP, SOC 2, Tex",
-  "track": "core"
- },
- {
-  "id": "ashby-resend-cde17f7c",
-  "company": "Resend",
-  "ats": "ashby",
-  "title": "Security Engineer, Platform",
-  "location": "Americas",
-  "remote": true,
-  "workplace": "Remote",
-  "employment": "FullTime",
-  "posted": "2026-06-03",
-  "url": "https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22",
-  "compensation": null,
-  "excerpt": "Resend is growing fast, and there are now over 4 million developers using it. As the Platform Squad, we are responsible for the internal platform and reliability foundations that let Resend teams build, deploy, observe, and operate services safely. This role is fully remote based in Americas or European timezones, with some expected travel for team offsites, conferences, meetups, and more. Read more about how we work, how we hire, and what we value here https://resend.com/handbook. IN THIS ROLE, YOU WILL… - Build and improve the security foundations of Resend’s platform, including API keys, service permissions, secrets management, tenant isolation, audit logs, and internal access controls - Help design secure defaults for new services, workers, queues, databases, internal tools, and deployment pipelines - Improve detection and response for suspicious access, leaked credentials, abnormal sending behavior, privilege changes, and sensitive system events - Review and update our processes/pipelines so that security is “built-in”, not “bolt-on” - Raise the security bar YOU WILL BE A GREAT FIT IF YOU... - Have experience securing production infrastructure, cloud environments, APIs, developer platforms, or multi-tenant SaaS products - Can write code and are comfortable reading application, infrastructure, and deployment code - Understand authentication, authorization, secrets, IAM, logging, audit trails, incident response, and secure deployment pipelines - Independently prioritize and drive your day-to-day as the first dedicated security hire - Prefer practical improvements over heavy processes - Are low-ego, direct, curious, and willing to learn from others - Care about developer experience and believe security should be easy to adopt YOU WILL BE AN EXCEPTIONAL FIT IF YOU ALSO",
-  "track": "core"
- },
- {
-  "id": "ashby-resend-8c290ac4",
-  "company": "Resend",
-  "ats": "ashby",
-  "title": "Security Engineer, Platform",
-  "location": "Europe",
-  "remote": true,
-  "workplace": "Remote",
-  "employment": "FullTime",
-  "posted": "2026-06-03",
-  "url": "https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6",
-  "compensation": null,
-  "excerpt": "Resend is growing fast, and there are now over 4 million developers using it. As the Platform Squad, we are responsible for the internal platform and reliability foundations that let Resend teams build, deploy, observe, and operate services safely. This role is fully remote based in Americas or European timezones, with some expected travel for team offsites, conferences, meetups, and more. Read more about how we work, how we hire, and what we value here https://resend.com/handbook. IN THIS ROLE, YOU WILL… - Build and improve the security foundations of Resend’s platform, including API keys, service permissions, secrets management, tenant isolation, audit logs, and internal access controls - Help design secure defaults for new services, workers, queues, databases, internal tools, and deployment pipelines - Improve detection and response for suspicious access, leaked credentials, abnormal sending behavior, privilege changes, and sensitive system events - Review and update our processes/pipelines so that security is “built-in”, not “bolt-on” - Raise the security bar YOU WILL BE A GREAT FIT IF YOU... - Have experience securing production infrastructure, cloud environments, APIs, developer platforms, or multi-tenant SaaS products - Can write code and are comfortable reading application, infrastructure, and deployment code - Understand authentication, authorization, secrets, IAM, logging, audit trails, incident response, and secure deployment pipelines - Independently prioritize and drive your day-to-day as the first dedicated security hire - Prefer practical improvements over heavy processes - Are low-ego, direct, curious, and willing to learn from others - Care about developer experience and believe security should be easy to adopt YOU WILL BE AN EXCEPTIONAL FIT IF YOU ALSO",
   "track": "core"
  },
  {
@@ -6375,6 +6300,21 @@
   "track": "alt"
  },
  {
+  "id": "gh-guidepointsecurity-5997813004",
+  "company": "GuidePoint Security",
+  "ats": "greenhouse",
+  "title": "Senior Network Security Architect - Mid-Atlantic region ",
+  "location": "Remote",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-05-18",
+  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/5997813004?gh_jid=5997813004",
+  "compensation": null,
+  "excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-fit solutions that mitigate risk. General Description The Senior Network Security Architect is a senior technical delivery role within the Network Security practice, reporting to the Principal Network Security Architect. This role is responsible for leading the architecture, design, and implementation of network security projects, from discovery and design through pilot, phased rollout, and close-out, across Network Security, Network Architecture, and Infrastructure Security engagements.This role is primarily project-focused and billable. The Senior Network Security Architect serves as the lead architect on complex, scoped, milestone-based projects such as network access control deployments, next-generation firewall migrations, SD-WAN rollouts, and SASE implementations for multi-site enterprise customers, while supporting the Principal Network Security Architect on presales scoping and statements of work. This is a lead role, not a checklist role. Customer environments, requirements, and priorities change mid-project, and the person in this seat is expected to adjust, learn unfamiliar technologies and environments quickly, and keep leading while they do. The Senior Network Security Architect must be able to own the room with customer architects, engineering teams, and executive stakeholders, hold a sound technical position under pressure, and stand in for th",
+  "track": "core"
+ },
+ {
   "id": "gh-beyondtrust-7885501",
   "company": "BeyondTrust",
   "ats": "greenhouse",
@@ -6540,21 +6480,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5041620007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Product Security Engineer, Programs",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-02-04",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5042718007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -6565,6 +6490,21 @@
   "employment": null,
   "posted": "2026-02-04",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5041620007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Product Security Engineer, Programs",
+  "location": "Costa Mesa, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-02-04",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
   "track": "core"

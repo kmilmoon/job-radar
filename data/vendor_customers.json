@@ -1,12 +1,20 @@
 {
- "generatedAt": "2026-12-07T04:52:37+00:00",
+ "generatedAt": "2026-12-14T20:08:23+00:00",
  "counts": {
-  "Vanta": 123,
+  "Vanta": 124,
   "Secureframe": 33,
   "Drata": 0
  },
  "baseline": [],
  "new": [
+  {
+   "vendor": "Vanta",
+   "slug": "fast-insight",
+   "name": "Fast Insight",
+   "url": "https://www.vanta.com/customers/fast-insight",
+   "lastmod": "2026-12-07",
+   "firstSeen": "2026-12-14"
+  },
   {
    "vendor": "Secureframe",
    "slug": "discovery-2-scale",
@@ -46,17 +54,275 @@
    "url": "https://www.vanta.com/customers/metluma",
    "lastmod": "2026-11-10",
    "firstSeen": "2026-11-16"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "fin",
-   "name": "Fin",
-   "url": "https://www.vanta.com/customers/fin",
-   "lastmod": "2026-11-05",
-   "firstSeen": "2026-11-09"
   }
  ],
  "recentlyUpdated": [
+  {
+   "vendor": "Vanta",
+   "slug": "assemblyai",
+   "name": "Assemblyai",
+   "url": "https://www.vanta.com/customers/assemblyai",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "carter-newell-lawyers",
+   "name": "Carter Newell Lawyers",
+   "url": "https://www.vanta.com/customers/carter-newell-lawyers",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "complycube",
+   "name": "Complycube",
+   "url": "https://www.vanta.com/customers/complycube",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "coxwave",
+   "name": "Coxwave",
+   "url": "https://www.vanta.com/customers/coxwave",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "dagger",
+   "name": "Dagger",
+   "url": "https://www.vanta.com/customers/dagger",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "docgo",
+   "name": "Docgo",
+   "url": "https://www.vanta.com/customers/docgo",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "dovetail",
+   "name": "Dovetail",
+   "url": "https://www.vanta.com/customers/dovetail",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "duolingo",
+   "name": "Duolingo",
+   "url": "https://www.vanta.com/customers/duolingo",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "dust",
+   "name": "Dust",
+   "url": "https://www.vanta.com/customers/dust",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "fast-insight",
+   "name": "Fast Insight",
+   "url": "https://www.vanta.com/customers/fast-insight",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "fireant",
+   "name": "Fireant",
+   "url": "https://www.vanta.com/customers/fireant",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "hummingbird-healthcare",
+   "name": "Hummingbird Healthcare",
+   "url": "https://www.vanta.com/customers/hummingbird-healthcare",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "hyperbound",
+   "name": "Hyperbound",
+   "url": "https://www.vanta.com/customers/hyperbound",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "incentx",
+   "name": "Incentx",
+   "url": "https://www.vanta.com/customers/incentx",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "ironclad",
+   "name": "Ironclad",
+   "url": "https://www.vanta.com/customers/ironclad",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "leapsome",
+   "name": "Leapsome",
+   "url": "https://www.vanta.com/customers/leapsome",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "maltego",
+   "name": "Maltego",
+   "url": "https://www.vanta.com/customers/maltego",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "master-electronics",
+   "name": "Master Electronics",
+   "url": "https://www.vanta.com/customers/master-electronics",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "moonpay",
+   "name": "Moonpay",
+   "url": "https://www.vanta.com/customers/moonpay",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "neuralift-ai",
+   "name": "Neuralift AI",
+   "url": "https://www.vanta.com/customers/neuralift-ai",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "newfront",
+   "name": "Newfront",
+   "url": "https://www.vanta.com/customers/newfront",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "noibu",
+   "name": "Noibu",
+   "url": "https://www.vanta.com/customers/noibu",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "peak",
+   "name": "Peak",
+   "url": "https://www.vanta.com/customers/peak",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "perforce",
+   "name": "Perforce",
+   "url": "https://www.vanta.com/customers/perforce",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "pigment",
+   "name": "Pigment",
+   "url": "https://www.vanta.com/customers/pigment",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "samsara",
+   "name": "Samsara",
+   "url": "https://www.vanta.com/customers/samsara",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "simetrik",
+   "name": "Simetrik",
+   "url": "https://www.vanta.com/customers/simetrik",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "stamprise",
+   "name": "Stamprise",
+   "url": "https://www.vanta.com/customers/stamprise",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "tactiq",
+   "name": "Tactiq",
+   "url": "https://www.vanta.com/customers/tactiq",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "tailor",
+   "name": "Tailor",
+   "url": "https://www.vanta.com/customers/tailor",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "taptap-send",
+   "name": "Taptap Send",
+   "url": "https://www.vanta.com/customers/taptap-send",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "the-mj-companies",
+   "name": "The MJ Companies",
+   "url": "https://www.vanta.com/customers/the-mj-companies",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "us-med-equip",
+   "name": "US Med Equip",
+   "url": "https://www.vanta.com/customers/us-med-equip",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "userevidence",
+   "name": "Userevidence",
+   "url": "https://www.vanta.com/customers/userevidence",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "versa",
+   "name": "Versa",
+   "url": "https://www.vanta.com/customers/versa",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "vibrent-health",
+   "name": "Vibrent Health",
+   "url": "https://www.vanta.com/customers/vibrent-health",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "writer",
+   "name": "Writer",
+   "url": "https://www.vanta.com/customers/writer",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "zoominfo",
+   "name": "Zoominfo",
+   "url": "https://www.vanta.com/customers/zoominfo",
+   "lastmod": "2026-12-07"
+  },
   {
    "vendor": "Secureframe",
    "slug": "discovery-2-scale",
@@ -98,13 +364,6 @@
    "name": "Cova",
    "url": "https://www.vanta.com/customers/cova",
    "lastmod": "2026-11-23"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "assemblyai",
-   "name": "Assemblyai",
-   "url": "https://www.vanta.com/customers/assemblyai",
-   "lastmod": "2026-11-18"
   },
   {
    "vendor": "Vanta",
@@ -408,7 +667,7 @@
    "slug": "assemblyai",
    "name": "Assemblyai",
    "url": "https://www.vanta.com/customers/assemblyai",
-   "lastmod": "2026-11-18"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -478,7 +737,7 @@
    "slug": "carter-newell-lawyers",
    "name": "Carter Newell Lawyers",
    "url": "https://www.vanta.com/customers/carter-newell-lawyers",
-   "lastmod": "2026-10-20"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -541,7 +800,7 @@
    "slug": "complycube",
    "name": "Complycube",
    "url": "https://www.vanta.com/customers/complycube",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -562,7 +821,7 @@
    "slug": "coxwave",
    "name": "Coxwave",
    "url": "https://www.vanta.com/customers/coxwave",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -576,35 +835,35 @@
    "slug": "dagger",
    "name": "Dagger",
    "url": "https://www.vanta.com/customers/dagger",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "docgo",
    "name": "Docgo",
    "url": "https://www.vanta.com/customers/docgo",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "dovetail",
    "name": "Dovetail",
    "url": "https://www.vanta.com/customers/dovetail",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "duolingo",
    "name": "Duolingo",
    "url": "https://www.vanta.com/customers/duolingo",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "dust",
    "name": "Dust",
    "url": "https://www.vanta.com/customers/dust",
-   "lastmod": "2026-10-20"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -636,6 +895,13 @@
   },
   {
    "vendor": "Vanta",
+   "slug": "fast-insight",
+   "name": "Fast Insight",
+   "url": "https://www.vanta.com/customers/fast-insight",
+   "lastmod": "2026-12-07"
+  },
+  {
+   "vendor": "Vanta",
    "slug": "fern",
    "name": "Fern",
    "url": "https://www.vanta.com/customers/fern",
@@ -660,7 +926,7 @@
    "slug": "fireant",
    "name": "Fireant",
    "url": "https://www.vanta.com/customers/fireant",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -716,21 +982,21 @@
    "slug": "hummingbird-healthcare",
    "name": "Hummingbird Healthcare",
    "url": "https://www.vanta.com/customers/hummingbird-healthcare",
-   "lastmod": "2026-03-21"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "hyperbound",
    "name": "Hyperbound",
    "url": "https://www.vanta.com/customers/hyperbound",
-   "lastmod": "2026-05-06"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "incentx",
    "name": "Incentx",
    "url": "https://www.vanta.com/customers/incentx",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -744,7 +1010,7 @@
    "slug": "ironclad",
    "name": "Ironclad",
    "url": "https://www.vanta.com/customers/ironclad",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -779,7 +1045,7 @@
    "slug": "leapsome",
    "name": "Leapsome",
    "url": "https://www.vanta.com/customers/leapsome",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -800,14 +1066,14 @@
    "slug": "maltego",
    "name": "Maltego",
    "url": "https://www.vanta.com/customers/maltego",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "master-electronics",
    "name": "Master Electronics",
    "url": "https://www.vanta.com/customers/master-electronics",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -828,28 +1094,28 @@
    "slug": "moonpay",
    "name": "Moonpay",
    "url": "https://www.vanta.com/customers/moonpay",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "neuralift-ai",
    "name": "Neuralift AI",
    "url": "https://www.vanta.com/customers/neuralift-ai",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "newfront",
    "name": "Newfront",
    "url": "https://www.vanta.com/customers/newfront",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "noibu",
    "name": "Noibu",
    "url": "https://www.vanta.com/customers/noibu",
-   "lastmod": "2026-04-02"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -870,7 +1136,7 @@
    "slug": "peak",
    "name": "Peak",
    "url": "https://www.vanta.com/customers/peak",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -884,7 +1150,7 @@
    "slug": "perforce",
    "name": "Perforce",
    "url": "https://www.vanta.com/customers/perforce",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -898,7 +1164,7 @@
    "slug": "pigment",
    "name": "Pigment",
    "url": "https://www.vanta.com/customers/pigment",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -968,7 +1234,7 @@
    "slug": "samsara",
    "name": "Samsara",
    "url": "https://www.vanta.com/customers/samsara",
-   "lastmod": "2026-05-14"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1003,7 +1269,7 @@
    "slug": "simetrik",
    "name": "Simetrik",
    "url": "https://www.vanta.com/customers/simetrik",
-   "lastmod": "2026-07-06"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1059,7 +1325,7 @@
    "slug": "stamprise",
    "name": "Stamprise",
    "url": "https://www.vanta.com/customers/stamprise",
-   "lastmod": "2026-10-13"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1087,28 +1353,28 @@
    "slug": "tactiq",
    "name": "Tactiq",
    "url": "https://www.vanta.com/customers/tactiq",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "tailor",
    "name": "Tailor",
    "url": "https://www.vanta.com/customers/tailor",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "taptap-send",
    "name": "Taptap Send",
    "url": "https://www.vanta.com/customers/taptap-send",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "the-mj-companies",
    "name": "The MJ Companies",
    "url": "https://www.vanta.com/customers/the-mj-companies",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1164,14 +1430,14 @@
    "slug": "us-med-equip",
    "name": "US Med Equip",
    "url": "https://www.vanta.com/customers/us-med-equip",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "userevidence",
    "name": "Userevidence",
    "url": "https://www.vanta.com/customers/userevidence",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1185,14 +1451,14 @@
    "slug": "versa",
    "name": "Versa",
    "url": "https://www.vanta.com/customers/versa",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
    "slug": "vibrent-health",
    "name": "Vibrent Health",
    "url": "https://www.vanta.com/customers/vibrent-health",
-   "lastmod": "2026-05-19"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1220,7 +1486,7 @@
    "slug": "writer",
    "name": "Writer",
    "url": "https://www.vanta.com/customers/writer",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   },
   {
    "vendor": "Vanta",
@@ -1234,7 +1500,7 @@
    "slug": "zoominfo",
    "name": "Zoominfo",
    "url": "https://www.vanta.com/customers/zoominfo",
-   "lastmod": "2026-03-17"
+   "lastmod": "2026-12-07"
   }
  ]
 }

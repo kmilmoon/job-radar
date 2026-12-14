@@ -1,5 +1,111 @@
 [
  {
+  "id": "himalayas-t-8351555832",
+  "source": "himalayas",
+  "track": "core",
+  "title": "Enterprise Disaster Recovery & Cyber Resilience Specialist",
+  "company": "Journi",
+  "location": "Spain",
+  "employment": "Full Time",
+  "posted": "2026-12-14",
+  "url": "https://himalayas.app/companies/journi/jobs/enterprise-disaster-recovery-cyber-resilience-specialist-8351555832?utm_source=api",
+  "compensation": null,
+  "tags": [
+   "Disaster-Recovery-Consultant",
+   "Cyber-Resilience-Consultant",
+   "Business-Continuity-Consultant",
+   "Cybersecurity-Consultant"
+  ],
+  "excerpt": "1. Context & Purpose Our company provides enterprise-grade, mission-critical platform solutions (ERS) to the UK retail energy market, processing high-volume, time-sensitive financial transactions, regulatory industry data flows, and operational billing."
+ },
+ {
+  "id": "himalayas-cal-sciences",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "AI Trainer (Physical Sciences)",
+  "company": "micro1",
+  "location": "Worldwide",
+  "employment": "Contractor",
+  "posted": "2026-12-14",
+  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+  "compensation": null,
+  "tags": [
+   "Chemistry-AI-Trainer",
+   "AI-Chemistry-Trainer",
+   "Technical-AI-Trainer",
+   "AI-Model-Trainer",
+   "AI-Data-Trainer",
+   "AI-Training"
+  ],
+  "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems."
+ },
+ {
+  "id": "himalayas--engineering",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "AI Trainer (ML Engineering)",
+  "company": "micro1",
+  "location": "Worldwide",
+  "employment": "Contractor",
+  "posted": "2026-12-14",
+  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+  "compensation": null,
+  "tags": [
+   "AI-Model-Trainer",
+   "AI-ML-Training",
+   "Freelance-Engineering-AI-Trainer",
+   "AI-Training-Data-Engineer",
+   "Technical-AI-Trainer",
+   "AI-Data-Trainer",
+   "AI-Language-Model-Trainer",
+   "Data-Science",
+   "AI-Training"
+  ],
+  "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems."
+ },
+ {
+  "id": "weworkremotely-591f07cd37",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Privacy Counsel, Americas",
+  "company": "Stripe",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-13",
+  "url": "https://weworkremotely.com/remote-jobs/stripe-privacy-counsel-americas?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: US remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Privacy Legal team at Stripe tackles complex privacy issues that intersect with Stripe’s cutting-edge technology. We're seeking a technical and process-oriented lawyer with a passion for data, technology, privacy, and security. In this role, you will have the opportunity to work with a team of talented privacy lawyers to help solve intricate problems in a fast-paced environment. What you’ll do This role will be responsible for a wide variety of privacy matters. In addition to advising on product, regulatory, and operational privacy matters, you will also lead privacy legal workstreams for acquisitions and other strategic tran"
+ },
+ {
+  "id": "weworkremotely-808e8b0367",
+  "source": "weworkremotely",
+  "track": "alt",
+  "title": "Client Success Operations Manager",
+  "company": "Maven Clinic",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-12",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-client-success-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Pla"
+ },
+ {
+  "id": "weworkremotely-30088cd2ed",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Security Engineer, Infrastructure",
+  "company": "Coinbase",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-12",
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Security Engineer, Cloud Security Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mi"
+ },
+ {
   "id": "jobgether-5ff3ecbb",
   "source": "jobgether",
   "track": "core",
@@ -12,28 +118,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Trust & Safety Manager based in Spain. We are seeking an experienced Trust & Safety Manager to lead global safety operations and ensure a secure, fair, and trustworthy user experience. In this strategic operational role, you will oversee the prevention and management of user harm, abuse, fraud, misconduct, and privacy-related incidents. You will lead and develop a dedicated Trust & Safety team while establishing clear enforcement standards, safety policies, and incident response procedures. Working closely with Customer Experience, Product, Engineering, and external privacy specialists, you will strengthen operational processes and ensure regulatory requirements are effectively implemented. You will also use data and safety insights to identify emerging risks, improve platform protection, and support informed business decisions. This is an opportunity to shape scalable safety practices within a dynamic, international, and fast-growing environment."
- },
- {
-  "id": "himalayas-y-researcher",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Blockchain Security Researcher",
-  "company": "OpenZeppelin",
-  "location": "Worldwide",
-  "employment": "Full Time",
-  "posted": "2026-12-11",
-  "url": "https://himalayas.app/companies/openzeppelin/jobs/blockchain-security-researcher?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Security-Researcher",
-   "Smart-Contract-Auditor",
-   "Blockchain-Security-Engineer",
-   "Web-Security-Specialist",
-   "Cryptography-Researcher",
-   "Blockchain-Security-Engineering",
-   "Cybersecurity-Researcher"
-  ],
-  "excerpt": "About us OpenZeppelin is the security standard onchain finance is built on."
  },
  {
   "id": "weworkremotely-d0c2a7d106",
@@ -240,7 +324,9 @@
   "posted": "2026-12-10",
   "url": "https://www.gofractional.com/job/the-global-development-incubator-fractional-operations-and-administration-lead-tabiya",
   "compensation": null,
-  "tags": [],
+  "tags": [
+   "exclusive"
+  ],
   "excerpt": "About the Role Tabiya is looking for a fractional Operations and Administration Lead to take day-to-day accounting, finance, operations, and administration off the leadership team’s plate as the organization grows. This is a hands-on, generalist role for someone comfortable owning the back office of a small, fast-moving nonprofit organization: building clean systems and keeping the organization compliant and well run. The role starts at a few hours per week and can grow with the organization’s needs. Tabiya’s nonprofit entity is registered in the US, so the person in this role needs a working understanding of US nonprofit compliance, even though the team itself is global. What You’ll Do The mix will flex with the organization’s needs and your level, but the role covers: Finance and accounting Day-to-day bookkeeping and transaction tracking, in coordination with Tabiya’s external accountant or bookkeeper Managing invoices, payments, and expense processing Supporting budgeting, cash-flow tracking, and routine financial reporting Helping prepare for the annual audit and US filings (e.g., Form 990) Operations and systems Maintaining and improving the organization’s tools and shared fil"
  },
  {
@@ -326,48 +412,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. As Senior Counsel, Privacy, you'll join Coinbase's Legal team and serve as a senior legal advisor on privacy, cyber incident response, and data protection across the company's global operations. This role sits at the intersection of product development, regulatory strategy, and data governance, advising teams on how to build privacy-forward products while navigating a rapidly evolving regulatory landscape. You'll partner with Privacy Operations, Prod"
- },
- {
-  "id": "weworkremotely-90794da701",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Technology Consultant",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-09",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-technology-consultant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly (Travel Required), United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role We're looking for a senior security technology consultant to be the trusted technical expert for Global Executive Services (GES). GES protects our executives and their families in their homes, their vehicles, and their travel, and the technology behind that work is growing quickly. You'll bring deep expertise to the people who run it: our Tech Advisor, who supports executives and their households directly, and our 24/7 executive security operations center. This is an individual contributor role. You won't own a program, a team, or a budget. Instead, you'll make the people who do own them better: reviewing designs, pressure-testing vendors, diagnosing hard problems, and giving clear recommendations that others decide on and carry out. Your influence comes from your judgment,"
- },
- {
-  "id": "weworkremotely-5fb80e2f61",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Staff / Senior Data Center Security Engineer",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-09",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving through them, and the people and vendors who touch it. You'll be the engineer for one or more security domains end to end: design the controls, build the systems that enforce and verify them, and set the technical standard the rest of the team and our partners build to. The engineering is in the controls and the tooling that proves them. The goal is security that runs itself: requirements kept as code and checked automatically, evidence, chain of custody and access continuously verified, and tools and agents in place of manual reviews. We favor simple, standard controls and tools that can be "
- },
- {
-  "id": "weworkremotely-4805856c85",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Staff+ Application Security Engineer",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-09",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role: Anthropic's Application Security team secures the systems that build, serve, and increasingly are Claude. The attack surface is unlike most AppSec work: multi-agent orchestration, sandboxed code execution, agents holding delegated credentials, untrusted tool output crossing trust boundaries — problems with little prior art and no off-the-shelf playbook. The way the team works is also different. We use Claude as our primary tool across every part of the job: it drives our static analysis, drafts and fixes vulnerabilities as pull requests, performs first-line bug bounty triage, and assists threat modeling for design reviews. The human work is the judgment layer — system-level reasoning, deciding what matters, and building the next thing"
  },
  {
   "id": "weworkremotely-c1fc68a692",
@@ -468,20 +512,6 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Operations Manager based in Spain. We are seeking an experienced Senior Operations Manager to oversee and optimize business operations across People and Finance, Sales and Marketing, and Delivery. Working directly with the CEO of a high-growth, AI-native digital agency, you will build scalable systems, improve processes, and ensure teams have the structure and resources needed to achieve their objectives. You will combine strategic thinking with hands-on execution, managing operational priorities while driving efficiency and accountability. A key part of the role will involve integrating AI tools and automation into everyday workflows to improve productivity and decision-making. This is an exciting opportunity for an adaptable operations leader who thrives in fast-paced environments and enjoys building effective business infrastructure."
  },
  {
-  "id": "jobgether-f2bd47f2",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior Platform Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/f2bd47f2-1e27-40d9-a40c-b40ae6a4500f",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Platform Security Engineer based in Spain. The Senior Platform Security Engineer will build and strengthen the security foundations that support a modern cloud and AI infrastructure platform. This hands-on role goes beyond traditional vulnerability scanning, focusing on designing security services, automated controls, and secure engineering workflows. You will protect development pipelines, cloud infrastructure, software supply chains, and AI-powered agents across a distributed engineering environment. Working closely with platform and application security teams, you will make security accessible and practical for engineers without compromising delivery speed. The role offers the opportunity to shape security practices across multi-cloud environments and customer-deployed software. You will also help establish safeguards for emerging AI technologies and evolving infrastructure capabilities."
- },
- {
   "id": "jobgether-7f191fc4",
   "source": "jobgether",
   "track": "core",
@@ -494,20 +524,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Security Engineer based in Spain. The Senior Security Engineer will strengthen the security and reliability of internal systems through hands-on engineering, technical investigation, and practical security improvements. This role combines advanced software engineering and security expertise with a research-oriented approach to solving complex technical challenges. You will investigate system behavior, evaluate risks, develop and test improvements, and help engineering teams adopt effective security practices. Working across areas such as application security, infrastructure, distributed systems, cloud platforms, and data protection, you will apply your strengths while continuing to develop new expertise. The position offers a collaborative environment where independent thinking, evidence-based decisions, and continuous learning are essential. You will help teams navigate uncertainty, improve security controls, and build systems that are more resilient and trustworthy."
- },
- {
-  "id": "weworkremotely-1c3c6fbca6",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Sales Operations Manager | United States | Remote",
-  "company": "Grafana Labs",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-08",
-  "url": "https://weworkremotely.com/remote-jobs/grafana-labs-sales-operations-manager-united-states-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and"
  },
  {
   "id": "weworkremotely-44fbab3ba9",
@@ -610,20 +626,6 @@
   "excerpt": "Role overview As the organization prepares to launch, it is seeking a fractional Chief of Staff to strengthen the founder’s effectiveness, coordinate leadership execution, and help business operations run smoothly. Reporting to the founder, this person will work with the leadership team and external specialists to turn priorities into outcomes and build scalable ways of working. The initial engagement is three months, with the intention of establishing a sustained partnership. The role is US-based and involves collaboration across time zones. Scope Partner with the founder to translate priorities and decisions into action, anticipate needs, and ensure follow-through. Establish and facilitate the leadership team’s operating rhythm, including meetings, strategic planning, and planning cycles. Drive cross-company initiatives, coordinate priorities, and track commitments through to outcomes. Oversee the effective functioning of finance, HR, legal, IT, and other business operations in coordination with fractional executives and specialist providers. Support the founder’s strategic relationships with business leaders and other stakeholders through preparation, communication, and follow-t"
  },
  {
-  "id": "jobgether-ecd164c8",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Contract",
-  "posted": "2026-12-07",
-  "url": "https://jobs.lever.co/jobgether/ecd164c8-2215-42a3-b965-2c1dc51cadac",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Platform Engineer - AI Resilience & Security Enhancements (Contract) based in Spain. This is an opportunity to join a highly collaborative engineering team as a senior platform engineer, helping evolve the security and resilience of a cloud-native payments platform. You will design, build, and operate capabilities that keep systems secure, trusted, and resilient as the technology landscape changes. The role combines hands-on infrastructure engineering with security-focused platform development, covering API security, cryptographic controls, AI governance, software supply chain security, and automated security tooling. You will work closely with engineers, platform specialists, and security experts to deliver production-ready solutions that are scalable, maintainable, and embedded into the software development lifecycle. This is a 100% remote contract role open to contractors based in select European countries. Note that the original posting lists Europe-based locations (not the UK) and a London office visit on day one, so please confirm location e"
- },
- {
   "id": "jobgether-b34c875a",
   "source": "jobgether",
   "track": "alt",
@@ -678,34 +680,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Senior Security Engineer, Security Automation on Twilio’s Information Security Team. About the job This position is needed to assist Twili"
- },
- {
-  "id": "weworkremotely-bd776e9987",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-07",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving through them, and the people and vendors who touch it. Part of that footprint is the radio spectrum around and inside each site: what transmits there, what listens there, and what the equipment itself gives off. You'll be the engineer who owns that domain end to end: on-site RF monitoring and detection, technical surveillance countermeasures (TSCM) and emanations security, from the threat basis through the systems that make the spectrum observable, to sign-off before a site opens. The engineering is in the monitoring and in the tooling that proves the controls hold: the sensors, receivers and"
- },
- {
-  "id": "weworkremotely-e8bc40949c",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Engineer, Offensive Security",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-07",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Team The Security Engineering team's mission is to safeguard our AI systems and maintain the trust of our users and society at large. Whether we're developing critical security infrastructure, building secure development practices, or partnering with our research and product teams, we are committed to operating as a world-class security organization and keeping the safety and trust of our users at the forefront of everything we do. What You’ll Do: Conduct red and purple team engagements simulating advanced threat actors across our cloud infrastructure, endpoints and bare metal deployments. Penetration test specific, high value deployments. Contribute to AI-assisted security testing tooling and workflows. Work cross functionally"
  },
  {
   "id": "weworkremotely-d596db383f",
@@ -848,20 +822,6 @@
   "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creati"
  },
  {
-  "id": "weworkremotely-1d560bbc7c",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Principal Engineer, Privacy",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-05",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-principal-engineer-privacy?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic is working on frontier AI systems that handle sensitive information at enormous scale. How we protect that data, and how we build privacy into our systems rather than bolting it on afterward, is central to our mission of building AI that is safe and beneficial. As one of our principal privacy engineers, you will be among Anthropic's most senior individual contributors on privacy. You will set technical strategy for how personal data is handled across products, research, and infrastructure, and execute the hardest parts of delivering it. You'll work at the intersection of privacy engineering, distributed systems, and AI safety, on problems without established answers. You will lead through influence, quality of thi"
- },
- {
   "id": "weworkremotely-f6e86c5fe6",
   "source": "weworkremotely",
   "track": "core",
@@ -972,20 +932,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: McLean, Virginia, USA; Remote - D.C., USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. About the Role The AI revolution is here, and enterprises are racing to adopt Gen"
- },
- {
-  "id": "weworkremotely-c2610e1453",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Executive Services Program Manager",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-04",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-executive-services-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role: We're looking for a personal security program manager to support a fast-growing GSIS (Global Safety, Intelligence & Security) function. Reporting to the Protective Service Senior Manager, and working within the broader direction the Protective Services Lead sets, this role sits at the intersection of corporate security fundamentals and program management execution. You'll execute a defined slice of the policies, processes, and reporting that let the function scale, working within scope your manager sets rather than defining that scope yourself, and you'll support cross-functional projects of low to moderate complexity. This is not a purely administrative role. You'll need enough security domain grounding to"
  },
  {
   "id": "weworkremotely-d8ea902bbe",
@@ -1310,20 +1256,6 @@
   "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Pla"
  },
  {
-  "id": "weworkremotely-aea23a74fd",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Engineer, IAM",
-  "company": "Dropbox",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-30",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - US: Select locations Role Description Security Engineers at Dropbox safeguard our digital ecosystem alongside a diverse team of professionals dedicated to protecting our products and users. Trusted by millions, our mission is to integrate security seamlessly into Dropbox, empowering confident collaboration. In this role, you’ll build and operate the identity and access controls that help Dropbox employees, services, and AI agents access what they need securely. You’ll combine security engineering and automation to strengthen authentication and authorization, enforce least privilege, and simplify identity lifecycle management across our infrastructure. Working closely with Infrastructure, Corp Engineering, Developer Platform, and Incident Response, you’ll make secure access easier to use and maintain reliable IAM services as Dropbox adopts new AI tools and agentic workflows. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Design, deploy, and operate IAM controls across Dropbox’s cloud an"
- },
- {
   "id": "weworkremotely-7db2ecf3ef",
   "source": "weworkremotely",
   "track": "alt",
@@ -1364,20 +1296,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - US: Select locations Role Description As the Marketing Operations Manager, you will serve as a deeply embedded, data-oriented partner to the Marketing team and help the business understand and driv e performance across the Marketing-to-Revenue funnel. You will analyze the funnel from marketing engagement through qualification, pipeline, and revenue. You’re focused on identifying growth opportunities, conversion gaps, leakage, handoff issues and translating those findings into clear recommendations for Marketing, SDR, Sales, and RevOps leaders. This is not a traditional reporting or martech administration role. Your primary value will be your ability to frame ambiguous business questions, diagnose the underlying drivers of performance, distinguish signal from noise, and help cross-functional teams make better operating and investment decisions. You will also be expected to use AI and automation extensively to reduce repetitive analytical work, accelerate insight generation, and spend more time on interpretation, problem solving, and decision support. Responsibilities Own analysis of the Marketing-to-Revenue funnel from engagement and qualification through pipe"
- },
- {
-  "id": "weworkremotely-8e3e5f44ea",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Data Strategy Operations Manager",
-  "company": "Abnormal",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-27",
-  "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA About the Role As the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intelligent workflows that keep data accurate, enriched, and trusted at scale, so Sales, Marketing, Customer Success, and Finance can give executive leadership reliable metrics. You will decide where AI agents and automation take over repetitive data work and where human judgment still matters, and partner with cross-functional teams to evaluate system changes that affect our data programs. Who you are Data obsessed and just as obsessed with removing manual work, with a habit of automating any process that relies on fixing records by hand Curious about AI and a daily user, with experience shipping workflows with LLMs, agents, or AI-assisted tooling, and able to tell a useful application from a demo Eager to build and shape a program rather than only maintain one, and able to create systems that hold up at global scale Highly analytical, able to see the big picture and spot trends and gaps, then zoom in with pr"
  },
  {
   "id": "weworkremotely-6a0c2a2856",
@@ -1478,20 +1396,6 @@
   "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About the role: Mercury is looking for a Model Risk Manager to help build and operate a practical, risk-based Model Risk Management program as we continue to scale and prepare for life as a regulated bank. Models support an increasingly broad range of decisions across Mercury, including credit underwriting, portfolio management, fraud prevention, BSA/AML, CECL, finance, liquidity, pricing, and operational processes. This role will provide independent review and effective challenge throughout the model lifecycle while helping Mercury apply governance proportionate to the actual risk of each model. This is a hands-on role for someone who can move comfortably between technical analysis, regulatory expectations, and business context. You will conduct model validations, challenge assumptions and limitations, improve our model inventory and monitoring practices, and work closely with teams across Risk Ops, Data, Engineering, Product, Finance, Compliance, and Internal Audit. Showing up as a true collaborator, advisor and partner to the business will be key as we continue to build out this"
  },
  {
-  "id": "weworkremotely-bdf91ff93f",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Cyber Evaluations Engineer",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-26",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-cyber-evaluations-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role We're hiring Cyber Evaluations Engineers to build and run the evaluations that measure cyber-relevant capabilities and safeguard robustness in our models. You'll design new evals, run per-release robustness testing, and dig into data on jailbreaks and prompt bypasses to understand where our safeguards hold up and where they don't. You'll also design many of the probes that detect cyber abuse in production and help shape the overall detection architecture alongside the policy team. Key responsibilities Design and run capability, uplift, and safety evaluations to assess cyber-relevant risk in new models Execute per-release safeguard-robustness testing ahead of major model launches Analyze evaluation results and communicate findings clearly to the team and to"
- },
- {
   "id": "weworkremotely-f28c842b83",
   "source": "weworkremotely",
   "track": "core",
@@ -1504,20 +1408,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote About the team: The Information Security organization advances the overall state of security at Rubrik through critical initiatives and coordination of large security projects. Information Security builds technologies, tools, and processes to better enable teams at Rubrik to develop secure software and protect data and systems with appropriate security controls. Information Security also develops systems to monitor and respond to attacks against our assets, provides awareness education to teams on security best practices for data protection, and ensures data governance and data sharing relationships with third parties in order to securely protect Rubrik information. About the role: We are looking for a Manager, CyberSecurity Risk Management to join our security risk management team and support the delivery of Rubrik's cybersecurity risk management program. Working closely with the team's lead Program Manager, who owns the program, you will help drive day-to-day execution: coordinating cross-functional risk assessments, supporting risk review and acceptance processes, tracking risk remediation to closure, and producing risk reporting that gives leadership a clea"
- },
- {
-  "id": "weworkremotely-9b2385b80b",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Compliance Trust Analyst",
-  "company": "Abnormal",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-26",
-  "url": "https://weworkremotely.com/remote-jobs/abnormal-compliance-trust-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA About the Role Abnormal AI is looking for a Trust Analyst II to join the Compliance Trust team within Abnormal’s Trust organization. The Trust organization is made up of the Compliance Trust and Customer Trust teams. This role sits on the Compliance Trust team, which owns the company’s GRC (Governance, Risk, and Compliance) programs. The Compliance Trust team drives internal and external audit readiness, manages enterprise and third-party risk, and leads governance across information security, AI, and data to deliver a foundation to maintain company's information security, privacy, and AI compliance certifications... This role owns Abnormal's governance and policy program, chairing and running the company's governance committees, including AI Governance, Data Governance, Security Governance, and other governance programs as they are implemented. Additionally this role will hold end-to-end ownership of policy management, from drafting through stakeholder acknowledgment and management of the company’s Policy Center. Governance and policy ownership make up the majority of this role's scope. The remainder of the role will be a key stakeholder in risk manageme"
  },
  {
   "id": "weworkremotely-f1c3538565",
@@ -1590,20 +1480,6 @@
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . Coinbase Credit Risk is hiring a Credit Risk Manager to support our institutional financing and lending business. Reporting to the Director, Credit Risk — Institutional Financing & Funds, you will underwrite fund counterparties and help design and operate the risk frameworks behind cross margin, portfolio margin, exchange lending, and extended settlement products. Our product surface is expanding fast and you will have a direct hand in how it is risk-managed. What you’ll do: Underwrite institutional counterparties, with a focus on hedge funds and asset managers; recom"
  },
  {
-  "id": "weworkremotely-c7e1da0f8d",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Manager, Security",
-  "company": "LaunchDarkly",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-24",
-  "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-manager-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - US West About the Job: We're looking for a senior security leader to run our Product Security team and partner to the Director of Security. In this role, you'll own how Security operates: a program led by risk rather than audit calendars, where engineering teams own their security health and Security informs, guides, and validates, where automation and AI take the first pass on every finding, and where posture is measured and published to executives every quarter. You'll build that model, starting with Product Security and extending across the division. You'll bring a balance of people management, security judgment, and program leadership as you manage a team of security engineers, act as incident manager of record, hold delegated approval for vendor and access decisions, and run the division when the Director is in an audit, a board cycle, or on vacation. You'll work closely with every engineering team to make the secure path the easy one. Responsibilities: Manage the portfolio of your team's work, appropriately managing everyone's time and assigning them to the highest priority work. Help your team and the engineering organization make sense of, and simplif"
- },
- {
   "id": "weworkremotely-2a294bd514",
   "source": "weworkremotely",
   "track": "core",
@@ -1672,20 +1548,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About the role MetaMask is a self-custody wallet that does not hold users’ private keys. Blockchain transactions are generally irreversible, meaning a vulnerability in the product or its software delivery chain can lead directly to financial losses for users. As a result, MetaMask attracts sustained attention from financially motivated attackers and sophisticated supply chain actors. We are looking for a Senior Manager, Application Security to lead application security acros"
- },
- {
-  "id": "weworkremotely-8001ea446c",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Security Technical Program Manager",
-  "company": "BeyondTrust",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/beyondtrust-senior-security-technical-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote Toronto, ON Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. The Role As a Senior Security Technical Program Manager at BeyondTrust, you will use your technical expertise, business acumen and security domain knowledge to manage and streamline critical CISO Office operations and programs. In this role, you will be an advocate for building seamless and metrics-driven operational frameworks. You will be responsible for working collaboratively with CISO Office teams and business stakeholders to identify operational gaps, document requirements and needs, metrics visualization, and execute programs to streamline the way BeyondTrust build and retains customer trust. What You’ll Do Oversee, plan, and manage security initiatives for all security pillars. Serve as the Security TPM f"
  },
  {
   "id": "weworkremotely-246dfad9c4",
@@ -1798,20 +1660,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote, Massachusetts, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams an"
- },
- {
-  "id": "weworkremotely-4c32b2f31b",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Platform Security Engineer",
-  "company": "Discord",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-20",
-  "url": "https://weworkremotely.com/remote-jobs/discord-senior-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote (California, Washington, and Oregon Only) Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. More broadly, Discord is about empowering people to find belonging in all kinds of communities, and those people trust us to keep their communications safe. Our Platform Security Engineering team protects the systems we use to create Discord, making the \"secure way\" the \"easy way.\" We're looking for a Senior Engineer to advance this mission through security expertise, software development, and operational excellence, with a particular focus on identity and access management: who and what can access Discord's systems, how they authenticate, and how access stays scoped to what's actually needed. You'll help identify leveraged opportunities to reduce security risk across Engineering, then design and deliver technical solutions: lovable \"paved paths\" for managi"
  },
  {
   "id": "weworkremotely-8852b5ca07",
