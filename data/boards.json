@@ -1,67 +1,103 @@
 [
  {
-  "id": "himalayas-t-8351555832",
+  "id": "jobgether-dff9e11e",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Contract",
+  "posted": "2026-12-15",
+  "url": "https://jobs.lever.co/jobgether/dff9e11e-86ef-4ed8-9091-3188bf6e3b5f",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing Arts / Music & Audio based in Spain. We are looking for Brazilian specialists with strong expertise in visual arts, architecture and crafts, performing arts, or music and audio to contribute to the development of high-quality training data for AI systems. In this remote freelance role, you will use your professional knowledge to create challenging, expert-level questions and comprehensive answers about Brazilian topics. Your work will help AI systems better understand the country's cultural heritage, artistic practices, and creative industries. You will also provide individually cited facts, supported by reliable sources and clear explanations of their relevance. All content must be original and written in Brazilian Portuguese, with AI tools used only for research support. This flexible, project-based opportunity allows you to contribute your expertise while working independently on your own schedule."
+ },
+ {
+  "id": "jobgether-ed108d31",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Compliance Case Management and Quality Control Virtual Assistant",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-15",
+  "url": "https://jobs.lever.co/jobgether/ed108d31-7200-4ea2-b63d-49791fe714aa",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Compliance Case Management and Quality Control Virtual Assistant based in Spain. We are seeking a detail-oriented and proactive Virtual Assistant to support compliance case management and quality control operations for a property management-focused business. In this part-time remote role, you will oversee housing-code compliance cases from initial intake through documentation, submission, and final approval. You will verify case information, manage work orders, review repair evidence, and ensure all required documentation meets established standards. Working within structured procedures and using multiple digital platforms, you will help maintain accurate records and ensure compliance deadlines are consistently met. You will also identify documentation gaps, escalate potential issues, and coordinate with internal teams to support efficient case resolution. This opportunity is ideal for an organized professional who enjoys process-driven work and takes ownership of accuracy and operational quality."
+ },
+ {
+  "id": "jobgether-116ff32a",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Global Payroll Operations Manager",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-15",
+  "url": "https://jobs.lever.co/jobgether/116ff32a-c136-42ec-99bc-6bdeb1f16111",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Global Payroll Operations Manager based in Spain. Join a fast-growing, international HR technology environment transforming how businesses hire and manage global teams. As Global Payroll Operations Manager, you will have the opportunity to build and lead a new Asia-Pacific (APAC) Payroll Operations team from the ground up. You will play a strategic role in expanding payroll operations across the region, overseeing the payroll workstream for more than 20 new entity launches over the next two years. Working closely with senior payroll leadership, you will shape team structures, establish operational standards, and ensure accurate, compliant, and seamless payroll delivery across multiple countries. You will also manage external payroll partners, drive process improvements, and maintain high service standards for international clients and their employees. This is an exciting opportunity for an experienced regional payroll leader who enjoys building teams, managing complex expansion projects, and driving operational excellence in a remote-first, globally dist"
+ },
+ {
+  "id": "himalayas-rm-devsecops",
   "source": "himalayas",
   "track": "core",
-  "title": "Enterprise Disaster Recovery & Cyber Resilience Specialist",
-  "company": "Journi",
-  "location": "Spain",
+  "title": "Senior Security & Infrastructure Engineer – AWS, Terraform & DevSecOps",
+  "company": "Zazz",
+  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, India, Ireland, Isle of Man, Israel, Italy, Jersey",
   "employment": "Full Time",
-  "posted": "2026-12-14",
-  "url": "https://himalayas.app/companies/journi/jobs/enterprise-disaster-recovery-cyber-resilience-specialist-8351555832?utm_source=api",
+  "posted": "2026-12-15",
+  "url": "https://himalayas.app/companies/zazz/jobs/senior-security-infrastructure-engineer-aws-terraform-devsecops?utm_source=api",
   "compensation": null,
   "tags": [
-   "Disaster-Recovery-Consultant",
-   "Cyber-Resilience-Consultant",
-   "Business-Continuity-Consultant",
-   "Cybersecurity-Consultant"
+   "Security-Engineer",
+   "Infrastructure-Engineer",
+   "DevSecOps-Engineer",
+   "Cloud-Security-Engineer",
+   "AWS-Engineer",
+   "Senior-Cloud-Infrastructure-Security-Engineer",
+   "Infrastructure-Security-Engineer",
+   "Information-Security-Engineer",
+   "Cloud-Infrastructure-Engineer"
   ],
-  "excerpt": "1. Context & Purpose Our company provides enterprise-grade, mission-critical platform solutions (ERS) to the UK retail energy market, processing high-volume, time-sensitive financial transactions, regulatory industry data flows, and operational billing."
+  "excerpt": "This is a remote position. Position Overview We are looking for a Senior Security & Infrastructure Engineer to independently manage AWS infrastructure, security operations, access management, compliance, monitoring, DR, and production support, while also handling DevSecOps responsibilities."
  },
  {
-  "id": "himalayas-cal-sciences",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "AI Trainer (Physical Sciences)",
-  "company": "micro1",
-  "location": "Worldwide",
-  "employment": "Contractor",
-  "posted": "2026-12-14",
-  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+  "id": "workingnomads-go/2100640",
+  "source": "workingnomads",
+  "track": "core",
+  "title": "Infrastructure Security Engineer",
+  "company": "lemon.io",
+  "location": "the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco",
+  "employment": null,
+  "posted": "2026-12-15",
+  "url": "https://www.workingnomads.com/job/go/2100640/",
   "compensation": null,
   "tags": [
-   "Chemistry-AI-Trainer",
-   "AI-Chemistry-Trainer",
-   "Technical-AI-Trainer",
-   "AI-Model-Trainer",
-   "AI-Data-Trainer",
-   "AI-Training"
+   "security engineer",
+   "linux",
+   "gcp",
+   "aws",
+   "english"
   ],
-  "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Computational Physical Scientists with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems."
+  "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. We’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems. Eligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco. Who we’re looking for Infrastructure Security Engineer with: 5+ years of experience in security engineering. 3+ years of experience with Linux. 3+ years of experience with AWS or GCP. Hands-on experience hardening infrastructure and securing production systems. Experience with security scanning, vulnerability remediation, telemetry, and threat detection. Experience with automation and infrastructure-as-code for security. Other requirements: You own complex in"
  },
  {
-  "id": "himalayas--engineering",
-  "source": "himalayas",
+  "id": "nodesk-ffa0e72a35",
+  "source": "nodesk",
   "track": "alt",
-  "title": "AI Trainer (ML Engineering)",
-  "company": "micro1",
-  "location": "Worldwide",
-  "employment": "Contractor",
-  "posted": "2026-12-14",
-  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+  "title": "DSX Delivery Technical Program Manager at NVIDIA",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-15",
+  "url": "https://nodesk.co/remote-jobs/nvidia-dsx-delivery-technical-program-manager/",
   "compensation": null,
-  "tags": [
-   "AI-Model-Trainer",
-   "AI-ML-Training",
-   "Freelance-Engineering-AI-Trainer",
-   "AI-Training-Data-Engineer",
-   "Technical-AI-Trainer",
-   "AI-Data-Trainer",
-   "AI-Language-Model-Trainer",
-   "Data-Science",
-   "AI-Training"
-  ],
-  "excerpt": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems."
+  "tags": [],
+  "excerpt": "NVIDIA’s DSX Delivery team leads every stage of gigawatt-scale AI factory delivery, from site selection through the handover of validated compute capacity. We build AI factories to validate the NVIDIA DSX stack at scale and give our researchers access to the latest DSX infrastructure to develop foundation models. NVIDIA’s model research spans Nemotron, which helps AI agents reason through multistep tasks, and Alpamayo, which helps autonomous vehicles interpret unfamiliar driving situations and explain their decisions. Cosmos world models simulate how physical environments evolve so researchers can train and evaluate robots across a wider range of conditions."
  },
  {
   "id": "weworkremotely-591f07cd37",
@@ -104,6 +140,20 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Security Engineer, Cloud Security Coinbase’s Cloud Security team protects the cloud and compute platforms that power our applications. In this role, you’ll build security controls and help engineering teams design and operate secure systems. You’ll review cloud configurations and architecture, turn security requirements into automated policies, and build guardrails that make Coinbase’s platforms secure by default. Your work will support Coinbase’s mi"
+ },
+ {
+  "id": "gofractional-thly-performance-incentive-opportunities",
+  "source": "gofractional",
+  "track": "alt",
+  "title": "Fractional Chief Operating Officer",
+  "company": "Community Outreach Advocates",
+  "location": "Remote; Indiana, United States, Indiana, US; US",
+  "employment": null,
+  "posted": "2026-12-12",
+  "url": "https://www.gofractional.com/job/community-outreach-advocates-remote-fractional-chief-operating-officer-coo-6-000-monthly-performance-incentive-opportunities",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Build. Lead. Expand. Deliver Results. Community Outreach Advocates (COA) is seeking a high-energy, entrepreneurial healthcare executive to expand our thriving home care operations, growing home health services, and newly licensed DME division. Our primary focus is revenue growth, referral generation, credentialing, and market expansion. We need a proven healthcare leader who can hit the ground running on day one—not someone who simply maintains operations. Compensation $6,000 per month 20 hours per week Performance-based incentives Primarily remote Opportunity for permanent executive placement Key Responsibilities Drive measurable revenue growth and business expansion. Develop and execute an aggressive referral generation and client acquisition strategy. Lead Medicare and Medicaid credentialing, accreditation, provider enrollment, and payer contracting. Build and expand our home health, home care, and DME divisions. Establish strategic healthcare partnerships. Improve billing, reimbursement, and financial performance. Strengthen employee accountability and operational efficiency. Required Experience Proven healthcare executive leadership experience is required. Candidates must demo"
  },
  {
   "id": "jobgether-5ff3ecbb",
@@ -162,18 +212,18 @@
   "excerpt": "Headquarters: Remote - USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a CAP Manager to join our team. This is a Remote US based role [EST Preferred], report"
  },
  {
-  "id": "jobgether-f8d1af54",
-  "source": "jobgether",
+  "id": "gofractional-l-business-systems-sales-operations-lead",
+  "source": "gofractional",
   "track": "alt",
-  "title": "Da Vinci Teacher – IAS History (International AS Level)",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-10",
-  "url": "https://jobs.lever.co/jobgether/f8d1af54-a093-4ff0-9596-c07621d2e69b",
+  "title": "Fractional Business Systems & Sales Operations Lead",
+  "company": "Threadcount Textile & Design",
+  "location": "Remote; Toronto, Ontario, CA; CA",
+  "employment": null,
+  "posted": "2026-12-11",
+  "url": "https://www.gofractional.com/job/threadcount-textile-design-fractional-business-systems-sales-operations-lead",
   "compensation": null,
   "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Da Vinci Teacher – IAS History (International AS Level) based in Spain. Join a global online education environment dedicated to delivering personalized, high-quality learning experiences to ambitious students worldwide. As a Da Vinci Teacher, you will provide one-to-one instruction in Pearson Edexcel International AS Level History to students based in Japan and Russia. You will guide learners through the curriculum, strengthen their historical understanding, and prepare them for the May 2027 examination session. Working remotely, you will have the flexibility to organize your teaching schedule while benefiting from comprehensive educational resources and digital learning tools. This part-time opportunity is ideal for an experienced History educator passionate about academic excellence, individualized instruction, and innovative online education."
+  "excerpt": "We're hiring a Fractional Business Systems & Sales Operations Lead Have you helped a B2B business grow and personally built the workflows that made that growth possible? I'd love to meet you. Fractional contract · Remote or hybrid in Toronto · Hands-on Salesforce experience required What you'll do Understand how the business works. Build on our existing strategy and spend time with the people in Sales, Marketing, Product, Order Desk, Sampling, and Finance. Follow real inquiries, samples, quotes, and orders to see where teams lose time, information, or sales opportunities. Support sales and expansion. Improve rep and agency onboarding, designer inquiry routing, and follow-through from sample to quote to order. Build or improve Klaviyo flows for trade onboarding, sample follow-up, and account reactivation. Help us see which campaigns generate sales opportunities. Build and improve the systems yourself. Our core stack is Salesforce, Shopify, and Asana, with Klaviyo for email marketing. You'll configure workflows and reporting, troubleshoot integrations, and work with our technical partners on changes that need development. AI automation is central to the role. We want someone who can "
  },
  {
   "id": "jobgether-eeae42b4",
@@ -319,14 +369,12 @@
   "track": "alt",
   "title": "Fractional Operations and Administration Lead",
   "company": "Tabiya",
-  "location": "Remote; Remote, United Kingdom, GB; GB",
+  "location": "Remote; Remote - Washington, District of Columbia, USA, GB; GB",
   "employment": null,
   "posted": "2026-12-10",
   "url": "https://www.gofractional.com/job/the-global-development-incubator-fractional-operations-and-administration-lead-tabiya",
   "compensation": null,
-  "tags": [
-   "exclusive"
-  ],
+  "tags": [],
   "excerpt": "About the Role Tabiya is looking for a fractional Operations and Administration Lead to take day-to-day accounting, finance, operations, and administration off the leadership team’s plate as the organization grows. This is a hands-on, generalist role for someone comfortable owning the back office of a small, fast-moving nonprofit organization: building clean systems and keeping the organization compliant and well run. The role starts at a few hours per week and can grow with the organization’s needs. Tabiya’s nonprofit entity is registered in the US, so the person in this role needs a working understanding of US nonprofit compliance, even though the team itself is global. What You’ll Do The mix will flex with the organization’s needs and your level, but the role covers: Finance and accounting Day-to-day bookkeeping and transaction tracking, in coordination with Tabiya’s external accountant or bookkeeper Managing invoices, payments, and expense processing Supporting budgeting, cash-flow tracking, and routine financial reporting Helping prepare for the annual audit and US filings (e.g., Form 990) Operations and systems Maintaining and improving the organization’s tools and shared fil"
  },
  {
@@ -456,76 +504,6 @@
   "excerpt": "Headquarters: Germany (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust"
  },
  {
-  "id": "jobgether-eb118011",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Head of Operations (Agency Environment)",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/eb118011-7481-4def-9f76-53d599e6749b",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Operations (Agency Environment) based in Spain. The Head of Operations will lead and optimize the operational structure of a growing agency, ensuring teams are effectively staffed, workloads are balanced, and business processes run smoothly. Reporting directly to the COO, this senior leadership role will oversee resource allocation, capacity planning, team performance, and operational workflows. You will establish standardized procedures, strengthen accountability, and identify opportunities to improve efficiency across departments. Working closely with department leaders, you will ensure operational priorities align with business objectives and delivery requirements. You will also provide strategic recommendations on staffing, resource management, and organizational performance. This is an opportunity to shape the operational foundation of an agency and support its long-term growth."
- },
- {
-  "id": "jobgether-046ec324",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "HSO International- Senior Program Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/046ec324-6f4d-4d9d-b0e0-d3d38e206185",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a HSO International- Senior Program Manager based in Spain. The Senior Program Manager will lead complex, international transformation programs, overseeing multiple interconnected projects and workstreams from initial planning through successful delivery. The role carries end-to-end accountability for program outcomes, ensuring that strategic objectives translate into measurable business value. You will establish roadmaps, delivery models, and governance frameworks that support effective decision-making, manage dependencies, and maintain momentum toward key milestones. Working closely with senior stakeholders, customers, architects, and delivery teams, you will safeguard solution integrity and customer trust. This position offers the opportunity to influence large-scale Dynamics 365, data, and AI transformations in a multicultural environment, while developing delivery leaders and strengthening organizational practices."
- },
- {
-  "id": "jobgether-436d5343",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Middle AI Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/436d5343-abfd-4a51-aa4c-fb0555345282",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Middle AI Security Engineer based in Spain. We are seeking a skilled AI Security Engineer to strengthen the security of AI-powered products, internal agents, and third-party artificial intelligence tools. In this role, you will help establish secure AI adoption practices while protecting systems throughout the entire machine learning lifecycle. You will combine hands-on security engineering, threat modeling, penetration testing, and Python automation to identify and mitigate emerging AI-related risks. Working closely with Machine Learning, Data Science, Product Engineering, Legal, and Compliance teams, you will develop practical security solutions that support innovation without compromising protection. This opportunity offers the chance to shape AI security standards, build intelligent security automation, and contribute to a fast-paced, international, remote-first technology environment."
- },
- {
-  "id": "jobgether-399d4fca",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Senior Operations Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/399d4fca-7c00-409a-8b1d-3f147b49605d",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Operations Manager based in Spain. We are seeking an experienced Senior Operations Manager to oversee and optimize business operations across People and Finance, Sales and Marketing, and Delivery. Working directly with the CEO of a high-growth, AI-native digital agency, you will build scalable systems, improve processes, and ensure teams have the structure and resources needed to achieve their objectives. You will combine strategic thinking with hands-on execution, managing operational priorities while driving efficiency and accountability. A key part of the role will involve integrating AI tools and automation into everyday workflows to improve productivity and decision-making. This is an exciting opportunity for an adaptable operations leader who thrives in fast-paced environments and enjoys building effective business infrastructure."
- },
- {
-  "id": "jobgether-7f191fc4",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-08",
-  "url": "https://jobs.lever.co/jobgether/7f191fc4-3b01-464a-b430-d08654929d95",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Security Engineer based in Spain. The Senior Security Engineer will strengthen the security and reliability of internal systems through hands-on engineering, technical investigation, and practical security improvements. This role combines advanced software engineering and security expertise with a research-oriented approach to solving complex technical challenges. You will investigate system behavior, evaluate risks, develop and test improvements, and help engineering teams adopt effective security practices. Working across areas such as application security, infrastructure, distributed systems, cloud platforms, and data protection, you will apply your strengths while continuing to develop new expertise. The position offers a collaborative environment where independent thinking, evidence-based decisions, and continuous learning are essential. You will help teams navigate uncertainty, improve security controls, and build systems that are more resilient and trustworthy."
- },
- {
   "id": "weworkremotely-44fbab3ba9",
   "source": "weworkremotely",
   "track": "core",
@@ -624,20 +602,6 @@
    "exclusive"
   ],
   "excerpt": "Role overview As the organization prepares to launch, it is seeking a fractional Chief of Staff to strengthen the founder’s effectiveness, coordinate leadership execution, and help business operations run smoothly. Reporting to the founder, this person will work with the leadership team and external specialists to turn priorities into outcomes and build scalable ways of working. The initial engagement is three months, with the intention of establishing a sustained partnership. The role is US-based and involves collaboration across time zones. Scope Partner with the founder to translate priorities and decisions into action, anticipate needs, and ensure follow-through. Establish and facilitate the leadership team’s operating rhythm, including meetings, strategic planning, and planning cycles. Drive cross-company initiatives, coordinate priorities, and track commitments through to outcomes. Oversee the effective functioning of finance, HR, legal, IT, and other business operations in coordination with fractional executives and specialist providers. Support the founder’s strategic relationships with business leaders and other stakeholders through preparation, communication, and follow-t"
- },
- {
-  "id": "jobgether-b34c875a",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Senior Program Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-07",
-  "url": "https://jobs.lever.co/jobgether/b34c875a-78e3-4bb5-9ef8-39eea68bc993",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Program Manager based in Spain. As a Senior Program Manager, you will lead complex, large-scale digital transformation programs, ensuring that multiple projects and workstreams deliver measurable business outcomes. You will oversee the full program lifecycle, from strategic planning and mobilization to execution, governance, and value realization. Working across international teams, you will establish clear roadmaps, manage dependencies, and guide critical decisions involving scope, timelines, costs, and resources. You will collaborate closely with senior stakeholders, customers, architects, and delivery teams to maintain alignment and protect solution quality. This role combines strategic leadership with delivery oversight in Microsoft Dynamics 365, Data, and AI transformation environments. It offers the opportunity to influence global initiatives while developing high-performing teams and strengthening organizational delivery excellence."
  },
  {
   "id": "weworkremotely-e90eae4d61",
@@ -1149,13 +1113,13 @@
   "track": "alt",
   "title": "Interim ERP Transformation Procurement Lead",
   "company": "Dechra Pharmaceuticals",
-  "location": "Remote; Remote - United Kingdom, GB; GB",
+  "location": "Remote; Massachusetts, United States, Massachusetts, US; US",
   "employment": null,
   "posted": "2026-12-02",
   "url": "https://www.gofractional.com/job/teamtailor-erp-transformation-procurement-lead-dechra",
   "compensation": null,
   "tags": [],
-  "excerpt": "Global Procurement Lead - SAP Transformation Remote, UK | Dechra Pharmaceuticals Please note - this a 12 months fixed term salaried (employed) contract Dechra is embarking on one of the most significant transformation programmes in its history, and we're looking for a highly experienced procurement professional to help shape the future of our global procurement operations. As the Global Procurement Lead SME, you will play a pivotal role within our SAP transformation programme, acting as the voice of Procurement throughout the design, deployment and adoption of a new global operating model. You'll work at the heart of a major business transformation, partnering with Procurement, Supply Chain, Finance, IT, Manufacturing and external implementation partners to deliver standardised, best-in-class processes across our global organisation. This is a unique opportunity for someone who combines deep procurement expertise with a passion for transformation, process improvement and stakeholder engagement. The Opportunity You will lead the definition and optimisation of global procurement processes, helping to create a scalable and efficient framework that supports both direct and indirect pro"
+  "excerpt": "ERP Transformation Procurement Lead Help us drive ERP transformation for the advancement of animal health! Global Procurement Lead - SAP Transformation Remote, UK | Dechra Pharmaceuticals Please note - this a 12 months fixed term salaried (employed) contract Dechra is embarking on one of the most significant transformation programmes in its history, and we're looking for a highly experienced procurement professional to help shape the future of our global procurement operations. As the Global Procurement Lead SME, you will play a pivotal role within our SAP transformation programme, acting as the voice of Procurement throughout the design, deployment and adoption of a new global operating model. You'll work at the heart of a major business transformation, partnering with Procurement, Supply Chain, Finance, IT, Manufacturing and external implementation partners to deliver standardised, best-in-class processes across our global organisation. This is a unique opportunity for someone who combines deep procurement expertise with a passion for transformation, process improvement and stakeholder engagement. The Opportunity You will lead the definition and optimisation of global procurement"
  },
  {
   "id": "gofractional-ce-advisory-payments-and-mobile-12-month",
@@ -1564,20 +1528,6 @@
   "excerpt": "Headquarters: Remote - US About the Job: LaunchDarkly's Governance, Risk, and Compliance team is hiring a Security Analyst III to facilitate the definition, implementation, and operation of security and privacy programs at LaunchDarkly. LaunchDarkly is critical infrastructure. Our security team keeps it safe for the global systems that depend on us and the GRC team demonstrates that to earn the trust of our customers. As a member of the team, you'll drive initiatives to assess and reduce security risks to the company, advise stakeholders, and maintain compliance with the frameworks that we adhere to including ISO 27001, SOC 2 Type II, and FedRAMP. You'll report to the Director of Security and partner closely with stakeholders in Legal, Revenue, and other members of our security team. We expect you to bring a sharp point of view on where AI can take work off the team's plate and make our coverage deeper. Responsibilities: Collaborate with stakeholders to design and operate security controls that comprise the LaunchDarkly GRC program Use technology to automate compliance activities like gathering evidence and verifying controls Operationalize the health and maturity of the program by"
  },
  {
-  "id": "gofractional-atomic-invest-fractional-compliance",
-  "source": "gofractional",
-  "track": "core",
-  "title": "Fractional Compliance Analyst",
-  "company": "Atomic Invest",
-  "location": "Remote; United States, US; US",
-  "employment": null,
-  "posted": "2026-11-23",
-  "url": "https://www.gofractional.com/job/atomic-invest-fractional-compliance",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Fractional Compliance Analyst US | Remote | Fractional/consultant engagement About the role We're looking for a fractional Compliance Analyst to support Atomic's Compliance team on a part-time basis (approximately 15–20 hours per week). You'll handle day-to-day compliance functions including marketing and advertising review, vendor and partner onboarding due diligence, electronic communications surveillance, and employee brokerage account and personal trading monitoring. You'll work closely with the Head of Compliance and the broader Legal and Operations teams to keep our broker-dealer in good standing. Engagement Details Commitment: Flexible, hourly engagement. Ideally approximately 15–20 hours per week, but hours can vary based on business needs and mutual availability. Location: US Structure: Fractional / 1099 contractor engagement. Key Responsibilities Review marketing materials, advertising content, and customer-facing communications for compliance with FINRA rules, SEC regulations, and internal policies before publication. Conduct due diligence on new vendors and partners as part of the onboarding process, ensuring they meet the firm's compliance and risk standards. Perform e"
- },
- {
   "id": "weworkremotely-fb8c199bb6",
   "source": "weworkremotely",
   "track": "alt",
@@ -1646,20 +1596,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creati"
- },
- {
-  "id": "weworkremotely-5acc7aa63f",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Manager Security Engineer, Operations",
-  "company": "Fivetran ",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-20",
-  "url": "https://weworkremotely.com/remote-jobs/fivetran-manager-security-engineer-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote, Massachusetts, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams an"
  },
  {
   "id": "weworkremotely-8852b5ca07",
