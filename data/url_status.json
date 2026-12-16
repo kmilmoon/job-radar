@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T23:55:30+00:00",
+ "checked": "2026-12-16T14:58:37+00:00",
  "items": {
   "jobs/li-4488320305": {
    "status": "unknown",
@@ -56,8 +56,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491568872/"
   },
   "jobs/web-technosylva-infosecmgr-57762519": {
-   "status": "unknown",
-   "reason": "La página carga, pero no está claro si admite candidaturas",
+   "status": "closed",
+   "reason": "La página dice que la oferta está cerrada",
    "http": 200,
    "url": "https://careers.ta.com/companies/technosylva-2/jobs/57762519-information-security-manager-spain-only"
   },
