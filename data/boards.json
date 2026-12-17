@@ -1,5 +1,38 @@
 [
  {
+  "id": "himalayas-t-8084112977",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "Education Evaluator - Domain Expert",
+  "company": "Mercor",
+  "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic",
+  "employment": "Contractor",
+  "posted": "2026-12-17",
+  "url": "https://himalayas.app/companies/mercor/jobs/education-evaluator-domain-expert-8084112977?utm_source=api",
+  "compensation": "USD 80-120",
+  "tags": [
+   "Education-Evaluator",
+   "Education-Consultant",
+   "Curriculum-Specialist",
+   "Instructional-Support-Specialist"
+  ],
+  "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
+ },
+ {
+  "id": "nodesk-fd160afc52",
+  "source": "nodesk",
+  "track": "alt",
+  "title": "Managing Director, Enterprise Transformation Office - Retail and Hospitality at Zip",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-17",
+  "url": "https://nodesk.co/remote-jobs/zip-managing-director-enterprise-transformation-office-retail-and-hospitality/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "About ZipZip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved over $8 billion and processed over $500 billion in spend. Zip’s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups."
+ },
+ {
   "id": "jobgether-9821d160",
   "source": "jobgether",
   "track": "alt",
@@ -14,62 +47,18 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Corporate Governance & Legal Entity Manager based in Spain. Are you an experienced corporate governance professional with a strong background in international legal entity management and regulatory compliance? In this role, you will shape and strengthen global legal governance standards across a complex, multinational organization. You will take ownership of developing and implementing governance frameworks, ensuring consistency, transparency, and legal compliance across multiple jurisdictions. Working closely with senior management, regional governance teams, legal counsel, and business stakeholders, you will drive harmonization initiatives and oversee regulatory implementation. This position offers significant autonomy and the opportunity to influence corporate governance practices at a global level. Join an international Governance, Risk & Compliance team where collaboration, accountability, and continuous improvement are essential."
  },
  {
-  "id": "himalayas-cario-remoto",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Gestor/a de Servicios de Criptografía – Ciberseguridad | Sector Bancario (Remoto",
-  "company": "Fistrek",
-  "location": "Spain",
-  "employment": "Contractor",
+  "id": "weworkremotely-44a97b5055",
+  "source": "weworkremotely",
+  "track": "alt",
+  "title": "SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language",
+  "company": "Syneos Health",
+  "location": "Europe Only",
+  "employment": "Full-Time",
   "posted": "2026-12-16",
-  "url": "https://himalayas.app/companies/fistrek/jobs/gestor-a-de-servicios-de-criptografia-ciberseguridad-sector-bancario-remoto?utm_source=api",
+  "url": "https://weworkremotely.com/remote-jobs/syneos-health-ssu-regulatory-coordinator-contract-management-assistant-italian-czech-or-hungarian-language?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
   "compensation": null,
-  "tags": [
-   "Cybersecurity-Manager",
-   "Crypto-Service-Manager",
-   "Information-Security-Manager",
-   "IT-Service-Manager"
-  ],
-  "excerpt": "Responsabilidades: • Gestionar y supervisar los servicios de criptografía de una entidad bancaria."
- },
- {
-  "id": "himalayas-ity-engineer",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Security Engineer",
-  "company": "EUROPEAN DYNAMICS",
-  "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-  "employment": "Contractor",
-  "posted": "2026-12-16",
-  "url": "https://himalayas.app/companies/european-dynamics/jobs/security-engineer?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Cloud-Security-Engineer",
-   "Identity-And-Access-Management-Engineer",
-   "Application-Security-Engineer",
-   "Security-Engineer"
-  ],
-  "excerpt": "We currently have a vacancy for a Security Engineer fluent in English, to offer his/her services as an expert remotely (within EU)."
- },
- {
-  "id": "himalayas-c-consultant",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Information Security & GRC Consultant",
-  "company": "Baufest",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-16",
-  "url": "https://himalayas.app/companies/baufest/jobs/information-security-grc-consultant?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Information-Security-Compliance-Consultant",
-   "Information-Security-Consultant",
-   "GRC-Consultant",
-   "Cybersecurity-Consultant",
-   "Compliance-Consultant"
-  ],
-  "excerpt": "En Baufest queremos mejorar la vida con tecnología dejando una huella positiva en la sociedad, por lo que estamos buscando un Information Security & GRC Consultantpara que forme parte de nuestro equipo de profesionales."
+  "tags": [],
+  "excerpt": "Headquarters: SRB-Remote SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need. Discover what your 25,000 future colleagues already know: Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area trai"
  },
  {
   "id": "jobgether-dff9e11e",
@@ -132,20 +121,6 @@
    "english"
   ],
   "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. We’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems. Eligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco. Who we’re looking for Infrastructure Security Engineer with: 5+ years of experience in security engineering. 3+ years of experience with Linux. 3+ years of experience with AWS or GCP. Hands-on experience hardening infrastructure and securing production systems. Experience with security scanning, vulnerability remediation, telemetry, and threat detection. Experience with automation and infrastructure-as-code for security. Other requirements: You own complex in"
- },
- {
-  "id": "nodesk-ffa0e72a35",
-  "source": "nodesk",
-  "track": "alt",
-  "title": "DSX Delivery Technical Program Manager at NVIDIA",
-  "company": "",
-  "location": "",
-  "employment": null,
-  "posted": "2026-12-15",
-  "url": "https://nodesk.co/remote-jobs/nvidia-dsx-delivery-technical-program-manager/",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "NVIDIA’s DSX Delivery team leads every stage of gigawatt-scale AI factory delivery, from site selection through the handover of validated compute capacity. We build AI factories to validate the NVIDIA DSX stack at scale and give our researchers access to the latest DSX infrastructure to develop foundation models. NVIDIA’s model research spans Nemotron, which helps AI agents reason through multistep tasks, and Alpamayo, which helps autonomous vehicles interpret unfamiliar driving situations and explain their decisions. Cosmos world models simulate how physical environments evolve so researchers can train and evaluate robots across a wider range of conditions."
  },
  {
   "id": "weworkremotely-591f07cd37",
@@ -424,76 +399,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "About the Role Tabiya is looking for a fractional Operations and Administration Lead to take day-to-day accounting, finance, operations, and administration off the leadership team’s plate as the organization grows. This is a hands-on, generalist role for someone comfortable owning the back office of a small, fast-moving nonprofit organization: building clean systems and keeping the organization compliant and well run. The role starts at a few hours per week and can grow with the organization’s needs. Tabiya’s nonprofit entity is registered in the US, so the person in this role needs a working understanding of US nonprofit compliance, even though the team itself is global. What You’ll Do The mix will flex with the organization’s needs and your level, but the role covers: Finance and accounting Day-to-day bookkeeping and transaction tracking, in coordination with Tabiya’s external accountant or bookkeeper Managing invoices, payments, and expense processing Supporting budgeting, cash-flow tracking, and routine financial reporting Helping prepare for the annual audit and US filings (e.g., Form 990) Operations and systems Maintaining and improving the organization’s tools and shared fil"
- },
- {
-  "id": "jobgether-0983df25",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Delivery Manager (with pharma/life sciences background)",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-09",
-  "url": "https://jobs.lever.co/jobgether/0983df25-ec2e-4e8d-b461-1e31d8ab1574",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Delivery Manager (with pharma/life sciences background) based in Spain. In this role, you will lead the successful delivery of customer personalization initiatives for organizations operating in the pharmaceutical and life sciences sectors. You will oversee project portfolios from initial scoping through execution, ensuring that timelines, budgets, resources and quality expectations are effectively managed. Working closely with clients and internal teams, you will translate business needs into practical technical solutions and coordinated delivery plans. You will also contribute to strategic account development, identify opportunities for process improvement and support commercial initiatives. This is an opportunity to combine project leadership, technical expertise and client engagement in an international, technology-driven environment focused on improving healthcare communications."
- },
- {
-  "id": "jobgether-a9f03215",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Regional Marketing Program Manager, EMEA",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-09",
-  "url": "https://jobs.lever.co/jobgether/a9f03215-28a2-4f96-bce3-90456e4fc191",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Regional Marketing Program Manager, EMEA based in Spain. The Regional Marketing Program Manager will lead the planning and execution of B2B marketing programs and events across Western Europe. This role focuses on increasing brand awareness, strengthening strategic partnerships, and generating qualified sales opportunities through impactful regional marketing initiatives. The successful candidate will manage a diverse portfolio of in-person events, partner roadshows, customer summits, and virtual webinars. They will also develop engaging promotional content, coordinate targeted email campaigns, and ensure consistent communication throughout the customer journey. Working closely with regional sales teams, external partners, and global marketing stakeholders, they will connect marketing activities with measurable business outcomes. This remote opportunity is ideal for an organized and proactive marketing professional with strong communication skills and an interest in technology, mapping, and location intelligence."
- },
- {
-  "id": "jobgether-490fa587",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Security Operations Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-09",
-  "url": "https://jobs.lever.co/jobgether/490fa587-6fc2-42f5-98ee-a7c91d193624",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Security Operations Engineer based in Spain. We are seeking an experienced Security Operations Engineer to strengthen the security of a leading self-custody digital asset platform. In this role, you will identify vulnerabilities, simulate real-world cyberattacks, and proactively protect mobile applications, backend services, APIs, browser extensions, and cloud infrastructure. You will conduct offensive security assessments across traditional technology environments and Web3-specific systems, including wallet security and transaction workflows. Working with engineering and security teams, you will take ownership of vulnerabilities from discovery through remediation and validation. You will also develop security tools, automate testing processes, and translate emerging threat intelligence into practical defenses. This is an opportunity to make a direct impact on protecting digital assets within a fast-growing global Web3 ecosystem."
- },
- {
-  "id": "jobgether-01828530",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Supply Chain Operations Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-09",
-  "url": "https://jobs.lever.co/jobgether/01828530-b702-4bdf-9eca-b9744c1a9c0d",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Supply Chain Operations Manager based in Spain. As a Supply Chain Operations Manager, you will take ownership of end-to-end supply chain operations for a growing international e-commerce business operating across direct-to-consumer and Amazon sales channels. You will oversee demand forecasting, inventory planning, procurement, supplier relationships, quality assurance, and international logistics. Working closely with manufacturers, particularly in China, and fulfillment partners across multiple locations, you will ensure smooth and cost-effective operations. You will play a key role in building scalable operational infrastructure, establishing processes, and implementing standard operating procedures from the ground up. You will also have the opportunity to develop and manage a growing operations support team. This is a hands-on role suited to someone who thrives in a fast-paced environment and enjoys driving operational efficiency and sustainable business growth."
- },
- {
-  "id": "jobgether-7765a98f",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Technical Program Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-09",
-  "url": "https://jobs.lever.co/jobgether/7765a98f-e93a-4a8e-b8cc-3c4011c00a98",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Technical Program Manager based in Spain. We are looking for an experienced Technical Program Manager to bring structure, visibility, and predictability to a growing engineering organization. In this fully remote role, you will oversee a portfolio of approximately 20 engineering projects, turning strategic priorities into clearly scoped and achievable delivery plans. Working closely with the VP of Engineering, five engineering team leads, and stakeholders across Operations, Customer Experience, and Finance, you will coordinate planning, forecasting, releases, and dependencies. You will help teams make reliable commitments, identify risks early, and maintain clear communication with leadership. This role is particularly suited to someone with strong technical understanding, excellent organizational skills, and experience managing projects in regulated or high-stakes environments. You will also contribute to improving delivery practices within an engineering team that actively uses AI coding agents."
  },
  {
   "id": "weworkremotely-5dfdb6851b",
@@ -1147,13 +1052,13 @@
   "track": "core",
   "title": "Interim Head of Compliance Advisory - Payments and Mobile",
   "company": "Monzo",
-  "location": "Remote; London, England, GB; GB",
+  "location": "Remote; England, United Kingdom, England, GB; GB",
   "employment": null,
   "posted": "2026-12-02",
   "url": "https://www.gofractional.com/job/greenhouse-head-of-compliance-advisory-payments-and-mobile-12-month",
   "compensation": "USD 70-75/hour",
   "tags": [],
-  "excerpt": "📍London/Cardiff/UK Remote | 💰 £108,700 to £120,000 + Incentive Awards tied to your performance + benefits | Hear from the team ✨ ⭐Our Risk & Compliance team We’re looking for a pragmatic, collaborative and experienced Head of Compliance Advisory to join our second line of defence (2LoD) Compliance Team as part of our Risk and Compliance Collective. The role is a 12 month fixed term contract providing interim cover for our current Head of Compliance Advisory - Payments and Mobile. This role will lead a team of compliance advisors, overseeing the day-to-day delivery of compliance advice and providing advice directly across Monzo’s Payments Collective (including: Payment Services, Cards, Acquiring, Open Banking, International Transactions, Multi-Currency Accounts, Agentic Payments, Digital Assets and Stablecoin) and Monzo Mobile. The role reports directly to Monzo’s Senior Director of Compliance. This role will partner directly with our Product teams to ensure we fulfil our Consumer Duty requirements, launch products safely and meet our regulatory compliance obligations. This will require significant experience of advising on FCA requirements, deep technical expertise in retail bankin"
+  "excerpt": "⭐Our Risk & Compliance team We’re looking for a pragmatic, collaborative and experienced Head of Compliance Advisory to join our second line of defence (2LoD) Compliance Team as part of our Risk and Compliance Collective. The role is a 12 month fixed term contract providing interim cover for our current Head of Compliance Advisory - Payments and Mobile. This role will lead a team of compliance advisors, overseeing the day-to-day delivery of compliance advice and providing advice directly across Monzo’s Payments Collective (including: Payment Services, Cards, Acquiring, Open Banking, International Transactions, Multi-Currency Accounts, Agentic Payments, Digital Assets and Stablecoin) and Monzo Mobile. The role reports directly to Monzo’s Senior Director of Compliance. This role will partner directly with our Product teams to ensure we fulfil our Consumer Duty requirements, launch products safely and meet our regulatory compliance obligations. This will require significant experience of advising on FCA requirements, deep technical expertise in retail banking and payments landscape and requirements, and the ability to understand, interpret new or unfamiliar regulatory topics. We’re lo"
  },
  {
   "id": "weworkremotely-17f81b6912",
@@ -1408,20 +1313,6 @@
   "excerpt": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. About the role The Chief of Staff to the SVP of Product is the strategic thought partner and proxy to the leader. The role exists to scale the product leadership function: by anchoring on the leveraged people problems most central to the org, by owning the external product narrative end-to-end, and by being on point for strategic bets that need a single accountable owner (ex: AI enablement, special projects). The end goal is a healthy Product org with pillar leads running independently at high"
  },
  {
-  "id": "weworkremotely-b5726bbb58",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Workflow Consultant & Trainer",
-  "company": "Elation Health",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-24",
-  "url": "https://weworkremotely.com/remote-jobs/elation-health-workflow-consultant-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: US- Remote Elation Health is transforming primary care through a cloud-based clinical platform designed to improve both physician and patient quality of life. Our mission is to strengthen the relationship between patients and physicians by creating clinical-first technology that supports value-based care and streamlines clinician workflows. Serving thousands of independent practices, medical groups, and risk-bearing entities across the country, Elation helps providers deliver exceptional care while meeting the operational and financial demands of modern healthcare. We are seeking a highly motivated, bilingual Workflow Consultant & Trainer based in Southern California to lead onboarding, training, and workflow optimization efforts within our most strategic enterprise partner networks. This role is centered on enabling providers and their teams to fully adopt and maximize Elation Health's platform through hands-on training, live and virtual instruction, and ongoing workflow consultation. The ideal candidate brings deep cultural competency and fluency in Korean and English, building lasting trust within the communities we serve. You'll serve as the primary training and w"
- },
- {
   "id": "weworkremotely-db963a6d18",
   "source": "weworkremotely",
   "track": "alt",
@@ -1448,20 +1339,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security The Platform Security team secures Gemini’s infrastructure through service hardening and by developing and supporting a suite of foundational tools. We provide secure-by-default infrastructure, consumable security services, and expert consultation to engineering teams for secure cloud and non-cloud infrastructure. The Role: Staff Platfor"
- },
- {
-  "id": "weworkremotely-0fdc982d7b",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Network Operations Manager, Contracting",
-  "company": "Maven Clinic",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-network-operations-manager-contracting?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: New York, New York, United States; Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best"
  },
  {
   "id": "weworkremotely-fce8ee87c4",
@@ -1604,20 +1481,6 @@
   "excerpt": "Headquarters: Remote - US: Select locations Role Description As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooling that empowers engineers to ship secure products with confidence. We work closely with engineering and product teams throughout the software development lifecycle (SDLC), embedding secure-by-default practices and delivering scalable solutions. Product Security Engineers create impact by implementing security tooling, writing custom security rules, and building frameworks that address broad classes of vulnerabilities. In addition to proactive development, we support teams through threat modeling, documentation, and education to uplift security culture across Dropbox. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Build and maintain security tools, automation, and libraries to enable secure-by-default development across engineering teams. Design and implement custom security rules (e.g., Semgrep, Cod"
  },
  {
-  "id": "weworkremotely-b2fdff023a",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Staff Security Engineer, Product Security",
-  "company": "Flexport",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/flexport-staff-security-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: U.S. Remote About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise across 112 countries a year. The recent global supply chain crisis has put Flexport center stage as we continue to play a pivotal role in how goods move around the world. We are proud to have the support of the best investors in the game who believe in our mission, solutions and people. Ready to tackle global challenges that impact business, society, and the environment? Come join us. What You'll Do Architecture & strategy Define security architecture for Flexport's products and services , and set the patterns and reference implementations that make secure-by-default the path of least resistance. Lead security engineering reviews for the highest-risk product features , and set the bar for what \"good\" looks like in reviews you don't personally run."
- },
- {
   "id": "weworkremotely-c8441d6abb",
   "source": "weworkremotely",
   "track": "core",
@@ -1630,20 +1493,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security In the emerging industry of digital assets, there is nothing more important than trust. The Gemini security team forms the backbone of trust. In fact, Gemini’s very first hires were security specialists and we continue to tackle unique challenges in the crypto space. Our team ensures that our customers, clients, and employees are safe, s"
- },
- {
-  "id": "weworkremotely-7da6255361",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Engineer, Product Security",
-  "company": "Flexport",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/flexport-security-engineer-product-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: U.S. Remote About Flexport: At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise across 112 countries a year. The recent global supply chain crisis has put Flexport center stage as we continue to play a pivotal role in how goods move around the world. We are proud to have the support of the best investors in the game who believe in our mission, solutions and people. Ready to tackle global challenges that impact business, society, and the environment? Come join us. What You'll Do Architecture & strategy Define security architecture for Flexport's products and services , and set the patterns and reference implementations that make secure-by-default the path of least resistance. Lead security engineering reviews for the highest-risk product features , and set the bar for what \"good\" looks like in reviews you don't personally run."
  },
  {
   "id": "weworkremotely-d8b4006944",

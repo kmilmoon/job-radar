@@ -1,5 +1,20 @@
 [
  {
+  "id": "gh-bitpanda-5075931101",
+  "company": "Bitpanda",
+  "ats": "greenhouse",
+  "title": "Specialist, IT Audit",
+  "location": "Vienna, Vienna, Austria",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-17",
+  "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5075931101",
+  "compensation": null,
+  "excerpt": "Who we are We simplify wealth creation. Founded in 2014 in Vienna, Austria by Eric Demuth, Paul Klanschek and Christian Trummer, we’re here to help people trust themselves enough to build their financial freedom — for now and the future. Our user-friendly, trade-everything platform empowers both first-time investors and seasoned experts to invest in the cryptocurrencies, crypto indices, stocks*, precious metals and commodities* they want — with any sized budget, 24/7. Our global team works across different cultures and time zones, bringing our products to more than 7 million customers, making us one of Europe’s safest and most secure platforms that powers modern investing. Headquartered in Austria but operating across Europe, our products are built by fast-moving, talented, “roll-up-your-sleeves-and-make-it-happen” kind of people. It’s these diverse perspectives and innovative minds operating as ONE TEAM that keep Bitpanda at the cutting edge of our industry. So if you’re someone who thinks big, moves fast and wants to make an impact right from day one, then get ready to join our industry-changing team. Let’s go! Your mission is to strengthen and mature our internal IT audit function and team. You will help improve our IT audit methodology and enhance Bitpanda’s overall approach to IT risk, shaping it according to the Bitpanda DNA. You are experienced in performing audits worldwide and with large-scaled Tech companies in either German or English language. You are dedicated to the mission of internal IT audit being an important contributor to the quality and safety of our products. Beside the IT audits, you are heavily involved in the product development process. Your sense for efficiency, focus on the regulatory requirements, and solutions drives and motivates you. You ",
+  "track": "core"
+ },
+ {
   "id": "ashby-moss-4bf6e4e3",
   "company": "Moss",
   "ats": "ashby",
@@ -12,6 +27,141 @@
   "url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
   "compensation": null,
   "excerpt": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions. Our culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 billion valuation, and became one of Europe's fintech unicorns. Join us for what's next. Senior Security Engineer, Detection & Response (f/m/d) Berlin, Hybrid Attackers now run full intrusion campaigns with agentic tooling, chaining vulnerabilities and reaching privileged access within hours. This role owns how Moss detects and responds at that speed: AI agents that investigate every alert, containment that runs in minutes, deception that catches automated attackers, and the guardrails that keep our own agents safe. You also own corporate and SaaS security. You report to the CISO and join a lean team of senior specialists across Product Security, Platform and Cloud Security, GRC and Technical Operations. Our MDR partner handles first-line monitoring around the clock, so you own the outcome rather than staffing a SOC. This is a hands-on individual-contributor role where AI proposes and rules or people act. Your responsibilities - Run and improve the AI agents that triage every alert across EDR, cloud, identity and SaaS, attaching evidence to each verdict and sampling benign closures so quality stays measurable - Define with the CISO which containment actions run automatically, which need one click and which always need a person, and keep the playbooks behind them sharp - Protect our own defensive agents by scoping and logging their access, limiting their blast radius and hardening them against prompt injection, such as fake \"authorised test\" notes planted by attackers - Maintai",
+  "track": "core"
+ },
+ {
+  "id": "ashby-knox-systems-44f9662f",
+  "company": "Knox Systems",
+  "ats": "ashby",
+  "title": "Sr. Product Manager, Agentic Compliance",
+  "location": "United States | Arlington, VA",
+  "remote": false,
+  "workplace": "OnSite",
+  "employment": "FullTime",
+  "posted": "2026-12-16",
+  "url": "https://jobs.ashbyhq.com/knox-systems/44f9662f-e816-4bbd-b59a-6f74c713c942",
+  "compensation": null,
+  "excerpt": "About Knox Knox runs the largest Federal &DoW managed cloud, building and operating secure cloud and AI environments that support the U.S. government’s most critical missions — from national security and public safety to essential public services. Our customers rely on Knox to deploy production systems that meet the highest standards for security, reliability, and compliance. Work at Knox is high-impact and purpose-driven. The problems we solve are high-stakes, the expectations are high, and the results are visible. Speed, rigor, and trust matter here - because the environments we secure cannot fail. Your contributions are visible, your expertise is relied upon, and the impact of your work is immediate and measurable. We operate at federal scale, securing some of the most sensitive government environments in the country - because the systems we build must perform without fail. As a Senior Product Manager at Knox, you will own an in-house workflow management platform that supports our customers through authorization readiness and continuous monitoring. The platform tracks security and compliance posture for every environment within the Knox boundary, leveraging cutting-edge AI alongside deterministic automation and analytics. Reporting to the Chief Operating Officer, you will own the product's rollout, adoption, customer feedback and roadmap. You will partner closely with Customer Success, Compliance, Security Operations, SRE and Engineering teams to turn customer needs and federal program requirements into clear priorities. This role is ideal for experienced product managers with a background in cybersecurity, compliance or GRC products who want hands-on ownership of a platform within a federal cloud environment. KEY RESPONSIBILITIES ● Own customer rollout plans for new",
+  "track": "core"
+ },
+ {
+  "id": "gh-island-4531530009",
+  "company": "Island",
+  "ats": "greenhouse",
+  "title": "Program Manager, Alliances & Advisors",
+  "location": "Dallas",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://job-boards.greenhouse.io/island/jobs/4531530009",
+  "compensation": null,
+  "excerpt": "Island is shaping the future of work - creating an enterprise workspace for both knowledge workers and agents - where access, security, and AI-powered productivity are built in. Our enterprise agentic control plane boosts productivity across devices, browsers, applications, networks, and data while protecting sensitive information, simplifying access, and helping enterprises scale AI safely. Behind all of that is a team of people who care deeply about their craft and want to do the biggest and best work of their careers. At Island, character and drive matter more than your resume. Backed by Coatue Management, Insight Partners, Sequoia Capital, Cyberstarts, and other world-class investors, Island is used by millions of people at some of the planet’s largest enterprises. Come build with us. Together, we’re changing how the world works. 2026 - #28 + ONLY DFW Company on the CNBC Disruptor 50 List 2025 - #1 in LinkedIn's Top Startups of 2025 2025 - #6 in the 2025 Dallas 100™ Entrepreneur Awards 2025 - Forbes Cloud 100 About the Role Island sells with the world's three largest cloud providers and through a network of senior security leaders who advise us. You will build and run the programs behind both. Island is listed on the AWS, Microsoft Azure and Google Cloud marketplaces, where customers buy through private offers, directly or through their reseller, and draw down their committed cloud spend. We co-sell with all three clouds from first referral to closed deal. You will register pipeline with each cloud, connect Island account executives with cloud sellers, and run the marketplace operations that turn those relationships into revenue. You will also run operations for the Island Advisor program. Our advisors are current and former CISOs and security executives who introdu",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5328644007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Operations Program Manager",
+  "location": "Waltham, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328644007?gh_jid=5328644007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB The Operations Program Manager will support the Optics Production Leadership Team and play a critical role in scaling and sustaining production of precision optical assemblies for advanced defense systems. This role owns the execution rhythm across the internal and external value stream — driving tasking, coordination, and accountability to ensure production plans translate into delivered hardware. You will work closely with engineering, supply chain, quality, and production teams, both internally and with manufacturing partners, to keep complex optical production programs on track. The ideal candidate brings strong project management discipline, a working knowledge of optical supply chains and production, and the relentless follow-through needed to drive outcomes across multiple workstreams simultaneously. WHAT YOU'LL DO Drive Accountability: Drive initiatives across the optical production value stream which are aligned with our production and growth objectives to enhance production efficiency, scalability, and cost effectiveness. Assign tasks, ",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5329360007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Talent Acquisition Recruiter Enablement, Program Manager",
+  "location": "Washington, District of Columbia, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329360007?gh_jid=5329360007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Role As a Senior Program Manager on our TA Enablement team, you are the person who makes hyperscale top tier recruiting possible. We hired more than 7,000 people in the last twelve months and are on track to scale further. That pace is only sustainable if our recruiters have the training, systems, and quality guardrails to make great decisions quickly. Your mission is to build and operate the enablement infrastructure that turns a growing team of recruiters into a repeatable hiring engine. You will design the training programs that close capability gaps, partner closely with the systems team to configure in Greenhouse, internal systems and Workday that makes enablement scale, and the quality control mechanisms that audit against the standards enablement sets. This is a uniquely cross-functional role: you have to be an operator who understands the recruiter's job, a systems thinker who understand deeply a recruiter’s role and interface with Greenhouse and Workday, and a program manager who can translate audit findings into training, tooling, and proce",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5329010007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Talent Acquisition Recruiter Enablement, Program Manager",
+  "location": "Costa Mesa, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329010007?gh_jid=5329010007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Role As a Senior Program Manager on our TA Enablement team, you are the person who makes hyperscale top tier recruiting possible. We hired more than 7,000 people in the last twelve months and are on track to scale further. That pace is only sustainable if our recruiters have the training, systems, and quality guardrails to make great decisions quickly. Your mission is to build and operate the enablement infrastructure that turns a growing team of recruiters into a repeatable hiring engine. You will design the training programs that close capability gaps, partner closely with the systems team to configure in Greenhouse, internal systems and Workday that makes enablement scale, and the quality control mechanisms that audit against the standards enablement sets. This is a uniquely cross-functional role: you have to be an operator who understands the recruiter's job, a systems thinker who understand deeply a recruiter’s role and interface with Greenhouse and Workday, and a program manager who can translate audit findings into training, tooling, and proce",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5329366007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Talent Acquisition Recruiter Enablement, Program Manager",
+  "location": "Seattle, Washington, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329366007?gh_jid=5329366007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Role As a Senior Program Manager on our TA Enablement team, you are the person who makes hyperscale top tier recruiting possible. We hired more than 7,000 people in the last twelve months and are on track to scale further. That pace is only sustainable if our recruiters have the training, systems, and quality guardrails to make great decisions quickly. Your mission is to build and operate the enablement infrastructure that turns a growing team of recruiters into a repeatable hiring engine. You will design the training programs that close capability gaps, partner closely with the systems team to configure in Greenhouse, internal systems and Workday that makes enablement scale, and the quality control mechanisms that audit against the standards enablement sets. This is a uniquely cross-functional role: you have to be an operator who understands the recruiter's job, a systems thinker who understand deeply a recruiter’s role and interface with Greenhouse and Workday, and a program manager who can translate audit findings into training, tooling, and proce",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5329356007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Talent Acquisition Recruiter Enablement, Program Manager",
+  "location": "Boston, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329356007?gh_jid=5329356007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Role As a Senior Program Manager on our TA Enablement team, you are the person who makes hyperscale top tier recruiting possible. We hired more than 7,000 people in the last twelve months and are on track to scale further. That pace is only sustainable if our recruiters have the training, systems, and quality guardrails to make great decisions quickly. Your mission is to build and operate the enablement infrastructure that turns a growing team of recruiters into a repeatable hiring engine. You will design the training programs that close capability gaps, partner closely with the systems team to configure in Greenhouse, internal systems and Workday that makes enablement scale, and the quality control mechanisms that audit against the standards enablement sets. This is a uniquely cross-functional role: you have to be an operator who understands the recruiter's job, a systems thinker who understand deeply a recruiter’s role and interface with Greenhouse and Workday, and a program manager who can translate audit findings into training, tooling, and proce",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5319306007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Technical Program Manager, Commercial Counter-UAS Compliance",
+  "location": "Irvine, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319306007?gh_jid=5319306007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril's Air Defense team develops, integrates, and fields autonomous systems that find, track, and defeat threats in the sky while keeping operators in control of engagement decisions. The team brings together Roadrunner, Sentry, Anvil, Pulsar, and Wisp with existing and third-party sensors and effectors through Lattice, creating a software-enabled family of systems for the modern battlespace. As control of the air becomes more contested, these networked capabilities give warfighters the awareness and response options needed to protect forces against rapidly evolving UAS threats. ABOUT THE JOB Anduril's air defense systems are moving beyond military installations and into commercial and critical infrastructure sites, where private operators in energy, logistics, transportation, and other sectors need to detect and track drones over their property. Commercial customers contract on their own paper, and that paper carries obligations a defense program rarely sees in one place: enterprise vendor security policies, data protection and data handling",
+  "track": "core"
+ },
+ {
+  "id": "gh-clutch-6296686004",
+  "company": "Clutch",
+  "ats": "greenhouse",
+  "title": "Senior Security Engineer",
+  "location": "Toronto",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-12-16",
+  "url": "https://job-boards.greenhouse.io/clutch/jobs/6296686004",
+  "compensation": null,
+  "excerpt": "Senior Data Scientist, Financial Services About Clutch: Clutch is Canada's largest online used car retailer, delivering a seamless, hassle-free car-buying experience to drivers everywhere. Customers can browse hundreds of cars from the comfort of their home, get the right one delivered to their door, and enjoy peace of mind with our 10-Day Money-Back Guarantee… and that's just the beginning. Named one of Canada's top growing Companies two years in a row and also awarded a spot on LinkedIn's Top Canadian Startups list, we're looking to add curious, hard-working, and driven individuals to our growing team. Headquartered in Toronto, Clutch was founded in 2017. Clutch is backed by a number of world-class investors, including Canaan, BrandProject, Real Ventures, D1 Capital, and Upper90. To learn more, visit clutch.ca . About the role: For most of our customers, buying a car is also one of the biggest financial decisions they'll make. That's why we built Clutch's financial services offering, and we're hiring a Senior Data Scientist to help shape what it becomes. Your mission is to bring a financing-first lens to the entire buyer journey. That means helping customers understand what they can afford earlier, feel confident in their choices, and move from browsing to buying with fewer surprises. This role starts analysis-heavy. Your first priority will be building a deep understanding of how customers engage with financing today: where they start, where they get stuck, and what helps them move forward. From there, you'll build the models, tools, and experiments that shape how customers experience financing at Clutch, from pre-qualification through purchase. This is a rare chance to join early and help define how one of Canada's fastest-growing auto retailers approaches financing",
   "track": "core"
  },
  {
@@ -169,7 +319,7 @@
   "company": "GitLab",
   "ats": "greenhouse",
   "title": "Counsel, Senior Compliance Specialist ",
-  "location": "Remote",
+  "location": "Remote, Netherlands",
   "remote": null,
   "workplace": null,
   "employment": null,
@@ -274,14 +424,14 @@
   "company": "Skydio",
   "ats": "ashby",
   "title": "Senior Manager, Growth Marketing (National Security)",
-  "location": "US Remote",
+  "location": "San Mateo, California, United States",
   "remote": true,
-  "workplace": "Remote",
+  "workplace": "Hybrid",
   "employment": "FullTime",
   "posted": "2026-12-14",
   "url": "https://jobs.ashbyhq.com/skydio/c87e65cb-144a-4a12-b911-352c772fba5f",
   "compensation": null,
-  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. About the role: Skydio is seeking a Growth Marketing leader to help make Skydio known, trusted, and chosen in national security, strengthening our position as the class-leading ISR platform and growing demand for dock-based operations across security and infrastructure missions in the U.S. and allied nations. You will own the national security growth plan, from audience strategy to pipeline, in partnership with our National Security Industry Marketing lead and with Sales, Communications, and Government Affairs. This is an individual contributor role, but it is highly influential in setting and executing Skydio’s go-to-market strategy in national security. How you’ll make an impact: - Own the national security growth marketing plan and program budget, built with Industry Marketing, with quarterly pipeline goals you measure and exceed - Map the buying teams and journey across the Department of War (DoW), the military services, the Department of Homeland Security (DHS), and allied ministries of defense, and with Industry Marketing, tailor the message and channel for each stakeholder at every stage, from Congress and ",
+  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. About the role: Skydio is seeking a Growth Marketing leader to help make Skydio known, trusted, and chosen in national security, strengthening our position as the class-leading ISR platform and growing demand for dock-based operations across security and infrastructure missions in the U.S. and allied nations. You will own the national security growth plan, from audience strategy to pipeline, in partnership with our National Security Industry Marketing lead and with Sales, Communications, and Government Affairs. This is an individual contributor role, but it is highly influential in setting and executing Skydio’s go-to-market strategy in national security. Location: This is a hybrid role out of our San Mateo office (3 days/week in office). However, we will also consider remote candidates based in the US for this position. How you’ll make an impact: - Own the national security growth marketing plan and program budget, built with Industry Marketing, with quarterly pipeline goals you measure and exceed - Map the buying teams and journey across the Department of War (DoW), the military services, the Department of Homel",
   "track": "core"
  },
  {
@@ -1080,21 +1230,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5312154007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "International Logistics and Customs Compliance Manager",
-  "location": "Remote",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-12-02",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312154007?gh_jid=5312154007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. International Logistics and Customs Compliance Manager About the Role We are seeking an International Logistics and Customs Compliance Manager to own the end-to-end movement and customs compliance of Anduril Voyager hardware shipments, with the flexibility to support Anduril Connected Warfare Division logistics as needs arise. This role is the connective tissue between our Ireland Logistics Team, FedEx and other carriers, Contracting Officers, and U.S. and EU Customs authorities, ensuring that specialized, often export-controlled hardware moves across borders accurately, on time, and in full compliance with applicable trade regulations. You will be hands-on with the mechanics of customs entries and transportation systems while also building the playbooks and processes that let the logistics function scale as program volume grows. Reporting Structure Reports to the Voyager S r. Project Manager, with a dotted-line relat io nship with the Logistics Manager – Inbound . Works day-to-day alongside the Ireland Logistics Team and partners closely with Contracting Offi",
-  "track": "core"
- },
- {
   "id": "gh-guidepointsecurity-6278189004",
   "company": "GuidePoint Security",
   "ats": "greenhouse",
@@ -1530,6 +1665,21 @@
   "track": "core"
  },
  {
+  "id": "gh-exeinspa-5043704101",
+  "company": "Exein",
+  "ats": "greenhouse",
+  "title": "Senior Product Manager - Cybersecurity",
+  "location": "EMEA",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-20",
+  "url": "https://job-boards.eu.greenhouse.io/exeinspa/jobs/5043704101",
+  "compensation": null,
+  "excerpt": "About us The physical and digital worlds are merging. Vehicles, medical devices, industrial systems, critical infrastructure: security hasn't kept pace. AI is accelerating everything, from the capabilities of the systems we depend on to the sophistication of the threats targeting them. A software vulnerability can now have physical consequences. A physical breach can compromise entire digital ecosystems. Billions of devices operate with little to no protection, and traditional approaches can't keep up. Not at this scale, not at this speed, and not across this diversity of systems. Exein exists to solve this. We build the security layer for a world where physical and digital threats are no longer separate problems, from runtime protection on embedded devices to cloud-native platforms that analyze, protect, and prove compliance across entire device fleets. We're not patching the old model. We're building security from the core out. The role We're looking for an exceptional Senior Product Manager to lead 1-2 key product verticals within the Exein platform, covering our core products — Analyzer and Runtime — and setting new benchmarks in physical AI security. This is a high-ownership role for someone who has already built and scaled products within a cybersecurity scale-up in Europe or elsewhere. We are specifically looking with someone with a demonstrated founder mentality, for example ex founders, early product hires, or a first/sole Product Manager who has operated in a fast-growing cybersecurity company and knows what it takes to turn complex technical challenges into successful products. This role requires a business innovation mindset applied to a highly technical context. You will drive a dedicated product vertical end-to-end, with accountability for its strategic di",
+  "track": "core"
+ },
+ {
   "id": "gh-exeinspa-5043074101",
   "company": "Exein",
   "ats": "greenhouse",
@@ -1571,7 +1721,7 @@
   "posted": "2026-11-20",
   "url": "https://jobs.ashbyhq.com/sentilink/1259909b-5c6a-4533-8e43-38d89a950e66",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -1586,7 +1736,7 @@
   "posted": "2026-11-20",
   "url": "https://jobs.ashbyhq.com/sentilink/b3ad3110-4217-478a-8763-efd40869c4e6",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -1601,7 +1751,7 @@
   "posted": "2026-11-20",
   "url": "https://jobs.ashbyhq.com/sentilink/99060cec-96a4-49aa-8d51-099e2ca8bb5f",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -1616,7 +1766,7 @@
   "posted": "2026-11-20",
   "url": "https://jobs.ashbyhq.com/sentilink/d409a012-5647-4686-9c71-30739b0b1906",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -1864,14 +2014,14 @@
   "company": "Skydio",
   "ats": "ashby",
   "title": "Senior Manager, Industry Marketing (National Security)",
-  "location": "US Remote",
+  "location": "San Mateo, California, United States",
   "remote": true,
-  "workplace": "Remote",
+  "workplace": "Hybrid",
   "employment": "FullTime",
   "posted": "2026-11-18",
   "url": "https://jobs.ashbyhq.com/skydio/c04084e5-b77f-405f-8f3b-f35d4a042de0",
   "compensation": null,
-  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. Our National Security Vision: Our vision for national security customers rests on two tenets: help build the domestic industrial might to deter conflict and win a robotic war of attrition if necessary; and apply the best of our dual-use technology foundation to equip our soldiers with world-leading capability. About the Role: We are hiring an Industry Marketing leader for our National Security business. This person is accountable within Marketing for making Skydio known, trusted, and chosen with the Department of War (DoW), key civilian agencies and our military allies around the world. You will own marketing strategy, messaging, product launches, and go-to-market enablement for the global national security business. This role is based on our headquarters at San Mateo and has high visibility with the executive leadership team Location: This role will be based out of our San Mateo HQ or remotely from the Washington DC area How you’ll make an impact: - Own the national security marketing strategy, plan, and messaging. - Work closely with Marketing partners to lead an integrated program across brand, product marketin",
+  "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. Our National Security Vision: Our vision for national security customers rests on two tenets: help build the domestic industrial might to deter conflict and win a robotic war of attrition if necessary; and apply the best of our dual-use technology foundation to equip our soldiers with world-leading capability. About the Role: We are hiring an Industry Marketing leader for our National Security business. This person is accountable within Marketing for making Skydio known, trusted, and chosen with the Department of War (DoW), key civilian agencies and our military allies around the world. You will own marketing strategy, messaging, product launches, and go-to-market enablement for the global national security business. This role is based on our headquarters at San Mateo and has high visibility with the executive leadership team Location: This is a hybrid role (3 days/week in office) based out of our San Mateo HQ or alternatively can be based remotely from the Washington DC area How you’ll make an impact: - Own the national security marketing strategy, plan, and messaging. - Work closely with Marketing partners to le",
   "track": "core"
  },
  {
@@ -2040,16 +2190,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5296309007",
+  "id": "gh-andurilindustries-5298282007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Vulnerability Security Engineer",
-  "location": "Costa Mesa, California, United States",
+  "location": "Remote",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
   "track": "core"
@@ -2070,16 +2220,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5298282007",
+  "id": "gh-andurilindustries-5296309007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Vulnerability Security Engineer",
-  "location": "Remote",
+  "location": "Costa Mesa, California, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-17",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298282007?gh_jid=5298282007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296309007?gh_jid=5296309007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB You will own the intake, technical validation, coordination, and closure of externally reported vulnerabilities. You will validate and if needed, work directly with researchers and identify the engineering, product, infrastructure, or operations teams affected by each finding, then provide those teams with the evidence and context needed to resolve it. You will also assist senior offensive security engineers throughout offensive security engagements; from scoping and target research through execution, reporting, remediation guidance, and retesting. As your technical breadth and judgment grow, you will independently own bounded portions of engagements in your demonstrated areas of strength. This role is designed as a development path to Senior Offensive Security Engineer. It is not a vulnerability management ticket routing position or a reduced scope web testing role. You will be expected to validate attack paths, build practical prototypes and tooling, communicate with technical credibility, and steadily expand into unfamiliar target classes. WHA",
   "track": "core"
@@ -2126,7 +2276,7 @@
   "posted": "2026-11-16",
   "url": "https://jobs.ashbyhq.com/sentilink/06efc456-e3e6-493c-a3b0-16d4feefc34d",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -2475,16 +2625,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5283017007",
+  "id": "gh-andurilindustries-5295095007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Senior Software Security Engineer",
-  "location": "Costa Mesa, California, United States",
+  "location": "Washington, District of Columbia, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283017007?gh_jid=5283017007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295095007?gh_jid=5295095007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
   "track": "core"
@@ -2505,16 +2655,16 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5295095007",
+  "id": "gh-andurilindustries-5283017007",
   "company": "Anduril",
   "ats": "greenhouse",
   "title": "Senior Software Security Engineer",
-  "location": "Washington, District of Columbia, United States",
+  "location": "Costa Mesa, California, United States",
   "remote": null,
   "workplace": null,
   "employment": null,
   "posted": "2026-11-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295095007?gh_jid=5295095007",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283017007?gh_jid=5283017007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB Anduril's Information Security team is looking for a software security engineer to focus on building visibility across Anduril to protect the infrastructure around our advanced defense technology products. This is a role will be responsible for being the technical lead of a security development team focused on building the Anduril Security Data Lake, enabling our partner teams to identify and eradicate threats. WHAT YOU'LL DO Architect and implement log aggregation pipelines for Anduril infrastructure and applications Lead the development and maintenance of a security data lake for centralized security data management Design and implement ELT processes for security data ingestion, transformation, and storage Collaborate with teams to establish best practices for data usage (e.g., search functionality) REQUIRED QUALIFICATIONS Proven track record with developing and implementing data lake architectures and best practices for security data management Experience with tools and processes for large-scale data environments (Spark, DuckDB, etc) Experienc",
   "track": "core"
@@ -2906,7 +3056,7 @@
   "posted": "2026-11-06",
   "url": "https://jobs.ashbyhq.com/sentilink/2106637d-2635-48b1-9c10-427b2d22eed7",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -2967,6 +3117,21 @@
   "url": "https://jobs.ashbyhq.com/clickup/f919c7fa-88b9-4c7d-9990-153cd26e014f",
   "compensation": "$160K – $210K",
   "excerpt": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀 Security at ClickUp Security at ClickUp is engineering-focused. We partner with teams across the company to protect our platform, our internal systems and our customers through secure design, defensive controls, detection and response. We build tooling and automation, including AI-powered workflows, to turn what we learn into lasting improvements. About the team Infrastructure Security at ClickUp secures the cloud, compute, network and access layers underneath ClickUp: a multi-account AWS organization, a large Kubernetes fleet, infrastructure managed as code and the identity systems engineers use to reach production. We are a small team that works agentic first, using AI agents we build and maintain ourselves to multiply what a team our size can cover. You will support this mission by thinking like a developer, breaking down a problem that we face, testing a method to approach it with automation, and implementing solutions that yield compounding value. Your skills to uncover threat indicators will be the foundation of this work. The role - Architecture, proposals and reviews. Act as an initial reviewer on infrastructure proposals and designs from engineering and non-engineering teams such as business systems and go-to-market. Write our own security proposals and review the changes that follow. Translate security requirements and agent findings into clear guidance for less-technical partners, and bring their",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5287701007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Information System Security Engineer",
+  "location": "Huntsville, Alabama, United States; Irvine, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-11-06",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5287701007?gh_jid=5287701007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Air Defense team builds robots that find other robots and knock them out of the sky. At a time when air superiority can no longer be taken for granted, the Air Defense team provides mission critical capabilities to warfighters. From detection to tracking, identification, deterrence, and defeat, our family of networked sensors and effectors enables our customers to rapidly close the kill chain against a broad range of UAS threats. Working across product, engineering, business development, logistics, operations, and mission success, the Air Defense team develops, tests, deploys, and sustains the Anduril Air Defense Family of Systems in challenging operational environments worldwide. ABOUT THE JOB Anduril's Air Defense division is seeking a Information System Security Engineer to own the cyber compliance posture of our command and control (C2) software systems. This role sits at the intersection of mission-critical software delivery and government cybersecurity accreditation — you will be responsible for building and maintaining the full cybers",
   "track": "core"
  },
  {
@@ -3720,21 +3885,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-andurilindustries-5270947007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Program Manager, Maritime",
-  "location": "Quincy, Massachusetts, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-21",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270947007?gh_jid=5270947007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
-  "track": "alt"
- },
- {
   "id": "gh-andurilindustries-5269746007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -3745,6 +3895,21 @@
   "employment": null,
   "posted": "2026-10-21",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269746007?gh_jid=5269746007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
+  "track": "alt"
+ },
+ {
+  "id": "gh-andurilindustries-5270947007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Program Manager, Maritime",
+  "location": "Quincy, Massachusetts, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-10-21",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270947007?gh_jid=5270947007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Copperhead team is responsible for the product development of high speed small diameter undersea autunomous vehicles to support across critical commercial and defense mission sets. You'll operate in a fast-paced environment where small empowered teams move with urgency to deliver cutting-edge maritime capabilities from concept to deployment in months, not years. We bias toward action, embrace ambiguity, and expect technical program managers to drive execution with minimal bureaucracy — because the mission and the warfighter can't wait. ABOUT THE JOB We are looking for a motivated Program Manager that is inspired to work within an energetic, creative, and innovative team that is passionate about subsea robotics and exploring the open ocean. We work in a highly dynamic environment where collaboration and complex idea sharing are a way of life. Our next Program Manager will be owning a high profile Copperhead product out of Quincy, MA. WHAT YOU'LL DO Oversee a major program and associated development activities within Anduril’s Copperhead produ",
   "track": "alt"
@@ -3783,7 +3948,7 @@
   "id": "ashby-sardine-e4e52261",
   "company": "Sardine",
   "ats": "ashby",
-  "title": "Senior Application Security Engineer",
+  "title": "Application Security Engineer",
   "location": "United States",
   "remote": true,
   "workplace": "Remote",
@@ -4125,21 +4290,6 @@
   "track": "alt"
  },
  {
-  "id": "gh-andurilindustries-5261480007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Senior Offensive Security Engineer",
-  "location": "Washington, District of Columbia, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-10-08",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261480007?gh_jid=5261480007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a Senior Offensive Security Engineer to grow Anduril's offensive security practice. The ideal candidate has documented background in offensive security. They will be able to conduct complex security architecture reviews, understand modern threats and exploits against hardware, software, people, and work hand in hand with engineering teams to build resiliency into Anduril. ABOUT THE JOB You will execute offensive security engagements across all of Anduril, including hardware, firmware, software, cloud infrastructure, web applications, internal and external networks, and physical security, to name a few. Your scope covers every frontier of offensive tradecraft: social engineering your way into a hardened facility one week, discovering zero days in satellite radio modules the next, prototyping an autonomous red team AI agent, or working out of a confidential test range to break a flight critical weapons system. The work moves fast and wide. You will routinely own engagements end-to-end across the entire chain. This is a breadth role b",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5243855007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -4150,6 +4300,21 @@
   "employment": null,
   "posted": "2026-10-08",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243855007?gh_jid=5243855007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a Senior Offensive Security Engineer to grow Anduril's offensive security practice. The ideal candidate has documented background in offensive security. They will be able to conduct complex security architecture reviews, understand modern threats and exploits against hardware, software, people, and work hand in hand with engineering teams to build resiliency into Anduril. ABOUT THE JOB You will execute offensive security engagements across all of Anduril, including hardware, firmware, software, cloud infrastructure, web applications, internal and external networks, and physical security, to name a few. Your scope covers every frontier of offensive tradecraft: social engineering your way into a hardened facility one week, discovering zero days in satellite radio modules the next, prototyping an autonomous red team AI agent, or working out of a confidential test range to break a flight critical weapons system. The work moves fast and wide. You will routinely own engagements end-to-end across the entire chain. This is a breadth role b",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5261480007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Senior Offensive Security Engineer",
+  "location": "Washington, District of Columbia, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-10-08",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261480007?gh_jid=5261480007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a Senior Offensive Security Engineer to grow Anduril's offensive security practice. The ideal candidate has documented background in offensive security. They will be able to conduct complex security architecture reviews, understand modern threats and exploits against hardware, software, people, and work hand in hand with engineering teams to build resiliency into Anduril. ABOUT THE JOB You will execute offensive security engagements across all of Anduril, including hardware, firmware, software, cloud infrastructure, web applications, internal and external networks, and physical security, to name a few. Your scope covers every frontier of offensive tradecraft: social engineering your way into a hardened facility one week, discovering zero days in satellite radio modules the next, prototyping an autonomous red team AI agent, or working out of a confidential test range to break a flight critical weapons system. The work moves fast and wide. You will routinely own engagements end-to-end across the entire chain. This is a breadth role b",
   "track": "core"
@@ -4935,19 +5100,19 @@
   "track": "core"
  },
  {
-  "id": "ashby-legora-e28fdcde",
+  "id": "ashby-legora-b14309ad",
   "company": "Legora",
   "ats": "ashby",
-  "title": "Customer Trust Specialist",
-  "location": "San Francisco",
+  "title": "Senior Program Manager, Digital Events & Webinars",
+  "location": "New York City",
   "remote": false,
   "workplace": "OnSite",
   "employment": "FullTime",
   "posted": "2026-09-15",
-  "url": "https://jobs.ashbyhq.com/legora/e28fdcde-40c3-44f6-87f3-ccbd8d0a2740",
-  "compensation": "$151.3K – $204.7K • Offers Equity",
-  "excerpt": "ABOUT US Legora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar. Our AI-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision. By analysing thousands of documents in minutes and powering end-to-end workflows, we cut through complexity, teams can focus on what matters: judgment, strategy, and outcomes. 2,100+ customers across 80+ countries trust us, including Cleary Gottlieb, Goodwin, Linklaters, White & Case, Dentons, and Barclays. We’ve scaled to $200M+ in ARR, with teams across Europe, North America and APAC, and continue to expand through acquisitions including Qura, Walter AI, Graceview, Cadastral, and Wexler. We partner with world-class performers: including Aaron Judge and the New York Yankees, Ludvig Åberg (and his caddie), and campaigns featuring Jude Law. Joining Legora means three things. - We lean in: ownership over titles, outcomes over intentions. - We fight for excellence: high standards, direct, ego-free feedback. - We grow together: as a team and with our customers. Mission before ego. Everyone contributes. No one coasts. If you’re driven by impact, pace, and raising the bar. This is the place. The Role Customer Trust is how Legora earns and keeps the confidence of the world's most demanding legal teams in how we handle their data, and how our AI handles it. We are the front line for customer security, privacy, and compliance scrutiny: the team that answers the hard questions buyers, CISOs, and procurement teams ask. We own the security questionnaires (including their AI sections), the trust portal, the audit and evidence requests, and the",
-  "track": "core"
+  "url": "https://jobs.ashbyhq.com/legora/b14309ad-8473-4c44-b619-bb18ac44ecfc",
+  "compensation": "$159K – $188K • Offers Equity",
+  "excerpt": "ABOUT US Legora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar. Our AI-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision. By analysing thousands of documents in minutes and powering end-to-end workflows, we cut through complexity, teams can focus on what matters: judgment, strategy, and outcomes. 2,100+ customers across 80+ countries trust us, including Cleary Gottlieb, Goodwin, Linklaters, White & Case, Dentons, and Barclays. We’ve scaled to $200M+ in ARR, with teams across Europe, North America and APAC, and continue to expand through acquisitions including Qura, Walter AI, Graceview, Cadastral, and Wexler. We partner with world-class performers: including Aaron Judge and the New York Yankees, Ludvig Åberg (and his caddie), and campaigns featuring Jude Law. Joining Legora means three things. - We lean in: ownership over titles, outcomes over intentions. - We fight for excellence: high standards, direct, ego-free feedback. - We grow together: as a team and with our customers. Mission before ego. Everyone contributes. No one coasts. If you’re driven by impact, pace, and raising the bar. This is the place. THE ROLE We are looking for a Senior Content Programs Manager to own Legora's live and digital shows globally. You will turn a scattered calendar of one-off sessions into recurring series, seasonal programs and digital moments people tune into on purpose, the way listeners follow a good radio show or podcast. Half of this role is production: running the show, the audio and video, guest prep, rehearsal and post-production. The other half is programmi",
+  "track": "alt"
  },
  {
   "id": "ashby-kong-a9282dc2",
@@ -5265,21 +5430,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5202118007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Staff Program Manager",
-  "location": "McHenry, Mississippi, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-08-25",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5202118007?gh_jid=5202118007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Anduril Rocket Motor Systems (RMS) team is on a mission to build next generation solid rocket motors for a safer, more connected world. To achieve our vision of becoming a large-volume provider of tactical rocket motors, we will develop differentiated products and services that maximize our customers’ capabilities, and we will establish and maintain a reputation of Quality and Reliability. ABOUT THE JOB Anduril is seeking a highly skilled, mission-driven, highly organized, detail-oriented, and responsive Staff Program Manager to provide critical tactical support and operational oversight for our strategic defense clients, driving the adoption, expansion, and long-term success of Anduril's cutting-edge Rocket Motor Systems. You will serve as a trusted advisor, deeply understanding client operational requirements and translating them into impactful solutions that leverage our solutions. This role requires a unique blend of strategic thinking, technical aptitude, exceptional relationship-building skills, and a passionate commitment to national ",
-  "track": "alt"
- },
- {
   "id": "gh-gitlab-8632446002",
   "company": "GitLab",
   "ats": "greenhouse",
@@ -5337,21 +5487,6 @@
   "url": "https://jobs.ashbyhq.com/skydio/42b0f6bf-a5c8-416a-80f3-f357964b2955",
   "compensation": null,
   "excerpt": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions. ABOUT THE JOB Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders, soldiers in battlefield scenarios and beyond. ABOUT THE ROLE Skydio is seeking an experienced field operations leader to manage our US National Security Field Support Representative (FSR) team. FSRs are Skydio's on-site technical experts for defense and federal government customers, delivering fielding, training, troubleshooting, maintenance, and repair support across the full Skydio product portfolio. You will lead this team, set the standards for how field support is delivered, and align FSR coverage to each National Security portfolio so customers receive consistent, mission-ready support. This is primarily a leadership role, but you will also deploy to the field for high-priority ",
-  "track": "core"
- },
- {
-  "id": "gh-gitlab-8688078002",
-  "company": "GitLab",
-  "ats": "greenhouse",
-  "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
-  "location": "Remote, Israel; Remote, United Kingdom",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-08-20",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
-  "compensation": null,
-  "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As an Intermediate Software Engineer on GitLab’s Vulnerability Management team, you’ll help build the core security workflows that GitLab Ultimate customers use to triage, prioritize, and act on vulnerabilities. You’ll work primarily in Ruby on Rails on backend systems, including security dashboards, vulnerability reports, and ingestion pipelines. You’ll take ownership of well-defined projects, solve technical pro",
   "track": "core"
  },
  {
@@ -5426,7 +5561,7 @@
   "posted": "2026-08-08",
   "url": "https://jobs.ashbyhq.com/sentilink/a20d1144-2aca-462d-a38c-9d7c4846cd20",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -5622,21 +5757,6 @@
   "url": "https://www.coinbase.com/careers/positions/8064692?gh_jid=8064692",
   "compensation": null,
   "excerpt": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. Compliance, Threat & Risk Assessment Manager The Threat & Risk Assessment (TRA) team strengthens Coinbase's global compliance risk management framework by leading enterprise-wide and targeted risk assessments for compliance and financial crime compliance. As a Compliance, Threat & Risk Assessment Manager, you'll sit at the intersection of compliance, governance, data, and cross-functional execution, translating complex financial crimes and regulatory risks into clear, actionable insights for senior stakeholders across Coinbase legal entities globally. What you'll do: Manage enterprise-wide compliance risk assessments, including inherent risk identification, control evaluation, residual risk determination, and articulation of key findings and risk themes Partner with MLROs, CCOs, and cross-functional stakeholders across Coinbase legal entities to deliver globally coordinated, locally relevant risk assessment outcomes Produce risk assessment reports, executive summaries, and governance materials for senior leadership, risk forums, and regulatory audiences Drive trans",
-  "track": "core"
- },
- {
-  "id": "gh-andurilindustries-5184799007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Security Investigations Program Lead (West)",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-07-13",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5184799007?gh_jid=5184799007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM The Counterintelligence (CI) and Security Investigations Team’s safeguards Anduril’s workforce and supply chain by proactively identifying risk, mitigating threats and delivering actionable investigative insights . The team helps ensure our security environment remains vigilant and resilient so that our strategic interests are preserved. We are committed to anticipating and mitigating risks and threats enabling Anduril to innovate and operate confidently in a dynamic global environment. ABOUT THE POSITION Anduril is seeking a skilled professional who is interested in a unique opportunity to help strategize, socialize and implement a Security Investigations capability. The role plays a critical part in ensuring Anduril conducts thorough security investigations, ensuring the safety and integrity of our products, facilities and personnel. This role requires significant critical thinking, creativity, complex problem solving and interpersonal skills, as well as the ability to work across a rapidly growing, global, dynamic organization to identify and",
   "track": "core"
  },
  {
@@ -6206,7 +6326,7 @@
   "posted": "2026-05-28",
   "url": "https://jobs.ashbyhq.com/sentilink/48ebd3af-54cd-429a-ae59-256feea94cdf",
   "compensation": null,
-  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
+  "excerpt": "SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 14 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fu",
   "track": "core"
  },
  {
@@ -6480,21 +6600,6 @@
   "track": "core"
  },
  {
-  "id": "gh-andurilindustries-5042718007",
-  "company": "Anduril",
-  "ats": "greenhouse",
-  "title": "Product Security Engineer, Programs",
-  "location": "Costa Mesa, California, United States",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2026-02-04",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007",
-  "compensation": null,
-  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
-  "track": "core"
- },
- {
   "id": "gh-andurilindustries-5041620007",
   "company": "Anduril",
   "ats": "greenhouse",
@@ -6505,6 +6610,21 @@
   "employment": null,
   "posted": "2026-02-04",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
+  "compensation": null,
+  "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
+  "track": "core"
+ },
+ {
+  "id": "gh-andurilindustries-5042718007",
+  "company": "Anduril",
+  "ats": "greenhouse",
+  "title": "Product Security Engineer, Programs",
+  "location": "Costa Mesa, California, United States",
+  "remote": null,
+  "workplace": null,
+  "employment": null,
+  "posted": "2026-02-04",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007",
   "compensation": null,
   "excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM We're seeking a mid-senior level product security engineer to own security for assigned products in your technical domain, provide expert consultation on security architectures, guide implementation of security features, develop solutions engineering for complex security challenges, and ultimately secure our suite of advanced technologies including artificial intelligence systems, command and control platforms, aerospace vehicles, and long range sensors. The ideal candidate has a background in electrical or software engineering, with a focus on platform security, or has pivoted to a product or application security role. They will be able to conduct complex security architecture reviews, research and mitigate exploits against hardware and software, and work with other engineering teams to build resiliency into our products. ABOUT THE JOB WHAT YOU’LL DO Owns the development and maturation of security features for Anduril’s products Collaborates and builds solutions with engineering teams to meet and exceed industry-standard security goals Collabor",
   "track": "core"
@@ -6538,21 +6658,6 @@
   "compensation": null,
   "excerpt": "About Clutch: We’re on a mission to reinvent the way people buy, sell, and own cars. Are you game? Clutch is Canada’s largest online used car retailer, delivering a seamless, hassle-free car buying and selling experience to drivers everywhere. Customers can browse hundreds of cars from the comfort of their home, get the right one delivered to their door, and enjoy peace of mind with our 10-Day Money-Back Guarantee… and that’s just the beginning. Named to The Globe and Mail’s list of Canada’s Top Growing Companies for six consecutive years and also awarded spots on Deloitte’s Technology Fast 50™ and Fast 500™ lists, we’re looking to add curious, hard-working, and driven individuals to our growing team. Headquartered in Toronto, Clutch was founded in 2017 and currently services Ontario, British Columbia, New Brunswick, Nova Scotia, and Prince Edward Island. Clutch is backed by a number of world-class investors, including D1 Capital, Altos Ventures, BMO Capital Partners, Canaan, Real Ventures, and others. To learn more, visit clutch.ca . About the role: We are on a mission to build a world-class team that drives innovation, growth, and excellence. As we scale rapidly, we are looking for a Strategy & Operations Manager to join our Vehicle Markets Group / Pricing Team! We are responsible for turning complex pricing and operational data into clear, actionable strategies—owning reporting, frameworks, and cross-functional execution that drive funnel conversion, margin expansion, and inventory efficiency across the retail, wholesale and export markets. In this position, you’ll turn market data into the playbooks that drive growth—sharpening our conversion engine, informing smarter day-0 pricing and aging rules, and steering inventory and disposition choices for maximum value. Yo",
   "track": "alt"
- },
- {
-  "id": "gh-cresta-5047247008",
-  "company": "Cresta",
-  "ats": "greenhouse",
-  "title": "AI Quality Assurance Intern",
-  "location": "Toronto, Ontario",
-  "remote": null,
-  "workplace": null,
-  "employment": null,
-  "posted": "2025-12-24",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5047247008",
-  "compensation": null,
-  "excerpt": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to power world-class customer experiences every day. Born from the Stanford AI Lab, Cresta has raised more than $270 million from the world’s leading investors, including a16z, Greylock, and Sequoia. Cresta’s leadership includes some of the leading minds in AI today. Our CEO, Ping Wu , founded and led Google's Contact Center AI and Vertex AI platforms before joining Cresta to build the future of AI-driven customer experiences. Over the next few years, AI is going to redefine how people all over the world interact with businesses every day. Come build that future at Cresta. Cresta is on a mission to turn every customer conversation into a competitive advantage by unlocking the true potential of the contact center. Our platform combines the best of AI and human intelligence to help contact centers discover customer insights and behavioral best practices, automate conversations and inefficient processes, and empower every team member to work smarter and faster. Born from the prestigious Stanford AI lab, Cresta's co-founder and chairman is Sebastian Thrun , the genius behind Google X, Waymo, Udacity, and more. Our leadership also includes CEO, Ping Wu , the co-founder of Google Contact Center AI and Vertex AI platform, and co-founder, Tim Shi , an early member of Open AI. Join us on this thrilling journey to revolutionize the workforce with AI. The future ",
-  "track": "core"
  },
  {
   "id": "gh-bitpanda-4703766101",
