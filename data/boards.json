@@ -1,63 +1,124 @@
 [
  {
-  "id": "himalayas-ons-engineer",
+  "id": "nodesk-cb97af1046",
+  "source": "nodesk",
+  "track": "core",
+  "title": "Senior Manager, Export Controls and Regulatory Compliance at NVIDIA",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-21",
+  "url": "https://nodesk.co/remote-jobs/nvidia-senior-manager-export-controls-and-regulatory-compliance/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world."
+ },
+ {
+  "id": "himalayas-er-aws-m-f-d",
   "source": "himalayas",
   "track": "core",
-  "title": "Security Solutions Engineer",
-  "company": "Nebius",
+  "title": "Senior Cloud Security Engineer - AWS (m/f/d)",
+  "company": "Spryker",
   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
   "employment": "Full Time",
-  "posted": "2026-12-18",
-  "url": "https://himalayas.app/companies/nebius/jobs/security-solutions-engineer?utm_source=api",
+  "posted": "2026-12-20",
+  "url": "https://himalayas.app/companies/spryker/jobs/senior-cloud-security-engineer-aws-m-f-d?utm_source=api",
   "compensation": null,
   "tags": [
-   "Security-Engineering",
-   "Security-Architecture",
-   "Solutions-Engineering",
-   "Security-Research",
-   "Technical-Security-Validation"
+   "Cloud-Security-Engineer",
+   "Security-Engineer",
+   "DevSecOps-Engineer"
   ],
-  "excerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy."
+  "excerpt": "WHO IS SPRYKER? Spryker was founded to address the limitations of rigid, monolithic commerce platforms by providing a modular, headless, and API-first solution."
  },
  {
-  "id": "himalayas-t-100-remoto",
-  "source": "himalayas",
+  "id": "weworkremotely-4a5211b0ca",
+  "source": "weworkremotely",
   "track": "alt",
-  "title": "IAM Governance Specialist (100% Remoto)",
-  "company": "knowmad mood",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-18",
-  "url": "https://himalayas.app/companies/buzzmn/jobs/iam-governance-specialist-100-remoto?utm_source=api",
-  "compensation": "EUR 59000-71000",
-  "tags": [
-   "IAM-Governance-Specialist",
-   "Identity-And-Access-Management-Specialist",
-   "Identity-Management-Specialist",
-   "Cybersecurity-Governance",
-   "Access-Management-Specialist"
-  ],
-  "excerpt": "IAM Governance Specialist 📍 Ubicación: 100% remoto (Residencia en ESPAÑA) Buscamos incorporar un/a IAM / IGA Governance Specialist para participar en la definición y evolución del gobierno de identidades y accesos, garantizando la seguridad, el control de autorizaciones y la gestión de riesgos en entornos corporativos."
+  "title": "Python Coding AI Trainer",
+  "company": "Code4AI",
+  "location": "Anywhere in the World",
+  "employment": "Contract",
+  "posted": "2026-12-19",
+  "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates residing in Canada, the USA, the UK, and Australia , paying $55 – $125/hr USD based on project complexity and performance, with reliable weekly payouts via PayPal . What You’ll Do Design Tough Python Prompts: Create complex programming challenges across algorithms, data structures, backend logic, and APIs to test model boundaries. Evaluate & Benchmark AI Code: Compare AI-generated Python solutions side-by-side on correctness, efficiency, security, and PEP 8 best practices. Debug & Refactor Outputs: Spot subtle bugs or edge cases in model responses and write clean reference implementations with clear, step-by-step reasoning. What We’re Looking For Location & Payout Eligibility: Based in Canada, the United States, the United Kingdom, or Australia with an active PayPal account. Strong Python Fluency: Solid hands-on experience writing, testing, and debugging Python (bonus points for FastAPI, Django, Pandas, Num"
  },
  {
-  "id": "himalayas-r-ai-trainer",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Spanish Voice Actor - AI Trainer",
-  "company": "Invisible Technologies",
-  "location": "Worldwide",
-  "employment": "Full Time",
+  "id": "jobgether-94b5b2c6",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Auditor de Controles de Ciberseguridad",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
   "posted": "2026-12-18",
-  "url": "https://himalayas.app/companies/inv/jobs/spanish-voice-actor-ai-trainer?utm_source=api",
-  "compensation": "USD 6-65",
-  "tags": [
-   "Voice-Acting",
-   "AI-Training",
-   "Linguistics",
-   "Speech-Technology",
-   "Data-Annotation"
-  ],
-  "excerpt": "Are you an experienced Spanish voice actor eager to shape the future of AI?"
+  "url": "https://jobs.lever.co/jobgether/94b5b2c6-6921-4a7f-ad79-ce1d61a51403",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cybersecurity Controls Auditor based in Spain (100% Remote). As a Cybersecurity Controls Auditor, you will play an important role in strengthening IT security and risk management within corporate environments, particularly in the banking sector. You will assess the design, effectiveness, and compliance of IT and cybersecurity controls to ensure that potential risks are properly identified and addressed. Working closely with technical and business stakeholders, you will conduct control testing, review supporting evidence, and identify weaknesses requiring corrective action. You will also contribute to risk mitigation initiatives and help improve internal audit processes. This role offers the opportunity to apply your expertise in technology risk and cybersecurity while exploring innovative approaches to audit automation and process optimization."
+ },
+ {
+  "id": "jobgether-47c9cb83",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Director, Trust & Safety",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-18",
+  "url": "https://jobs.lever.co/jobgether/47c9cb83-cc2d-4b04-bdae-90220f60efe6",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Director, Trust & Safety based in Spain. As Director of Trust & Safety, you will lead the development and execution of strategies that protect digital platforms, developer communities and enterprise customers from security threats and platform abuse. You will oversee trust and safety operations across hosted and distributed products, ensuring that content, software and cloud computing environments remain secure and reliable. Working closely with Security, Product, Engineering and Legal teams, you will identify emerging risks and translate complex challenges into practical product safeguards. You will establish policies, manage abuse investigations and guide critical enforcement decisions while balancing security, regulatory and community considerations. This role combines technical expertise, operational leadership and strategic influence, with the opportunity to shape safety standards in an evolving ecosystem increasingly powered by artificial intelligence. You will also build and develop a high-performing team while strengthening relationships with ext"
+ },
+ {
+  "id": "jobgether-eb810e0f",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Founding Security Engineer",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-18",
+  "url": "https://jobs.lever.co/jobgether/eb810e0f-8e56-4365-9fad-141ed1ee63e4",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Founding Security Engineer based in Spain. As the first security hire, you will play a pivotal role in protecting a next-generation AI-powered wealth management platform. You will work directly with engineering and DevOps teams to embed security across the product, cloud infrastructure, and AI systems from the ground up. Your mission will be to identify vulnerabilities, assess risks, and build practical solutions that strengthen the platform as it scales. With sensitive financial data and increasingly autonomous AI agents at the core of the product, your work will have a direct impact on customer trust and business resilience. This is an opportunity for a hands-on engineer to shape security strategy, build effective tooling, and establish the foundations of security within a fast-growing technology environment."
+ },
+ {
+  "id": "jobgether-53e5e719",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Security Architect – Sector Bancario",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-18",
+  "url": "https://jobs.lever.co/jobgether/53e5e719-d494-4551-9dd8-2f3fa58c4685",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Security Architect – Banking Sector based in Spain (100% Remote). As a Security Architect, you will contribute to major cybersecurity and technology transformation projects within the banking sector. You will join a security architecture team responsible for analyzing, designing, and validating technology solutions according to Security by Design principles. Working closely with architecture, development, and business teams, you will help identify potential risks and implement effective security controls. The role covers cloud security, identity and access management, authentication protocols, and secure digital architectures. Four professionals are being recruited, including three Junior profiles and one Senior profile, offering opportunities for different levels of cybersecurity expertise. This is an opportunity to strengthen the security of critical financial systems while contributing to complex and impactful technology initiatives."
+ },
+ {
+  "id": "getonboard-ity-engineer-even-remote",
+  "source": "getonboard",
+  "track": "core",
+  "title": "Senior Security Engineer",
+  "company": "EVEN",
+  "location": "Remote anywhere",
+  "employment": {
+   "data": {
+    "id": 1,
+    "type": "modality"
+   }
+  },
+  "posted": "2026-12-18",
+  "url": "https://www.getonbrd.com/jobs/senior-security-engineer-even-remote",
+  "compensation": "USD 4000-5000 /mes",
+  "tags": [],
+  "excerpt": "4+ years in security engineering or a related role, with examples of shipping and validating fixes in production. Experience coordinating SOC 2 or a similar audit across teams, from gathering evidence through closing findings. Hands-on experience securing applications and cloud infrastructure. You can review a code change, improve an access policy, and automate a check in the deployment pipeline. Experience leading technical incident response and turning lessons into lasting fixes. Clear communication with engineers, leadership, and auditors. Professional fluency in English and Spanish, written and spoken. What success looks like in your first 90 days A ranked security roadmap, agreed on, based on the highest risks to EVEN. Fixes shipped for the highest-priority gaps in production access, secrets, or deployment checks. Every open SOC 2 item has a named owner, due date, and next step. We're looking for a Security Engineer to lead EVEN's security roadmap while staying hands-on in the code, cloud infrastructure, and tools that protect fan data, checkout, and artist payouts. Reporting to our CTO initially and then to our Engineering Manager, you'll take a proactive approach across the "
  },
  {
   "id": "jobgether-ae10b2e5",
@@ -116,25 +177,6 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior/Staff Security Engineer based in Spain. Take ownership of the security strategy protecting a modern cloud-based infrastructure platform and its internal environment. As a Senior/Staff Security Engineer, you will design, implement, and continuously improve security controls, detection capabilities, and offensive security practices. You will bring a hands-on red team mindset to identify vulnerabilities and assess systems from an attacker’s perspective. Working across cloud infrastructure, development pipelines, and AI-assisted engineering workflows, you will help strengthen security at every level. You will join a focused, fully remote security team and collaborate closely with senior security leadership. This is an opportunity to shape a critical internal security function while addressing emerging threats in an increasingly AI-driven development landscape."
  },
  {
-  "id": "himalayas-manager-erps",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Delivery Manager ERPs",
-  "company": "INNOVA ADVANCED CONSULTING",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-17",
-  "url": "https://himalayas.app/companies/innova-advanced-consulting/jobs/delivery-manager-erps?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Delivery-Manager",
-   "ERP-Project-Manager",
-   "Technical-Project-Manager",
-   "Implementation-Manager"
-  ],
-  "excerpt": "¿Crees que un proyecto ERP sale bien cuando se cumple lo firmado (alcance, hitos, plazos y facturación) y el cliente acaba contento?"
- },
- {
   "id": "jobgether-9821d160",
   "source": "jobgether",
   "track": "alt",
@@ -161,20 +203,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: SRB-Remote SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need. Discover what your 25,000 future colleagues already know: Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area trai"
- },
- {
-  "id": "jobgether-dff9e11e",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing arts / Music & Audio",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Contract",
-  "posted": "2026-12-15",
-  "url": "https://jobs.lever.co/jobgether/dff9e11e-86ef-4ed8-9091-3188bf6e3b5f",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Brazilian Subject Matter Expert in Visual Arts / Architecture & Crafts / Performing Arts / Music & Audio based in Spain. We are looking for Brazilian specialists with strong expertise in visual arts, architecture and crafts, performing arts, or music and audio to contribute to the development of high-quality training data for AI systems. In this remote freelance role, you will use your professional knowledge to create challenging, expert-level questions and comprehensive answers about Brazilian topics. Your work will help AI systems better understand the country's cultural heritage, artistic practices, and creative industries. You will also provide individually cited facts, supported by reliable sources and clear explanations of their relevance. All content must be original and written in Brazilian Portuguese, with AI tools used only for research support. This flexible, project-based opportunity allows you to contribute your expertise while working independently on your own schedule."
  },
  {
   "id": "jobgether-ed108d31",
@@ -223,6 +251,34 @@
    "english"
   ],
   "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. We’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems. Eligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco. Who we’re looking for Infrastructure Security Engineer with: 5+ years of experience in security engineering. 3+ years of experience with Linux. 3+ years of experience with AWS or GCP. Hands-on experience hardening infrastructure and securing production systems. Experience with security scanning, vulnerability remediation, telemetry, and threat detection. Experience with automation and infrastructure-as-code for security. Other requirements: You own complex in"
+ },
+ {
+  "id": "gofractional-aab-interim-operational-delivery-lead",
+  "source": "gofractional",
+  "track": "alt",
+  "title": "Interim Operational Delivery Lead",
+  "company": "AAB",
+  "location": "Remote; Belfast, Aberdeen or Edinburgh preferred; other UK locations considered, GB; GB",
+  "employment": null,
+  "posted": "2026-12-15",
+  "url": "https://www.gofractional.com/job/aab-interim-operational-delivery-lead",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Location: Belfast, Aberdeen or Edinburgh preferred, although other UK locations will also be considered. ROLE PURPOSE You'll join our Business Excellence (BEX) team, part of Operations within AAB's fast-growing Employee Pay & People (EPP) business. EPP is an ambitious and evolving part of AAB, and we're continuing to invest in how we work as we grow. BEX is focused on turning operational priorities and improvement ideas into tangible change, across areas including technology and automation, process improvement, capacity and wider operational development. We're looking for an experienced Operational Delivery Lead to help drive our growing portfolio of change and improvement activity. We want someone pragmatic and hands-on who can bring the right level of structure, get the right people around the table and keep things moving. You'll work across BEX and the wider EPP business, bringing practical delivery experience, constructive challenge and fresh thinking to help us turn our priorities into results. Key duties & responsibilities Drive a varied portfolio of operational change and improvement activity from initial scoping through to delivery and handover. Turn ideas and priorities in"
+ },
+ {
+  "id": "gofractional-big-health-privacy-counsel-contractor",
+  "source": "gofractional",
+  "track": "core",
+  "title": "Fractional Privacy Counsel",
+  "company": "Big Health",
+  "location": "Remote; Remote - US, United States, US; US",
+  "employment": null,
+  "posted": "2026-12-14",
+  "url": "https://www.gofractional.com/job/big-health-privacy-counsel-contractor",
+  "compensation": "USD 150-200/hour",
+  "tags": [],
+  "excerpt": "Engagement Summary Big Health is seeking an experienced privacy attorney for a part-time consulting engagement (15–25 hours per week) to provide practical, business-minded privacy and data protection legal support across our operations and to serve as Big Health’s Data Protection Officer (DPO), acting independently in that role as required under the UK GDPR and EU GDPR and Big Health’s Privacy Officer under HIPAA. The contractor will partner with our Senior Director, Legal & Business Affairs to advise on HIPAA, state health and consumer privacy laws, and global data protection requirements; draft and negotiate privacy and data protection terms in our agreements; and work with product, engineering, security, and clinical teams to embed privacy by design and by default into how we design and deliver our digital therapeutics. The contractor will manage defined workstreams independently, applying their own professional judgment and methods, while aligning with Big Health on priorities and broader project goals, so that privacy guidance keeps pace with a fast moving digital health environment and balances risk management with strategic execution. In short, this contractor will help Big "
  },
  {
   "id": "weworkremotely-591f07cd37",
@@ -276,23 +332,9 @@
   "employment": null,
   "posted": "2026-12-12",
   "url": "https://www.gofractional.com/job/community-outreach-advocates-remote-fractional-chief-operating-officer-coo-6-000-monthly-performance-incentive-opportunities",
-  "compensation": null,
+  "compensation": "USD 75-75/hour",
   "tags": [],
   "excerpt": "Build. Lead. Expand. Deliver Results. Community Outreach Advocates (COA) is seeking a high-energy, entrepreneurial healthcare executive to expand our thriving home care operations, growing home health services, and newly licensed DME division. Our primary focus is revenue growth, referral generation, credentialing, and market expansion. We need a proven healthcare leader who can hit the ground running on day one—not someone who simply maintains operations. Compensation $6,000 per month 20 hours per week Performance-based incentives Primarily remote Opportunity for permanent executive placement Key Responsibilities Drive measurable revenue growth and business expansion. Develop and execute an aggressive referral generation and client acquisition strategy. Lead Medicare and Medicaid credentialing, accreditation, provider enrollment, and payer contracting. Build and expand our home health, home care, and DME divisions. Establish strategic healthcare partnerships. Improve billing, reimbursement, and financial performance. Strengthen employee accountability and operational efficiency. Required Experience Proven healthcare executive leadership experience is required. Candidates must demo"
- },
- {
-  "id": "jobgether-5ff3ecbb",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Trust & Safety Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-11",
-  "url": "https://jobs.lever.co/jobgether/5ff3ecbb-adb3-4e04-bf59-d5f6adf9ae32",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Trust & Safety Manager based in Spain. We are seeking an experienced Trust & Safety Manager to lead global safety operations and ensure a secure, fair, and trustworthy user experience. In this strategic operational role, you will oversee the prevention and management of user harm, abuse, fraud, misconduct, and privacy-related incidents. You will lead and develop a dedicated Trust & Safety team while establishing clear enforcement standards, safety policies, and incident response procedures. Working closely with Customer Experience, Product, Engineering, and external privacy specialists, you will strengthen operational processes and ensure regulatory requirements are effectively implemented. You will also use data and safety insights to identify emerging risks, improve platform protection, and support informed business decisions. This is an opportunity to shape scalable safety practices within a dynamic, international, and fast-growing environment."
  },
  {
   "id": "weworkremotely-d0c2a7d106",
@@ -348,7 +390,7 @@
   "url": "https://www.gofractional.com/job/threadcount-textile-design-fractional-business-systems-sales-operations-lead",
   "compensation": null,
   "tags": [],
-  "excerpt": "We're hiring a Fractional Business Systems & Sales Operations Lead Have you helped a B2B business grow and personally built the workflows that made that growth possible? I'd love to meet you. Fractional contract · Remote or hybrid in Toronto · Hands-on Salesforce experience required What you'll do Understand how the business works. Build on our existing strategy and spend time with the people in Sales, Marketing, Product, Order Desk, Sampling, and Finance. Follow real inquiries, samples, quotes, and orders to see where teams lose time, information, or sales opportunities. Support sales and expansion. Improve rep and agency onboarding, designer inquiry routing, and follow-through from sample to quote to order. Build or improve Klaviyo flows for trade onboarding, sample follow-up, and account reactivation. Help us see which campaigns generate sales opportunities. Build and improve the systems yourself. Our core stack is Salesforce, Shopify, and Asana, with Klaviyo for email marketing. You'll configure workflows and reporting, troubleshoot integrations, and work with our technical partners on changes that need development. AI automation is central to the role. We want someone who can "
+  "excerpt": "We’re hiring a Fractional Business Systems & Sales Operations Lead Have you helped a B2B business grow and personally built the workflows that made that growth possible? I’d love to meet you. Fractional contract · Remote or hybrid in Toronto · Hands-on Salesforce experience required What you’ll do Understand how the business works. Build on our existing strategy and spend time with the people in Sales, Marketing, Product, Order Desk, Sampling, and Finance. Follow real inquiries, samples, quotes, and orders to see where teams lose time, information, or sales opportunities. Support sales and expansion. Improve rep and agency onboarding, designer inquiry routing, and follow-through from sample to quote to order. Build or improve Klaviyo flows for trade onboarding, sample follow-up, and account reactivation. Help us see which campaigns generate sales opportunities. Build and improve the systems yourself. Our core stack is Salesforce, Shopify, and Asana, with Klaviyo for email marketing. You’ll configure workflows and reporting, troubleshoot integrations, and work with our technical partners on changes that need development. AI automation is central to the role. We want someone who can "
  },
  {
   "id": "workingnomads-go/2086726",
@@ -615,20 +657,6 @@
    "exclusive"
   ],
   "excerpt": "Role overview As the organization prepares to launch, it is seeking a fractional Chief of Staff to strengthen the founder’s effectiveness, coordinate leadership execution, and help business operations run smoothly. Reporting to the founder, this person will work with the leadership team and external specialists to turn priorities into outcomes and build scalable ways of working. The initial engagement is three months, with the intention of establishing a sustained partnership. The role is US-based and involves collaboration across time zones. Scope Partner with the founder to translate priorities and decisions into action, anticipate needs, and ensure follow-through. Establish and facilitate the leadership team’s operating rhythm, including meetings, strategic planning, and planning cycles. Drive cross-company initiatives, coordinate priorities, and track commitments through to outcomes. Oversee the effective functioning of finance, HR, legal, IT, and other business operations in coordination with fractional executives and specialist providers. Support the founder’s strategic relationships with business leaders and other stakeholders through preparation, communication, and follow-t"
- },
- {
-  "id": "weworkremotely-e90eae4d61",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Principal Specialist Sales Engineer, Data Security - Federal / Fed Civ",
-  "company": "Zscaler",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-07",
-  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-specialist-sales-engineer-data-security-federal-fed-civ?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. We are looking for a Principal Specialist Sales Engineer for Data Security serving our customers in the Public"
  },
  {
   "id": "weworkremotely-2ff708f3b3",
@@ -1065,20 +1093,6 @@
   "excerpt": "Headquarters: Remote - Netherlands Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. About the Role The AI revolution is here, and enterprises are racing to adopt GenAI - but they cannot "
  },
  {
-  "id": "weworkremotely-236437a762",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Manager, WFM Compliance Operations",
-  "company": "Coinbase",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-02",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-compliance-operations?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions We are seeking a senior WFM leader who combines deep expertise in workforce forecasting, capacity planning, and compliance operations with the communication and leadership skills to operate at the executive level. The ideal candidate is a strategic operator who can translate complex workforce dynamics into clear narratives for senior leadership, build trusted cross-functional partnerships across Ops, Finance, Legal, and Compliance, and plan capacity i"
- },
- {
   "id": "weworkremotely-666fc33f93",
   "source": "weworkremotely",
   "track": "core",
@@ -1483,76 +1497,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . The CTO organization spans 700+ people across Platform, AI, Engineering, Enterprise Engineering and IT. The Chief of Staff to the CTO is a one-person force multiplier. You own the CTO's time, attention, decisions, and follow-through, and increasingly you build the AI agents that run their operating system. What you'll do Own the CTO's operating system: how their week, preparation, and decisions flow, with a running decision and commitment log so decisions get made once, stick, and each follow-up has a named owner. Be where they cannot be: represent them in forums and "
- },
- {
-  "id": "weworkremotely-0d5c8b1955",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Director of Privacy & Data Governance Risk",
-  "company": "Upstart",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-21",
-  "url": "https://weworkremotely.com/remote-jobs/upstart-director-of-privacy-data-governance-risk?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creati"
- },
- {
-  "id": "weworkremotely-8852b5ca07",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Director, Regulatory Counsel (R14354)",
-  "company": "Oportun",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/oportun-director-regulatory-counsel-r14354?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually. The Opportunity This role provides dedicated legal leadership for Oportun’s multi-state licensing and regulatory examination program, regulatory tracking and reporting and serves as regulatory counsel for the Set & Save product. Success in year one means establishing strong ownership of licensing, reporting, exams and regulator relationships, while providing practical legal guidance that helps the business operate and grow Set & Save within an evolving regulatory landscape. At Oportun, we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in. What "
- },
- {
-  "id": "weworkremotely-1b38600899",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Application Security Engineer",
-  "company": "Dropbox",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - US: Select locations Role Description As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooling that empowers engineers to ship secure products with confidence. We work closely with engineering and product teams throughout the software development lifecycle (SDLC), embedding secure-by-default practices and delivering scalable solutions. Product Security Engineers create impact by implementing security tooling, writing custom security rules, and building frameworks that address broad classes of vulnerabilities. In addition to proactive development, we support teams through threat modeling, documentation, and education to uplift security culture across Dropbox. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Build and maintain security tools, automation, and libraries to enable secure-by-default development across engineering teams. Design and implement custom security rules (e.g., Semgrep, Cod"
- },
- {
-  "id": "weworkremotely-c8441d6abb",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Manager, Platform Security",
-  "company": "Gemini",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/gemini-senior-manager-platform-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security In the emerging industry of digital assets, there is nothing more important than trust. The Gemini security team forms the backbone of trust. In fact, Gemini’s very first hires were security specialists and we continue to tackle unique challenges in the crypto space. Our team ensures that our customers, clients, and employees are safe, s"
- },
- {
-  "id": "weworkremotely-d8b4006944",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Billing Subject Matter Expert- Support",
-  "company": "Elation Health",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-19",
-  "url": "https://weworkremotely.com/remote-jobs/elation-health-billing-subject-matter-expert-support?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Canada - Remote Elation Health is deeply committed to helping independent primary care practices take better care of their patients. Since 2010, we've built a clinical-first, collaborative EHR platform — and with the addition of Elation Billing, we're bringing that same clinical-first philosophy to the revenue side of the practice, so billing works with the chart instead of around it. Elation Health is searching for a Support Subject Matter Expert in Elation Billing — someone who has already done real medical billing and revenue cycle management work, not someone learning it on the job. This is a hands-on, case-based role embedded directly in our support queue: you'll bring practitioner-level RCM judgment to the billing cases our Technical Support Specialists can't fully resolve through process or AI-assisted troubleshooting alone, and you'll help the rest of the team get sharper at spotting those cases in the first place. This isn't a back-office consulting role. You'll be working live cases day to day alongside our support team, diagnosing whether an issue is a product bug, a payer-specific quirk, or a mismatch between how a practice actually operates and how they'v"
  },
  {
   "id": "weworkremotely-27372731a7",

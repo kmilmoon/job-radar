@@ -1,12 +1,28 @@
 {
- "generatedAt": "2026-12-14T20:08:23+00:00",
+ "generatedAt": "2026-12-21T11:18:58+00:00",
  "counts": {
-  "Vanta": 124,
+  "Vanta": 126,
   "Secureframe": 33,
   "Drata": 0
  },
  "baseline": [],
  "new": [
+  {
+   "vendor": "Vanta",
+   "slug": "bitso-",
+   "name": "Bitso",
+   "url": "https://www.vanta.com/customers/bitso-",
+   "lastmod": "2026-12-17",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "hive-legal",
+   "name": "Hive Legal",
+   "url": "https://www.vanta.com/customers/hive-legal",
+   "lastmod": "2026-12-15",
+   "firstSeen": "2026-12-21"
+  },
   {
    "vendor": "Vanta",
    "slug": "fast-insight",
@@ -46,17 +62,23 @@
    "url": "https://www.vanta.com/customers/easy-agile",
    "lastmod": "2026-11-18",
    "firstSeen": "2026-11-23"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "metluma",
-   "name": "Metluma",
-   "url": "https://www.vanta.com/customers/metluma",
-   "lastmod": "2026-11-10",
-   "firstSeen": "2026-11-16"
   }
  ],
  "recentlyUpdated": [
+  {
+   "vendor": "Vanta",
+   "slug": "bitso-",
+   "name": "Bitso",
+   "url": "https://www.vanta.com/customers/bitso-",
+   "lastmod": "2026-12-17"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "hive-legal",
+   "name": "Hive Legal",
+   "url": "https://www.vanta.com/customers/hive-legal",
+   "lastmod": "2026-12-15"
+  },
   {
    "vendor": "Vanta",
    "slug": "assemblyai",
@@ -392,13 +414,6 @@
    "name": "Eight Sleep",
    "url": "https://www.vanta.com/customers/eight-sleep",
    "lastmod": "2026-11-09"
-  },
-  {
-   "vendor": "Vanta",
-   "slug": "specbook-ai",
-   "name": "Specbook AI",
-   "url": "https://www.vanta.com/customers/specbook-ai",
-   "lastmod": "2026-11-02"
   }
  ],
  "note": "new = case studies that appeared since the previous weekly snapshot (empty on the first run of a vendor: that run is the baseline). recentlyUpdated = pages whose sitemap date is in the last 45 days: may be new or just edited, check the page before scoring.",
@@ -692,6 +707,13 @@
   },
   {
    "vendor": "Vanta",
+   "slug": "bitso-",
+   "name": "Bitso",
+   "url": "https://www.vanta.com/customers/bitso-",
+   "lastmod": "2026-12-17"
+  },
+  {
+   "vendor": "Vanta",
    "slug": "black-kite",
    "name": "Black Kite",
    "url": "https://www.vanta.com/customers/black-kite",
@@ -976,6 +998,13 @@
    "name": "Healthie",
    "url": "https://www.vanta.com/customers/healthie",
    "lastmod": "2026-03-17"
+  },
+  {
+   "vendor": "Vanta",
+   "slug": "hive-legal",
+   "name": "Hive Legal",
+   "url": "https://www.vanta.com/customers/hive-legal",
+   "lastmod": "2026-12-15"
   },
   {
    "vendor": "Vanta",
