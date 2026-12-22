@@ -1,35 +1,63 @@
 [
  {
-  "id": "nodesk-cb97af1046",
-  "source": "nodesk",
+  "id": "jobgether-74130867",
+  "source": "jobgether",
   "track": "core",
-  "title": "Senior Manager, Export Controls and Regulatory Compliance at NVIDIA",
-  "company": "",
-  "location": "",
-  "employment": null,
-  "posted": "2026-12-21",
-  "url": "https://nodesk.co/remote-jobs/nvidia-senior-manager-export-controls-and-regulatory-compliance/",
+  "title": "Security Architect – Enterprise Security & Zero Trust",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-22",
+  "url": "https://jobs.lever.co/jobgether/74130867-62b9-42f6-92a8-70bf0961f3e6",
   "compensation": null,
   "tags": [],
-  "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world."
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Security Architect – Enterprise Security & Zero Trust based in Spain. We are seeking an experienced security architect to define and advance enterprise-wide security architecture across identity, endpoints, networks, cloud platforms, and data protection environments. In this senior individual contributor role, you will design and validate security solutions across complex infrastructure, cloud services, and international operations. You will play a key part in embedding Zero Trust principles, strengthening security controls, and ensuring technology environments remain resilient and compliant. Working closely with Engineering, IT Operations, Security Operations, and Enterprise Architecture teams, you will turn security requirements into practical technical designs. This is an opportunity to influence strategic security decisions while remaining hands-on throughout implementation, integration, and operational delivery."
  },
  {
-  "id": "himalayas-er-aws-m-f-d",
-  "source": "himalayas",
+  "id": "jobgether-f66549fb",
+  "source": "jobgether",
   "track": "core",
-  "title": "Senior Cloud Security Engineer - AWS (m/f/d)",
-  "company": "Spryker",
-  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
+  "title": "Senior Consultant – GRC Solution Implementation / Cloud Migration",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-22",
+  "url": "https://jobs.lever.co/jobgether/f66549fb-0c90-4684-9a88-da9779ddb2fb",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Consultant – GRC Solution Implementation / Cloud Migration based in Spain. As a Senior Consultant, you will contribute to international enterprise technology transformation projects, specializing in the implementation and migration of Governance, Risk, and Compliance (GRC) solutions. You will support organizations in modernizing their enterprise platforms and transitioning legacy systems to Cloud and SaaS environments. Working across the full project lifecycle, you will translate business requirements into functional and technical solutions, oversee configurations, and coordinate complex data migrations and system integrations. You will collaborate closely with business stakeholders, IT teams, security specialists, and external providers to ensure successful project delivery. The role also involves managing testing, deployment, and post-launch stabilization activities. This is an opportunity to contribute to large-scale international projects in a fully remote environment."
+ },
+ {
+  "id": "jobgether-7fd7cd1d",
+  "source": "jobgether",
+  "track": "alt",
+  "title": "Senior IT Project Manager - Commercial Transformation & eCommerce",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-22",
+  "url": "https://jobs.lever.co/jobgether/7fd7cd1d-50b9-4aae-a0aa-ec85bbc19baa",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-Cash) based in Spain. We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within the global pharmaceutical industry. You will oversee complex projects spanning digital commerce, ERP Order-to-Cash processes, commercial operations, and customer experience. The role brings together business and technology teams to deliver integrated solutions that streamline processes and improve operational efficiency. You will drive initiatives focused on order automation, data enablement, and AI-powered capabilities while ensuring alignment with business objectives. Working across international teams, vendors, and system integrators, you will manage delivery from planning through implementation and adoption. This is an opportunity to shape large-scale transformation in a collaborative, innovative, and fast-paced life sciences environment."
+ },
+ {
+  "id": "himalayas-o-2934044212",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+  "company": "Fusion Consulting",
+  "location": "Spain",
   "employment": "Full Time",
-  "posted": "2026-12-20",
-  "url": "https://himalayas.app/companies/spryker/jobs/senior-cloud-security-engineer-aws-m-f-d?utm_source=api",
+  "posted": "2026-12-21",
+  "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212?utm_source=api",
   "compensation": null,
   "tags": [
-   "Cloud-Security-Engineer",
-   "Security-Engineer",
-   "DevSecOps-Engineer"
+   "IT-Project-Manager",
+   "ERP-Project-Manager",
+   "Project-Manager"
   ],
-  "excerpt": "WHO IS SPRYKER? Spryker was founded to address the limitations of rigid, monolithic commerce platforms by providing a modular, headless, and API-first solution."
+  "excerpt": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization."
  },
  {
   "id": "weworkremotely-4a5211b0ca",
@@ -1233,20 +1261,6 @@
   "excerpt": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Pla"
  },
  {
-  "id": "weworkremotely-7db2ecf3ef",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Fraud Operations Manager",
-  "company": "Stripe",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-29",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team What you’ll do As the Manager of Fraud Operations, you will lead a team of high-performing fraud analysts and set an inspirational vision for the broader Fraud Operations organization. You will be responsible for driving the execution of short- and long-term initiatives to future-proof the organization, ensuring it is well equipped to scale and adapt to Stripe’s highly complex and evolving fraud landscape. Responsibilities Inspire, motivate, and develop a high-performing fraud investigations team, fostering a collaborative and results-oriented environment. Establish clear goals, provide coaching and feedback, and support the prof"
- },
- {
   "id": "weworkremotely-7485dba519",
   "source": "weworkremotely",
   "track": "alt",
@@ -1373,20 +1387,6 @@
   "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring an experienced and strategic Director, RevOps Strategy & Operations to lead revenue operations strategy and drive operational excellence across the organization. This role will optimize revenue processes, systems, forecasting, reporting, and performance management to support scalable growth and cross-functional alignment. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for overseeing day-to-day sales activities, inspiring achievement of sales targets, and ensuring our sales processes are optimized to drive growt About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built fo"
  },
  {
-  "id": "weworkremotely-73dc1c8e03",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Chief of Staff Director, Product",
-  "company": "Affirm",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-24",
-  "url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. About the role The Chief of Staff to the SVP of Product is the strategic thought partner and proxy to the leader. The role exists to scale the product leadership function: by anchoring on the leveraged people problems most central to the org, by owning the external product narrative end-to-end, and by being on point for strategic bets that need a single accountable owner (ex: AI enablement, special projects). The end goal is a healthy Product org with pillar leads running independently at high"
- },
- {
   "id": "weworkremotely-db963a6d18",
   "source": "weworkremotely",
   "track": "alt",
@@ -1483,20 +1483,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote, New York, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and tec"
- },
- {
-  "id": "weworkremotely-f29f2ac735",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Chief of Staff, CTO",
-  "company": "Coinbase",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-21",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . The CTO organization spans 700+ people across Platform, AI, Engineering, Enterprise Engineering and IT. The Chief of Staff to the CTO is a one-person force multiplier. You own the CTO's time, attention, decisions, and follow-through, and increasingly you build the AI agents that run their operating system. What you'll do Own the CTO's operating system: how their week, preparation, and decisions flow, with a running decision and commitment log so decisions get made once, stick, and each follow-up has a named owner. Be where they cannot be: represent them in forums and "
  },
  {
   "id": "weworkremotely-27372731a7",
