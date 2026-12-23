@@ -1,5 +1,72 @@
 [
  {
+  "id": "jobgether-986b677a",
+  "source": "jobgether",
+  "track": "core",
+  "title": "AI Security Manager / Senior Manager | Generative AI & Cybersecurity",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-23",
+  "url": "https://jobs.lever.co/jobgether/986b677a-0acf-4187-b5d9-d199926c6caa",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AI Security Manager / Senior Manager | Generative AI & Cybersecurity based in Spain. As an AI Security Manager or Senior Manager, you will help organizations adopt artificial intelligence securely and responsibly by designing, implementing, and overseeing security solutions across the AI lifecycle. You will work at the intersection of cybersecurity, artificial intelligence, cloud engineering, and risk management. Your scope will include emerging technologies such as Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI, and machine learning platforms. You will lead security assessments, develop robust architectures, conduct adversarial testing, and establish governance frameworks to address evolving AI-related threats. Depending on your seniority, you will also coordinate technical teams, advise executive stakeholders, and shape enterprise-wide AI security strategies. This is an opportunity to contribute to complex transformation projects while helping organizations build trust in next-generation AI technologies."
+ },
+ {
+  "id": "jobgether-75bfed09",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Cyber Threat Intelligence Lead",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-23",
+  "url": "https://jobs.lever.co/jobgether/75bfed09-8a6a-4bac-89b1-7498ec596394",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cyber Threat Intelligence Lead based in Spain. In this role, you will lead cybersecurity intelligence initiatives, helping international organizations anticipate emerging threats, assess cyber risks, and protect critical business assets. You will investigate threat actors, analyze attack campaigns, and translate complex intelligence into actionable security recommendations. Working with multidisciplinary cybersecurity teams and senior client stakeholders across EMEA, you will contribute to strengthening security operations and improving organizational resilience. You will also help shape threat intelligence strategies, oversee complex investigations, and mentor cybersecurity professionals. This position offers the opportunity to combine technical expertise, strategic advisory, and leadership within a dynamic international cybersecurity environment."
+ },
+ {
+  "id": "himalayas-las-materias",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "Docente Online para Clases de Refuerzo en Todas las Materias",
+  "company": "Tusclasesparticulares",
+  "location": "Spain",
+  "employment": "Full Time",
+  "posted": "2026-12-23",
+  "url": "https://himalayas.app/companies/tusclasesparticulares/jobs/docente-online-para-clases-de-refuerzo-en-todas-las-materias?utm_source=api",
+  "compensation": "EUR 15-30",
+  "tags": [
+   "Online-Tutor",
+   "Teacher",
+   "Subject-Specific-Tutor"
+  ],
+  "excerpt": "¿Te apasiona enseñar y compartir tus conocimientos?"
+ },
+ {
+  "id": "himalayas--m-f-d-spain",
+  "source": "himalayas",
+  "track": "core",
+  "title": "Application Security Engineer (m/f/d) - Spain",
+  "company": "SoSafe",
+  "location": "Spain",
+  "employment": "Full Time",
+  "posted": "2026-12-23",
+  "url": "https://himalayas.app/companies/sosafe/jobs/application-security-engineer-m-f-d-spain?utm_source=api",
+  "compensation": "EUR 50500-72000",
+  "tags": [
+   "Application-Security-Engineer",
+   "Application-Security-Specialist",
+   "Software-Security-Engineer",
+   "Application-Security-Analyst",
+   "Cybersecurity-Engineer",
+   "Security-Engineer"
+  ],
+  "excerpt": "Application Security Engineer (m/f/d) SoSafe has the ambition to become the leading human risk management provider in Europe."
+ },
+ {
   "id": "jobgether-74130867",
   "source": "jobgether",
   "track": "core",
@@ -42,22 +109,26 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-Cash) based in Spain. We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within the global pharmaceutical industry. You will oversee complex projects spanning digital commerce, ERP Order-to-Cash processes, commercial operations, and customer experience. The role brings together business and technology teams to deliver integrated solutions that streamline processes and improve operational efficiency. You will drive initiatives focused on order automation, data enablement, and AI-powered capabilities while ensuring alignment with business objectives. Working across international teams, vendors, and system integrators, you will manage delivery from planning through implementation and adoption. This is an opportunity to shape large-scale transformation in a collaborative, innovative, and fast-paced life sciences environment."
  },
  {
-  "id": "himalayas-o-2934044212",
+  "id": "himalayas-urity-remote",
   "source": "himalayas",
-  "track": "alt",
-  "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
-  "company": "Fusion Consulting",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-21",
-  "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-2934044212?utm_source=api",
+  "track": "core",
+  "title": "Senior Sales Executive - Hunter (Cloud Infrastructure & Web Security), Remote",
+  "company": "Alex Staff Agency",
+  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
+  "employment": "Contractor",
+  "posted": "2026-12-22",
+  "url": "https://himalayas.app/companies/alex-staff-agency/jobs/senior-sales-executive-hunter-cloud-infrastructure-web-security-remote?utm_source=api",
   "compensation": null,
   "tags": [
-   "IT-Project-Manager",
-   "ERP-Project-Manager",
-   "Project-Manager"
+   "Enterprise-Sales-Executive",
+   "Cloud-Sales-Executive",
+   "Security-Sales-Executive",
+   "IT-Sales-Executive",
+   "Remote-Cybersecurity-Sales-Executive",
+   "Saas-Account-Executive",
+   "Sales-Executive"
   ],
-  "excerpt": "We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within a global pharmaceutical organization."
+  "excerpt": "Our client is an international IT solutions and technology integration company specializing in cloud infrastructure, networking, web performance, and cybersecurity solutions."
  },
  {
   "id": "weworkremotely-4a5211b0ca",
@@ -163,20 +234,6 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Business & Data Architect (Data Governance & AI Readiness) based in Spain. Drive enterprise data governance and AI readiness by shaping how business-critical data is structured, managed, and prepared for advanced AI applications. In this senior role, you will work closely with international business teams and stakeholders to define data requirements, quality standards, and governance frameworks. You will assess data maturity, establish best practices for data products, and ensure that structured and unstructured information is ready for AI-driven use cases. Combining business architecture, data management, and regulatory awareness, you will help translate strategic objectives into actionable data policies and controls. This opportunity is ideal for an experienced professional who enjoys working at the intersection of business, data quality, compliance, and emerging AI technologies. You will contribute to long-term transformation initiatives within a collaborative, international, and fully remote environment."
  },
  {
-  "id": "jobgether-31260f64",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Lead Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-17",
-  "url": "https://jobs.lever.co/jobgether/31260f64-98ef-4d0a-8385-bbd2345694d9",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Lead Security Engineer based in Spain. Take the lead in building a new Security Engineering function from the ground up, shaping the security architecture and practices of a rapidly scaling fintech platform. You will combine hands-on technical expertise with engineering leadership, developing automated security controls, advanced threat detection capabilities, and robust cloud infrastructure protections. Working primarily within a Microsoft Azure environment, you will strengthen the systems responsible for powering financial services, payments, and lending operations across multiple African markets. As the first dedicated hire, you will have significant autonomy to define the technical direction, establish engineering standards, and grow a high-performing team. Collaborating with Cloud Infrastructure, Engineering, and external security partners, you will turn security policies into automated, reliable, and scalable solutions. This is an opportunity to build a critical security capability while contributing to technology that expands financial inclusion."
- },
- {
   "id": "jobgether-206f9b09",
   "source": "jobgether",
   "track": "core",
@@ -189,20 +246,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Offensive Security Engineer based in Spain. We are seeking an experienced Offensive Security Engineer to strengthen cybersecurity defenses through advanced penetration testing and ethical hacking activities. In this role, you will assess the security of applications, networks, infrastructure, APIs, and cloud environments to identify and validate potential vulnerabilities. You will plan and execute realistic attack simulations, including Red Team exercises, to uncover weaknesses before they can be exploited by malicious actors. Working with modern security tools and methodologies, you will also develop scripts and automation to improve testing efficiency. You will translate technical findings into actionable recommendations and collaborate with technical teams to enhance clients' security posture. This is an opportunity to contribute to challenging cybersecurity projects within a fully remote, collaborative environment."
- },
- {
-  "id": "jobgether-58c40b8c",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior/Staff Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-17",
-  "url": "https://jobs.lever.co/jobgether/58c40b8c-0c17-4dda-a5f5-c7a8c12225dc",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior/Staff Security Engineer based in Spain. Take ownership of the security strategy protecting a modern cloud-based infrastructure platform and its internal environment. As a Senior/Staff Security Engineer, you will design, implement, and continuously improve security controls, detection capabilities, and offensive security practices. You will bring a hands-on red team mindset to identify vulnerabilities and assess systems from an attacker’s perspective. Working across cloud infrastructure, development pipelines, and AI-assisted engineering workflows, you will help strengthen security at every level. You will join a focused, fully remote security team and collaborate closely with senior security leadership. This is an opportunity to shape a critical internal security function while addressing emerging threats in an increasingly AI-driven development landscape."
  },
  {
   "id": "jobgether-9821d160",
@@ -231,34 +274,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: SRB-Remote SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need. Discover what your 25,000 future colleagues already know: Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area trai"
- },
- {
-  "id": "jobgether-ed108d31",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Compliance Case Management and Quality Control Virtual Assistant",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-15",
-  "url": "https://jobs.lever.co/jobgether/ed108d31-7200-4ea2-b63d-49791fe714aa",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Compliance Case Management and Quality Control Virtual Assistant based in Spain. We are seeking a detail-oriented and proactive Virtual Assistant to support compliance case management and quality control operations for a property management-focused business. In this part-time remote role, you will oversee housing-code compliance cases from initial intake through documentation, submission, and final approval. You will verify case information, manage work orders, review repair evidence, and ensure all required documentation meets established standards. Working within structured procedures and using multiple digital platforms, you will help maintain accurate records and ensure compliance deadlines are consistently met. You will also identify documentation gaps, escalate potential issues, and coordinate with internal teams to support efficient case resolution. This opportunity is ideal for an organized professional who enjoys process-driven work and takes ownership of accuracy and operational quality."
- },
- {
-  "id": "jobgether-116ff32a",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Global Payroll Operations Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-15",
-  "url": "https://jobs.lever.co/jobgether/116ff32a-c136-42ec-99bc-6bdeb1f16111",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Global Payroll Operations Manager based in Spain. Join a fast-growing, international HR technology environment transforming how businesses hire and manage global teams. As Global Payroll Operations Manager, you will have the opportunity to build and lead a new Asia-Pacific (APAC) Payroll Operations team from the ground up. You will play a strategic role in expanding payroll operations across the region, overseeing the payroll workstream for more than 20 new entity launches over the next two years. Working closely with senior payroll leadership, you will shape team structures, establish operational standards, and ensure accurate, compliant, and seamless payroll delivery across multiple countries. You will also manage external payroll partners, drive process improvements, and maintain high service standards for international clients and their employees. This is an exciting opportunity for an experienced regional payroll leader who enjoys building teams, managing complex expansion projects, and driving operational excellence in a remote-first, globally dist"
  },
  {
   "id": "workingnomads-go/2100640",
@@ -911,20 +926,6 @@
   "excerpt": "Headquarters: Remote - US: Select locations Role Description Protecting Dropbox and our users is critical to being worthy of trust. As a Compliance Program Manager on the Governance, Risk & Compliance (GRC) team, you will play a crucial role in designing, implementing, maintaining, and maturing compliance programs across our product portfolio. You will partner with teams across the organization, including Engineering, Product, Security, Infrastructure, Legal, Sales, and Customer Experience, to manage risks and ensure Dropbox meets its security, privacy, regulatory, and contractual commitments. If you are passionate about protecting Dropbox and our users, leveraging emerging technologies, and solving complex compliance challenges in a dynamic environment where you can constantly learn, then this role is for you. Responsibilities Promote and foster a culture of trust within and outside of Dropbox by owning assigned compliance programs and partnering on cross-functional projects across SOC 1/2/3, ISO 27001, ISO 22301, ISO 27701, ISO 42001, HIPAA, NIST, ISMAP, PCI DSS, CSA STAR, MPA Trusted Partner Network (TPN), and emerging AI assurance frameworks such as AIUC-1. Coordinate external "
  },
  {
-  "id": "weworkremotely-1dc22c4543",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Manager - Compliance Governance",
-  "company": "Mercury",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-12-04",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-manager-compliance-governance?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States Mercury is building radically different banking and offering a complete finance stack for startups and business owners. We work hard to create the easiest and safest banking* experience possible to simplify entrepreneurs’ and business owners’ financial lives. At Mercury, compliance is a strategic function. We have a modern approach where teams move fast and compliance provides the frameworks, systems, and regulatory expertise that make that speed sustainable while protecting our customers and earning their trust. We're hiring a Senior Manager, Compliance Governance to lead the core programs of Mercury's Compliance Management System: compliance risk assessment, enterprise policy governance, enterprise compliance training, and compliance reporting, along with oversight of compliance issues. This leader will mature these programs to meet the expectations of a regulated bank and lead them through regulatory examinations. Mercury has obtained a provisional national bank charter and is currently building towards final approval. This role is well-suited for someone who knows what regulators expect "
- },
- {
   "id": "weworkremotely-0a560d3aa2",
   "source": "weworkremotely",
   "track": "core",
@@ -1149,20 +1150,6 @@
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Our CX Product Experience team has CX, Global Financial Crimes, and Shared Platforms pillars that build the software behind the customer support and compliance operations teams. The goal is to automate work where it improves outcomes and keep people involved where judgment, safeguards, or better service call for it. As Group Technical Program Manager, you’ll lead a small team that helps Product and Engineering deliver their most consequential work. Yo"
  },
  {
-  "id": "gofractional-p-transformation-procurement-lead-dechra",
-  "source": "gofractional",
-  "track": "alt",
-  "title": "Interim ERP Transformation Procurement Lead",
-  "company": "Dechra Pharmaceuticals",
-  "location": "Remote; Massachusetts, United States, Massachusetts, US; US",
-  "employment": null,
-  "posted": "2026-12-02",
-  "url": "https://www.gofractional.com/job/teamtailor-erp-transformation-procurement-lead-dechra",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "ERP Transformation Procurement Lead Help us drive ERP transformation for the advancement of animal health! Global Procurement Lead - SAP Transformation Remote, UK | Dechra Pharmaceuticals Please note - this a 12 months fixed term salaried (employed) contract Dechra is embarking on one of the most significant transformation programmes in its history, and we're looking for a highly experienced procurement professional to help shape the future of our global procurement operations. As the Global Procurement Lead SME, you will play a pivotal role within our SAP transformation programme, acting as the voice of Procurement throughout the design, deployment and adoption of a new global operating model. You'll work at the heart of a major business transformation, partnering with Procurement, Supply Chain, Finance, IT, Manufacturing and external implementation partners to deliver standardised, best-in-class processes across our global organisation. This is a unique opportunity for someone who combines deep procurement expertise with a passion for transformation, process improvement and stakeholder engagement. The Opportunity You will lead the definition and optimisation of global procurement"
- },
- {
   "id": "gofractional-ce-advisory-payments-and-mobile-12-month",
   "source": "gofractional",
   "track": "core",
@@ -1303,20 +1290,6 @@
   "excerpt": "Headquarters: Remote - Canada Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara is looking for an experienced manager to lead SOX business process compliance and help keep the trust in our"
  },
  {
-  "id": "weworkremotely-ff534732ff",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Staff Security Engineer - SecOps & Threats",
-  "company": "6sense",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-27",
-  "url": "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-secops-threats?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6sense to be the best chapter of your career. As a member of 6sense’s Security department, the Security Operations and Threat Management team protects 6sense through prevention, detection, investigation, and response to business-impacting security events, incidents, and threats. Responsibilities & Accountabilities Execute on milestones for end-to-end SecOps & Threat initiatives in accordance with the Security roadmap Identify and respond to complex security incidents, including system compromise, intrusion attempt"
- },
- {
   "id": "weworkremotely-a3dbc7f7ba",
   "source": "weworkremotely",
   "track": "core",
@@ -1415,34 +1388,6 @@
   "excerpt": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security The Platform Security team secures Gemini’s infrastructure through service hardening and by developing and supporting a suite of foundational tools. We provide secure-by-default infrastructure, consumable security services, and expert consultation to engineering teams for secure cloud and non-cloud infrastructure. The Role: Staff Platfor"
  },
  {
-  "id": "weworkremotely-fce8ee87c4",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Sr. Security Operations Manager",
-  "company": "Carrot",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/carrot-sr-security-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com . The Opportunity Carrot is looking for a senior, hands-on security leader to run our se"
- },
- {
-  "id": "weworkremotely-01df3e4dd8",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Compliance, Senior Associate",
-  "company": "Coinbase",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-senior-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - Canada Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . As a Senior Associate on the Compliance team, you'll support the implementation and execution of Coinbase Canada's compliance program, covering AML/ATF, KYC, sanctions, transaction monitoring, and regulatory reporting under FINTRAC guidelines. This team ensures Coinbase Canada meets its regulatory obligations as the business grows and expands across new products and services. You'll partner with the Canada Chief Compliance Officer to strengthen controls, manage compliance cases, and drive reporting and process improvements that keep Coinbase Canada ahead of evolvin"
- },
- {
   "id": "weworkremotely-1b174217a9",
   "source": "weworkremotely",
   "track": "core",
@@ -1455,34 +1400,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About the role MetaMask is a self-custody wallet that does not hold users’ private keys. Blockchain transactions are generally irreversible, meaning a vulnerability in the product or its software delivery chain can lead directly to financial losses for users. As a result, MetaMask attracts sustained attention from financially motivated attackers and sophisticated supply chain actors. We are looking for a Senior Manager, Application Security to lead application security acros"
- },
- {
-  "id": "weworkremotely-246dfad9c4",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Security Analyst - Governance, Risk, and Compliance",
-  "company": "LaunchDarkly",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/launchdarkly-security-analyst-governance-risk-and-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - US About the Job: LaunchDarkly's Governance, Risk, and Compliance team is hiring a Security Analyst III to facilitate the definition, implementation, and operation of security and privacy programs at LaunchDarkly. LaunchDarkly is critical infrastructure. Our security team keeps it safe for the global systems that depend on us and the GRC team demonstrates that to earn the trust of our customers. As a member of the team, you'll drive initiatives to assess and reduce security risks to the company, advise stakeholders, and maintain compliance with the frameworks that we adhere to including ISO 27001, SOC 2 Type II, and FedRAMP. You'll report to the Director of Security and partner closely with stakeholders in Legal, Revenue, and other members of our security team. We expect you to bring a sharp point of view on where AI can take work off the team's plate and make our coverage deeper. Responsibilities: Collaborate with stakeholders to design and operate security controls that comprise the LaunchDarkly GRC program Use technology to automate compliance activities like gathering evidence and verifying controls Operationalize the health and maturity of the program by"
- },
- {
-  "id": "weworkremotely-df7cca8a76",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Lead Technical Instructor",
-  "company": "Fivetran ",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-22",
-  "url": "https://weworkremotely.com/remote-jobs/fivetran-lead-technical-instructor?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote, New York, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and tec"
  },
  {
   "id": "weworkremotely-27372731a7",
