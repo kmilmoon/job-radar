@@ -1,5 +1,88 @@
 [
  {
+  "id": "jobgether-6bbbbc9b",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Data Privacy Compliance Specialist",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-24",
+  "url": "https://jobs.lever.co/jobgether/6bbbbc9b-686b-497e-ad81-b41e9b78a154",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Data Privacy Compliance Specialist based in the Spain. As a Data Privacy Compliance Specialist, you will support global data privacy and regulatory compliance initiatives, ensuring personal information is handled responsibly and securely. You will contribute to maintaining compliance with key privacy frameworks, particularly GDPR and HIPAA, across international operations. Working closely with product, engineering, vendor management, and other internal teams, you will help integrate privacy requirements into business processes and technology development. You will also support Privacy by Design initiatives, including software and AI-related applications. This role offers the opportunity to contribute to risk management, regulatory readiness, and continuous improvement within a regulated technology environment."
+ },
+ {
+  "id": "jobgether-9cf669eb",
+  "source": "jobgether",
+  "track": "core",
+  "title": "Principal Consultant - Supply Chain Security",
+  "company": "Jobgether (empresa oculta)",
+  "location": "Spain; Spain",
+  "employment": "Full-time",
+  "posted": "2026-12-24",
+  "url": "https://jobs.lever.co/jobgether/9cf669eb-3925-44d5-a174-7fd660b10f6a",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal Consultant - Supply Chain Security based in Spain. As a Principal Consultant - Supply Chain Security, you will lead complex cybersecurity consulting engagements focused on securing modern software delivery ecosystems. You will design and implement end-to-end software supply chain security architectures across cloud-native environments. Working closely with clients and engineering teams, you will strengthen CI/CD pipelines, build integrity, artifact provenance, and open-source governance. You will combine strategic architectural guidance with hands-on technical implementation, threat modelling, and security operations expertise. The role also offers opportunities to contribute to internal research, mentor technical professionals, and support the wider cybersecurity community through knowledge sharing and thought leadership."
+ },
+ {
+  "id": "himalayas-t-ai-trainer",
+  "source": "himalayas",
+  "track": "alt",
+  "title": "American Voice Artist - AI Trainer",
+  "company": "Mercor",
+  "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic",
+  "employment": "Contractor",
+  "posted": "2026-12-24",
+  "url": "https://himalayas.app/companies/mercor/jobs/american-voice-artist-ai-trainer?utm_source=api",
+  "compensation": "USD 50-50",
+  "tags": [
+   "Voice-Actor",
+   "Voice-Over-Artist",
+   "Voice-Artist",
+   "Voice-Talent",
+   "AI-Voice-Trainer",
+   "AI-Voice-Talent",
+   "Voice-AI-Training",
+   "Voice-Audio-AI-Training",
+   "AI-Audio-Model-Trainer",
+   "AI-Voice-Acting",
+   "AI-Voice",
+   "AI-Training"
+  ],
+  "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
+ },
+ {
+  "id": "nodesk-9ef0c51777",
+  "source": "nodesk",
+  "track": "core",
+  "title": "Sr. AI Security Engineer (Remote) at CrowdStrike",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-24",
+  "url": "https://nodesk.co/remote-jobs/crowdstrike-sr-ai-security-engineer-remote/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each othe"
+ },
+ {
+  "id": "nodesk-c61f01052f",
+  "source": "nodesk",
+  "track": "core",
+  "title": "Director, AI Cybersecurity Policy and Strategy at NVIDIA",
+  "company": "",
+  "location": "",
+  "employment": null,
+  "posted": "2026-12-24",
+  "url": "https://nodesk.co/remote-jobs/nvidia-director-ai-cybersecurity-policy-and-strategy/",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "NVIDIA is looking for a cybersecurity policy and strategy professional to join our Enterprise Products Group (EPG). As AI and accelerated computing reshape cybersecurity, enterprises and security providers are navigating new capabilities, threats, and policy expectations. In this role, you will connect those developments with the needs of our customers, governments, cybersecurity partners, and product development teams. Working closely with product management, engineering, applied research, security operations, and government affairs, you will translate cybersecurity policy and domain insight into actionable recommendations for NVIDIA’s enterprise products, projects, and ecosystem. You will build trusted relationships with security practitioners across industry and government and apply domain expertise to strengthen AI security and advance the use of AI for cybersecurity."
+ },
+ {
   "id": "jobgether-986b677a",
   "source": "jobgether",
   "track": "core",
@@ -28,43 +111,29 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cyber Threat Intelligence Lead based in Spain. In this role, you will lead cybersecurity intelligence initiatives, helping international organizations anticipate emerging threats, assess cyber risks, and protect critical business assets. You will investigate threat actors, analyze attack campaigns, and translate complex intelligence into actionable security recommendations. Working with multidisciplinary cybersecurity teams and senior client stakeholders across EMEA, you will contribute to strengthening security operations and improving organizational resilience. You will also help shape threat intelligence strategies, oversee complex investigations, and mentor cybersecurity professionals. This position offers the opportunity to combine technical expertise, strategic advisory, and leadership within a dynamic international cybersecurity environment."
  },
  {
-  "id": "himalayas-las-materias",
-  "source": "himalayas",
-  "track": "alt",
-  "title": "Docente Online para Clases de Refuerzo en Todas las Materias",
-  "company": "Tusclasesparticulares",
-  "location": "Spain",
-  "employment": "Full Time",
-  "posted": "2026-12-23",
-  "url": "https://himalayas.app/companies/tusclasesparticulares/jobs/docente-online-para-clases-de-refuerzo-en-todas-las-materias?utm_source=api",
-  "compensation": "EUR 15-30",
-  "tags": [
-   "Online-Tutor",
-   "Teacher",
-   "Subject-Specific-Tutor"
-  ],
-  "excerpt": "¿Te apasiona enseñar y compartir tus conocimientos?"
- },
- {
-  "id": "himalayas--m-f-d-spain",
+  "id": "himalayas-ame-security",
   "source": "himalayas",
   "track": "core",
-  "title": "Application Security Engineer (m/f/d) - Spain",
-  "company": "SoSafe",
-  "location": "Spain",
+  "title": "Head of Game Security",
+  "company": "CoinPoker",
+  "location": "Austria, Belgium, Brazil, Bulgaria, Costa Rica, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, Russian Federation, Serbia, South Africa, Spa",
   "employment": "Full Time",
   "posted": "2026-12-23",
-  "url": "https://himalayas.app/companies/sosafe/jobs/application-security-engineer-m-f-d-spain?utm_source=api",
-  "compensation": "EUR 50500-72000",
+  "url": "https://himalayas.app/companies/coinpoker/jobs/head-of-game-security?utm_source=api",
+  "compensation": null,
   "tags": [
-   "Application-Security-Engineer",
-   "Application-Security-Specialist",
-   "Software-Security-Engineer",
-   "Application-Security-Analyst",
-   "Cybersecurity-Engineer",
-   "Security-Engineer"
+   "Game-Security-Director",
+   "Head-of-Game-Security",
+   "Fraud-and-Trust-and-Safety-Director",
+   "Security-Operations-Director",
+   "Head-of-Security",
+   "Game-Security-Engineer",
+   "Game-Security",
+   "Game-Security-Engineering",
+   "Director-of-Security",
+   "Director-Of-Product-Security"
   ],
-  "excerpt": "Application Security Engineer (m/f/d) SoSafe has the ambition to become the leading human risk management provider in Europe."
+  "excerpt": "Title: Head of Game Security Department: Game Security Location: Remote About CoinPoker Welcome to CoinPoker, the innovative crypto-poker platform where advanced blockchain technology meets the thrilling world of online poker."
  },
  {
   "id": "jobgether-74130867",
@@ -109,26 +178,18 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-Cash) based in Spain. We are seeking an experienced Senior IT Project Manager to lead a strategic commercial transformation initiative within the global pharmaceutical industry. You will oversee complex projects spanning digital commerce, ERP Order-to-Cash processes, commercial operations, and customer experience. The role brings together business and technology teams to deliver integrated solutions that streamline processes and improve operational efficiency. You will drive initiatives focused on order automation, data enablement, and AI-powered capabilities while ensuring alignment with business objectives. Working across international teams, vendors, and system integrators, you will manage delivery from planning through implementation and adoption. This is an opportunity to shape large-scale transformation in a collaborative, innovative, and fast-paced life sciences environment."
  },
  {
-  "id": "himalayas-urity-remote",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Senior Sales Executive - Hunter (Cloud Infrastructure & Web Security), Remote",
-  "company": "Alex Staff Agency",
-  "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liech",
-  "employment": "Contractor",
+  "id": "gofractional-sociation-chief-operating-officer-nwrpca",
+  "source": "gofractional",
+  "track": "alt",
+  "title": "Chief Operating Officer",
+  "company": "Northwest Regional Primary Care Association (NWRPCA)",
+  "location": "Remote; Remote, United States, US; US",
+  "employment": null,
   "posted": "2026-12-22",
-  "url": "https://himalayas.app/companies/alex-staff-agency/jobs/senior-sales-executive-hunter-cloud-infrastructure-web-security-remote?utm_source=api",
+  "url": "https://www.gofractional.com/job/alaska-primary-care-association-chief-operating-officer-nwrpca",
   "compensation": null,
-  "tags": [
-   "Enterprise-Sales-Executive",
-   "Cloud-Sales-Executive",
-   "Security-Sales-Executive",
-   "IT-Sales-Executive",
-   "Remote-Cybersecurity-Sales-Executive",
-   "Saas-Account-Executive",
-   "Sales-Executive"
-  ],
-  "excerpt": "Our client is an international IT solutions and technology integration company specializing in cloud infrastructure, networking, web performance, and cybersecurity solutions."
+  "tags": [],
+  "excerpt": "Base Pay: $119,206.00 - $140,840.00 / Year Reports to: Chief Executive Officer Supervises: Directors of Strategic Initiatives, Workforce Development, and Education & Training; Operations and Administrative Specialist Hours: Full-Time Location: 100% Remote. (Full-time or Contract) Position Summary The Chief Operating Officer (COO), as senior manager under the direction of the CEO, is responsible for the implementation of NWRPCA's day-to-day operations. Additionally, the COO supports the CEO and the Board of Directors with strategic planning and related external partnering. The primary focus of the position is to provide operational leadership and direction to all departments, and to effectively assist in the development and implementation of the organization's annual strategic plan and the HRSA work plan. The COO identifies strengths, gaps and needs across the organization for the purpose of maintaining a structure that is fully integrated and coordinated, thereby allowing the CEO to focus more of their time on strategic planning, corporate development, partnership development and other external work. The COO serves as a second organizational representative, decision maker and spoke"
  },
  {
   "id": "weworkremotely-4a5211b0ca",
@@ -157,20 +218,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cybersecurity Controls Auditor based in Spain (100% Remote). As a Cybersecurity Controls Auditor, you will play an important role in strengthening IT security and risk management within corporate environments, particularly in the banking sector. You will assess the design, effectiveness, and compliance of IT and cybersecurity controls to ensure that potential risks are properly identified and addressed. Working closely with technical and business stakeholders, you will conduct control testing, review supporting evidence, and identify weaknesses requiring corrective action. You will also contribute to risk mitigation initiatives and help improve internal audit processes. This role offers the opportunity to apply your expertise in technology risk and cybersecurity while exploring innovative approaches to audit automation and process optimization."
- },
- {
-  "id": "jobgether-47c9cb83",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Director, Trust & Safety",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-18",
-  "url": "https://jobs.lever.co/jobgether/47c9cb83-cc2d-4b04-bdae-90220f60efe6",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Director, Trust & Safety based in Spain. As Director of Trust & Safety, you will lead the development and execution of strategies that protect digital platforms, developer communities and enterprise customers from security threats and platform abuse. You will oversee trust and safety operations across hosted and distributed products, ensuring that content, software and cloud computing environments remain secure and reliable. Working closely with Security, Product, Engineering and Legal teams, you will identify emerging risks and translate complex challenges into practical product safeguards. You will establish policies, manage abuse investigations and guide critical enforcement decisions while balancing security, regulatory and community considerations. This role combines technical expertise, operational leadership and strategic influence, with the opportunity to shape safety standards in an evolving ecosystem increasingly powered by artificial intelligence. You will also build and develop a high-performing team while strengthening relationships with ext"
  },
  {
   "id": "jobgether-eb810e0f",
@@ -246,34 +293,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Offensive Security Engineer based in Spain. We are seeking an experienced Offensive Security Engineer to strengthen cybersecurity defenses through advanced penetration testing and ethical hacking activities. In this role, you will assess the security of applications, networks, infrastructure, APIs, and cloud environments to identify and validate potential vulnerabilities. You will plan and execute realistic attack simulations, including Red Team exercises, to uncover weaknesses before they can be exploited by malicious actors. Working with modern security tools and methodologies, you will also develop scripts and automation to improve testing efficiency. You will translate technical findings into actionable recommendations and collaborate with technical teams to enhance clients' security posture. This is an opportunity to contribute to challenging cybersecurity projects within a fully remote, collaborative environment."
- },
- {
-  "id": "jobgether-9821d160",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Corporate Governance & Legal Entity Manager",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-16",
-  "url": "https://jobs.lever.co/jobgether/9821d160-4d00-4391-916a-e5786a84e999",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Corporate Governance & Legal Entity Manager based in Spain. Are you an experienced corporate governance professional with a strong background in international legal entity management and regulatory compliance? In this role, you will shape and strengthen global legal governance standards across a complex, multinational organization. You will take ownership of developing and implementing governance frameworks, ensuring consistency, transparency, and legal compliance across multiple jurisdictions. Working closely with senior management, regional governance teams, legal counsel, and business stakeholders, you will drive harmonization initiatives and oversee regulatory implementation. This position offers significant autonomy and the opportunity to influence corporate governance practices at a global level. Join an international Governance, Risk & Compliance team where collaboration, accountability, and continuous improvement are essential."
- },
- {
-  "id": "weworkremotely-44a97b5055",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language",
-  "company": "Syneos Health",
-  "location": "Europe Only",
-  "employment": "Full-Time",
-  "posted": "2026-12-16",
-  "url": "https://weworkremotely.com/remote-jobs/syneos-health-ssu-regulatory-coordinator-contract-management-assistant-italian-czech-or-hungarian-language?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: SRB-Remote SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape. Whether you join us in a Functional Service Provider partnership or a Full-Service environment, you’ll collaborate with passionate problem solvers, innovating as a team to help our customers achieve their goals. We are agile and driven to deliver – for one another, our customers, and, most importantly, for those in need. Discover what your 25,000 future colleagues already know: Why Syneos Health • We are passionate about developing our people, through career development and progression; supportive and engaged line management; technical and therapeutic area trai"
  },
  {
   "id": "workingnomads-go/2100640",
@@ -1372,34 +1391,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . Coinbase Credit Risk is hiring a Credit Risk Manager to support our institutional financing and lending business. Reporting to the Director, Credit Risk — Institutional Financing & Funds, you will underwrite fund counterparties and help design and operate the risk frameworks behind cross margin, portfolio margin, exchange lending, and extended settlement products. Our product surface is expanding fast and you will have a direct hand in how it is risk-managed. What you’ll do: Underwrite institutional counterparties, with a focus on hedge funds and asset managers; recom"
- },
- {
-  "id": "weworkremotely-2a294bd514",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Staff Platform Security Engineer",
-  "company": "Gemini",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-24",
-  "url": "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity for all — bridging traditional finance with the emerging cryptoeconomy in a way that is more open, fair, and secure. As a publicly traded company, Gemini is poised to accelerate this vision with greater scale, reach, and impact. The Department: Platform Security The Platform Security team secures Gemini’s infrastructure through service hardening and by developing and supporting a suite of foundational tools. We provide secure-by-default infrastructure, consumable security services, and expert consultation to engineering teams for secure cloud and non-cloud infrastructure. The Role: Staff Platfor"
- },
- {
-  "id": "weworkremotely-1b174217a9",
-  "source": "weworkremotely",
-  "track": "core",
-  "title": "Senior Manager, Application Security",
-  "company": "MetaMask",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-23",
-  "url": "https://weworkremotely.com/remote-jobs/metamask-senior-manager-application-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About the role MetaMask is a self-custody wallet that does not hold users’ private keys. Blockchain transactions are generally irreversible, meaning a vulnerability in the product or its software delivery chain can lead directly to financial losses for users. As a result, MetaMask attracts sustained attention from financially motivated attackers and sophisticated supply chain actors. We are looking for a Senior Manager, Application Security to lead application security acros"
  },
  {
   "id": "weworkremotely-27372731a7",
