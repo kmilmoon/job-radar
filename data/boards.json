@@ -1,5 +1,19 @@
 [
  {
+  "id": "weworkremotely-bf05e9395f",
+  "source": "weworkremotely",
+  "track": "core",
+  "title": "Counsel, Senior Compliance Specialist",
+  "company": "GitLab",
+  "location": "Anywhere in the World",
+  "employment": "Full-Time",
+  "posted": "2026-12-25",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-counsel-senior-compliance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "compensation": null,
+  "tags": [],
+  "excerpt": "Headquarters: Remote GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranke"
+ },
+ {
   "id": "jobgether-6bbbbc9b",
   "source": "jobgether",
   "track": "core",
@@ -28,59 +42,23 @@
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Principal Consultant - Supply Chain Security based in Spain. As a Principal Consultant - Supply Chain Security, you will lead complex cybersecurity consulting engagements focused on securing modern software delivery ecosystems. You will design and implement end-to-end software supply chain security architectures across cloud-native environments. Working closely with clients and engineering teams, you will strengthen CI/CD pipelines, build integrity, artifact provenance, and open-source governance. You will combine strategic architectural guidance with hands-on technical implementation, threat modelling, and security operations expertise. The role also offers opportunities to contribute to internal research, mentor technical professionals, and support the wider cybersecurity community through knowledge sharing and thought leadership."
  },
  {
-  "id": "himalayas-t-ai-trainer",
+  "id": "himalayas-ort-contract",
   "source": "himalayas",
   "track": "alt",
-  "title": "American Voice Artist - AI Trainer",
-  "company": "Mercor",
-  "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic",
+  "title": "Program Manager, Affiliate Ecosystem Support (Contract)",
+  "company": "Wikimedia Foundation",
+  "location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States",
   "employment": "Contractor",
   "posted": "2026-12-24",
-  "url": "https://himalayas.app/companies/mercor/jobs/american-voice-artist-ai-trainer?utm_source=api",
-  "compensation": "USD 50-50",
+  "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/program-manager-affiliate-ecosystem-support-contract?utm_source=api",
+  "compensation": "USD 41.23-62.75",
   "tags": [
-   "Voice-Actor",
-   "Voice-Over-Artist",
-   "Voice-Artist",
-   "Voice-Talent",
-   "AI-Voice-Trainer",
-   "AI-Voice-Talent",
-   "Voice-AI-Training",
-   "Voice-Audio-AI-Training",
-   "AI-Audio-Model-Trainer",
-   "AI-Voice-Acting",
-   "AI-Voice",
-   "AI-Training"
+   "Program-Manager",
+   "Affiliate-Program-Manager",
+   "Nonprofit-Program-Manager",
+   "Project-Manager"
   ],
-  "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
- },
- {
-  "id": "nodesk-9ef0c51777",
-  "source": "nodesk",
-  "track": "core",
-  "title": "Sr. AI Security Engineer (Remote) at CrowdStrike",
-  "company": "",
-  "location": "",
-  "employment": null,
-  "posted": "2026-12-24",
-  "url": "https://nodesk.co/remote-jobs/crowdstrike-sr-ai-security-engineer-remote/",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each othe"
- },
- {
-  "id": "nodesk-c61f01052f",
-  "source": "nodesk",
-  "track": "core",
-  "title": "Director, AI Cybersecurity Policy and Strategy at NVIDIA",
-  "company": "",
-  "location": "",
-  "employment": null,
-  "posted": "2026-12-24",
-  "url": "https://nodesk.co/remote-jobs/nvidia-director-ai-cybersecurity-policy-and-strategy/",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "NVIDIA is looking for a cybersecurity policy and strategy professional to join our Enterprise Products Group (EPG). As AI and accelerated computing reshape cybersecurity, enterprises and security providers are navigating new capabilities, threats, and policy expectations. In this role, you will connect those developments with the needs of our customers, governments, cybersecurity partners, and product development teams. Working closely with product management, engineering, applied research, security operations, and government affairs, you will translate cybersecurity policy and domain insight into actionable recommendations for NVIDIA’s enterprise products, projects, and ecosystem. You will build trusted relationships with security practitioners across industry and government and apply domain expertise to strengthen AI security and advance the use of AI for cybersecurity."
+  "excerpt": "The Wikimedia movement aims to ensure everyone, everywhere has access to free knowledge."
  },
  {
   "id": "jobgether-986b677a",
@@ -109,31 +87,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Cyber Threat Intelligence Lead based in Spain. In this role, you will lead cybersecurity intelligence initiatives, helping international organizations anticipate emerging threats, assess cyber risks, and protect critical business assets. You will investigate threat actors, analyze attack campaigns, and translate complex intelligence into actionable security recommendations. Working with multidisciplinary cybersecurity teams and senior client stakeholders across EMEA, you will contribute to strengthening security operations and improving organizational resilience. You will also help shape threat intelligence strategies, oversee complex investigations, and mentor cybersecurity professionals. This position offers the opportunity to combine technical expertise, strategic advisory, and leadership within a dynamic international cybersecurity environment."
- },
- {
-  "id": "himalayas-ame-security",
-  "source": "himalayas",
-  "track": "core",
-  "title": "Head of Game Security",
-  "company": "CoinPoker",
-  "location": "Austria, Belgium, Brazil, Bulgaria, Costa Rica, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, North Macedonia, Norway, Panama, Poland, Portugal, Romania, Russian Federation, Serbia, South Africa, Spa",
-  "employment": "Full Time",
-  "posted": "2026-12-23",
-  "url": "https://himalayas.app/companies/coinpoker/jobs/head-of-game-security?utm_source=api",
-  "compensation": null,
-  "tags": [
-   "Game-Security-Director",
-   "Head-of-Game-Security",
-   "Fraud-and-Trust-and-Safety-Director",
-   "Security-Operations-Director",
-   "Head-of-Security",
-   "Game-Security-Engineer",
-   "Game-Security",
-   "Game-Security-Engineering",
-   "Director-of-Security",
-   "Director-Of-Product-Security"
-  ],
-  "excerpt": "Title: Head of Game Security Department: Game Security Location: Remote About CoinPoker Welcome to CoinPoker, the innovative crypto-poker platform where advanced blockchain technology meets the thrilling world of online poker."
  },
  {
   "id": "jobgether-74130867",
@@ -265,34 +218,6 @@
   "compensation": "USD 4000-5000 /mes",
   "tags": [],
   "excerpt": "4+ years in security engineering or a related role, with examples of shipping and validating fixes in production. Experience coordinating SOC 2 or a similar audit across teams, from gathering evidence through closing findings. Hands-on experience securing applications and cloud infrastructure. You can review a code change, improve an access policy, and automate a check in the deployment pipeline. Experience leading technical incident response and turning lessons into lasting fixes. Clear communication with engineers, leadership, and auditors. Professional fluency in English and Spanish, written and spoken. What success looks like in your first 90 days A ranked security roadmap, agreed on, based on the highest risks to EVEN. Fixes shipped for the highest-priority gaps in production access, secrets, or deployment checks. Every open SOC 2 item has a named owner, due date, and next step. We're looking for a Security Engineer to lead EVEN's security roadmap while staying hands-on in the code, cloud infrastructure, and tools that protect fan data, checkout, and artist payouts. Reporting to our CTO initially and then to our Engineering Manager, you'll take a proactive approach across the "
- },
- {
-  "id": "jobgether-ae10b2e5",
-  "source": "jobgether",
-  "track": "alt",
-  "title": "Business & Data Architect (Data Governance & AI Readiness)",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-17",
-  "url": "https://jobs.lever.co/jobgether/ae10b2e5-41c1-458e-8b51-6431b6f7c99e",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Business & Data Architect (Data Governance & AI Readiness) based in Spain. Drive enterprise data governance and AI readiness by shaping how business-critical data is structured, managed, and prepared for advanced AI applications. In this senior role, you will work closely with international business teams and stakeholders to define data requirements, quality standards, and governance frameworks. You will assess data maturity, establish best practices for data products, and ensure that structured and unstructured information is ready for AI-driven use cases. Combining business architecture, data management, and regulatory awareness, you will help translate strategic objectives into actionable data policies and controls. This opportunity is ideal for an experienced professional who enjoys working at the intersection of business, data quality, compliance, and emerging AI technologies. You will contribute to long-term transformation initiatives within a collaborative, international, and fully remote environment."
- },
- {
-  "id": "jobgether-206f9b09",
-  "source": "jobgether",
-  "track": "core",
-  "title": "Senior Offensive Security Engineer",
-  "company": "Jobgether (empresa oculta)",
-  "location": "Spain; Spain",
-  "employment": "Full-time",
-  "posted": "2026-12-17",
-  "url": "https://jobs.lever.co/jobgether/206f9b09-0e24-483b-9be9-6e3c9eb4ea9b",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Offensive Security Engineer based in Spain. We are seeking an experienced Offensive Security Engineer to strengthen cybersecurity defenses through advanced penetration testing and ethical hacking activities. In this role, you will assess the security of applications, networks, infrastructure, APIs, and cloud environments to identify and validate potential vulnerabilities. You will plan and execute realistic attack simulations, including Red Team exercises, to uncover weaknesses before they can be exploited by malicious actors. Working with modern security tools and methodologies, you will also develop scripts and automation to improve testing efficiency. You will translate technical findings into actionable recommendations and collaborate with technical teams to enhance clients' security posture. This is an opportunity to contribute to challenging cybersecurity projects within a fully remote, collaborative environment."
  },
  {
   "id": "workingnomads-go/2100640",
@@ -1377,20 +1302,6 @@
   "compensation": null,
   "tags": [],
   "excerpt": "Headquarters: Remote, US Description Keeper Security is hiring an experienced and strategic Director, RevOps Strategy & Operations to lead revenue operations strategy and drive operational excellence across the organization. This role will optimize revenue processes, systems, forecasting, reporting, and performance management to support scalable growth and cross-functional alignment. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for overseeing day-to-day sales activities, inspiring achievement of sales targets, and ensuring our sales processes are optimized to drive growt About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built fo"
- },
- {
-  "id": "weworkremotely-db963a6d18",
-  "source": "weworkremotely",
-  "track": "alt",
-  "title": "Credit Risk Manager",
-  "company": "Coinbase",
-  "location": "Anywhere in the World",
-  "employment": "Full-Time",
-  "posted": "2026-11-24",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-credit-risk-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "compensation": null,
-  "tags": [],
-  "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase . Coinbase Credit Risk is hiring a Credit Risk Manager to support our institutional financing and lending business. Reporting to the Director, Credit Risk — Institutional Financing & Funds, you will underwrite fund counterparties and help design and operate the risk frameworks behind cross margin, portfolio margin, exchange lending, and extended settlement products. Our product surface is expanding fast and you will have a direct hand in how it is risk-managed. What you’ll do: Underwrite institutional counterparties, with a focus on hedge funds and asset managers; recom"
  },
  {
   "id": "weworkremotely-27372731a7",
